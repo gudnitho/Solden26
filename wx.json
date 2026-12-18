@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:03:00+01:00",
+ "updated": "2026-12-18T20:14:00+01:00",
  "season": "Sölden: 28 af 31 lyftum opnar og 41 af 58 brekkum. Gurgl: 6 af 26 lyftum opnar.",
  "note": "Um 7 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
  "resorts": [
@@ -49,7 +49,7 @@
      "day": "Lau",
      "icon": "snjokoma",
      "snow_cm": 1,
-     "t_min": 1,
+     "t_min": 2,
      "t_max": 5,
      "wind": 49
     },
@@ -57,10 +57,10 @@
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 5,
+     "snow_cm": 6,
      "t_min": 2,
-     "t_max": 6,
-     "wind": 47
+     "t_max": 5,
+     "wind": 46
     },
     {
      "date": "2026-12-21",
@@ -94,7 +94,7 @@
   {
    "id": "me",
    "name": "Jöklarnir",
-   "snow_next_cm": 10,
+   "snow_next_cm": 12,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2350,
@@ -145,10 +145,10 @@
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 8,
+     "snow_cm": 9,
      "t_min": -6,
      "t_max": -3,
-     "wind": 54
+     "wind": 56
     },
     {
      "date": "2026-12-21",
@@ -182,7 +182,7 @@
   {
    "id": "co",
    "name": "Gurgl",
-   "snow_next_cm": 18,
+   "snow_next_cm": 17,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2000,
@@ -227,16 +227,16 @@
      "snow_cm": 5,
      "t_min": -1,
      "t_max": 1,
-     "wind": 25
+     "wind": 26
     },
     {
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 8,
+     "snow_cm": 7,
      "t_min": -2,
      "t_max": 2,
-     "wind": 26
+     "wind": 29
     },
     {
      "date": "2026-12-21",
@@ -269,7 +269,7 @@
   }
  ],
  "status": {
-  "updated": "2026-12-18T20:03:00+01:00",
+  "updated": "2026-12-18T20:14:00+01:00",
   "lifts": {
    "giggijoch": "open",
    "giggi_mini": "open",
