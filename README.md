@@ -37,3 +37,4 @@ Allt er í `index.html`:
 | Hótelið | HTML-hlutinn `Hotel Tyrolerhof` |
 
 Eftir breytingu á skrám sem appið geymir offline þarf að hækka `C` í `sw.js` (`solden26-v1` → `solden26-v2`).
+
