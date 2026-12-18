@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-18T12:00:00+01:00",
+ "season": "Sölden og Gurgl eru opin. Staða lyfta og snjódýpt birtast eftir fyrstu sjálfvirku uppfærsluna.",
+ "note": "",
+ "resorts": [
+  {
+   "id": "vt",
+   "name": "Sölden",
+   "levels": [
+    {
+     "name": "Sölden 1.377 m"
+    },
+    {
+     "name": "Gaislachkogl 3.058 m"
+    }
+   ],
+   "forecast": [],
+   "avalanche": null,
+   "freezing_m": null,
+   "snow_next_cm": null,
+   "snow_days": 3
+  },
+  {
+   "id": "me",
+   "name": "Jöklarnir",
+   "levels": [
+    {
+     "name": "Rettenbach 2.675 m"
+    },
+    {
+     "name": "Schwarze Schneid 3.340 m"
+    }
+   ],
+   "forecast": [],
+   "avalanche": null,
+   "freezing_m": null,
+   "snow_next_cm": null,
+   "snow_days": 3
+  },
+  {
+   "id": "co",
+   "name": "Gurgl",
+   "levels": [
+    {
+     "name": "Obergurgl 1.907 m"
+    },
+    {
+     "name": "Wurmkogl 3.030 m"
+    }
+   ],
+   "forecast": [],
+   "avalanche": null,
+   "freezing_m": null,
+   "snow_next_cm": null,
+   "snow_days": 3
+  }
+ ],
+ "status": null,
+ "suggest": null,
+ "hist": [],
+ "sources": [
+  "Open-Meteo",
+  "Bergbahnen Sölden / Gurgl (Intermaps)",
+  "avalanche.report (EAWS)"
+ ]
+}

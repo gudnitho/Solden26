@@ -1,0 +1,66 @@
+# Uppfærir veður, snjódýpt, snjóflóðahættu og stöðu lyfta (wx.json) og birtir appið á GitHub Pages.
+# Allt keyrir á netþjónum GitHub með innbyggða GITHUB_TOKEN-lyklinum, svo engin utanaðkomandi þjónusta þarf að geta pushað.
+# Uppsetning: Settings → Pages → Source: "GitHub Actions".
+name: Veður og birting
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"   # á 3 klst. fresti (UTC)
+  push:
+    branches: [main]
+    paths-ignore: ["wx.json", "kort-src/**"]
+  workflow_dispatch:
+    inputs:
+      force_ai:
+        description: "Láta Claude skrifa nýjan veðurtexta strax (ef ANTHROPIC_API_KEY er skráður)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wx-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sækja gögn í wx.json
+        run: node tools/update-wx.mjs
+
+      - name: Claude skrifar veðurtexta í wx.json (valfrjálst)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          FORCE_AI: ${{ inputs.force_ai }}
+        run: node tools/ai-text.mjs
+
+      - name: Vista gögnin í repoið
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add wx.json
+          if git diff --cached --quiet; then echo "Engin breyting"; exit 0; fi
+          git commit -m "Veður $(TZ=Europe/Vienna date +'%Y-%m-%d %H:%M')"
+          git pull --rebase --autostash origin main || true
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
