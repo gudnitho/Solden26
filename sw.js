@@ -1,5 +1,5 @@
 /* Sölden 2026. Vistar appið svo það opnist líka án netsambands. Nær alltaf í nýjustu útgáfu þegar net er til staðar. */
-var C="solden26-v1";
+var C="solden26-v2";
 self.addEventListener("install",function(e){self.skipWaiting();e.waitUntil(caches.open(C).then(function(c){return Promise.all([c.addAll(["./","./index.html","./manifest.webmanifest","./icon-192.png","./apple-touch-icon.png","./icon-512.png","./kort-heim.jpg","./kort-3d.jpg","./kort-soelden.jpg","./kort-gurgl.jpg","./kort-jokull.jpg","./kort-thorp.jpg"]),c.addAll(["./kort-heim-hd.jpg","./kort-soelden-hd.jpg","./wx.json"]).catch(function(){})])}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==C&&k.indexOf("solden26-")===0}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){var r=e.request;if(r.method!=="GET")return;var u=new URL(r.url);
