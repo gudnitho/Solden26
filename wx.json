@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T16:57:00+01:00",
- "season": "Sölden: 23 af 31 lyftum opnar og 38 af 58 brekkum. Gurgl: 6 af 26 lyftum opnar.",
- "note": "Um 8 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
+ "updated": "2026-12-18T20:03:00+01:00",
+ "season": "Sölden: 28 af 31 lyftum opnar og 41 af 58 brekkum. Gurgl: 6 af 26 lyftum opnar.",
+ "note": "Um 7 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
  "resorts": [
   {
    "id": "vt",
    "name": "Sölden",
-   "snow_next_cm": 8,
+   "snow_next_cm": 7,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2000,
@@ -18,7 +18,7 @@
      "icon_am": "skyjad",
      "icon_pm": "skyjad",
      "sky": "",
-     "wind": "16 km/klst A",
+     "wind": "15 km/klst A",
      "fresh_cm": 0,
      "depth_cm": null
     },
@@ -29,7 +29,7 @@
      "icon_am": "skyjad",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "44 km/klst S",
+     "wind": "34 km/klst S",
      "fresh_cm": 0,
      "depth_cm": null
     }
@@ -57,47 +57,47 @@
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 7,
-     "t_min": 3,
-     "t_max": 5,
-     "wind": 44
+     "snow_cm": 5,
+     "t_min": 2,
+     "t_max": 6,
+     "wind": 47
     },
     {
      "date": "2026-12-21",
      "day": "Mán",
      "icon": "snjokoma",
-     "snow_cm": 6,
-     "t_min": -2,
-     "t_max": 3,
-     "wind": 10
+     "snow_cm": 1,
+     "t_min": -1,
+     "t_max": 2,
+     "wind": 11
     },
     {
      "date": "2026-12-22",
      "day": "Þri",
-     "icon": "lettskyjad",
+     "icon": "skyjad",
      "snow_cm": 0,
-     "t_min": -4,
-     "t_max": 0,
+     "t_min": -3,
+     "t_max": 1,
      "wind": 13
     },
     {
      "date": "2026-12-23",
      "day": "Mið",
-     "icon": "thoka",
+     "icon": "skyjad",
      "snow_cm": 0,
-     "t_min": -5,
-     "t_max": -2,
-     "wind": 6
+     "t_min": -3,
+     "t_max": 1,
+     "wind": 8
     }
    ]
   },
   {
    "id": "me",
    "name": "Jöklarnir",
-   "snow_next_cm": 11,
+   "snow_next_cm": 10,
    "snow_days": 3,
    "avalanche": 3,
-   "freezing_m": 2400,
+   "freezing_m": 2350,
    "levels": [
     {
      "name": "Rettenbach 2.675 m",
@@ -106,7 +106,7 @@
      "icon_am": "skyjad",
      "icon_pm": "skyjad",
      "sky": "",
-     "wind": "31 km/klst S",
+     "wind": "23 km/klst S",
      "fresh_cm": 0,
      "depth_cm": null
     },
@@ -117,7 +117,7 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "51 km/klst S",
+     "wind": "43 km/klst S",
      "fresh_cm": 0,
      "depth_cm": null
     }
@@ -145,44 +145,44 @@
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 9,
+     "snow_cm": 8,
      "t_min": -6,
      "t_max": -3,
-     "wind": 55
+     "wind": 54
     },
     {
      "date": "2026-12-21",
      "day": "Mán",
      "icon": "snjokoma",
-     "snow_cm": 6,
-     "t_min": -10,
+     "snow_cm": 1,
+     "t_min": -9,
      "t_max": -6,
-     "wind": 10
+     "wind": 11
     },
     {
      "date": "2026-12-22",
      "day": "Þri",
-     "icon": "skyjad",
+     "icon": "thoka",
      "snow_cm": 0,
-     "t_min": -11,
-     "t_max": -9,
+     "t_min": -10,
+     "t_max": -8,
      "wind": 13
     },
     {
      "date": "2026-12-23",
      "day": "Mið",
-     "icon": "lettskyjad",
+     "icon": "skyjad",
      "snow_cm": 0,
-     "t_min": -12,
-     "t_max": -7,
-     "wind": 6
+     "t_min": -10,
+     "t_max": -6,
+     "wind": 8
     }
    ]
   },
   {
    "id": "co",
    "name": "Gurgl",
-   "snow_next_cm": 20,
+   "snow_next_cm": 18,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2000,
@@ -194,7 +194,7 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "18 km/klst SA",
+     "wind": "19 km/klst SA",
      "fresh_cm": 0,
      "depth_cm": null
     },
@@ -205,8 +205,8 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "17 km/klst A",
-     "fresh_cm": 4,
+     "wind": "16 km/klst SA",
+     "fresh_cm": 5,
      "depth_cm": null
     }
    ],
@@ -227,49 +227,49 @@
      "snow_cm": 5,
      "t_min": -1,
      "t_max": 1,
-     "wind": 24
+     "wind": 25
     },
     {
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 10,
-     "t_min": -1,
+     "snow_cm": 8,
+     "t_min": -2,
      "t_max": 2,
-     "wind": 27
+     "wind": 26
     },
     {
      "date": "2026-12-21",
      "day": "Mán",
      "icon": "snjokoma",
-     "snow_cm": 8,
-     "t_min": -5,
+     "snow_cm": 5,
+     "t_min": -4,
      "t_max": -1,
-     "wind": 14
+     "wind": 12
     },
     {
      "date": "2026-12-22",
      "day": "Þri",
-     "icon": "skyjad",
+     "icon": "snjokoma",
      "snow_cm": 0,
      "t_min": -6,
      "t_max": -4,
-     "wind": 12
+     "wind": 10
     },
     {
      "date": "2026-12-23",
      "day": "Mið",
-     "icon": "lettskyjad",
+     "icon": "skyjad",
      "snow_cm": 0,
-     "t_min": -6,
-     "t_max": -2,
-     "wind": 12
+     "t_min": -5,
+     "t_max": -1,
+     "wind": 10
     }
    ]
   }
  ],
  "status": {
-  "updated": "2026-12-18T16:57:00+01:00",
+  "updated": "2026-12-18T20:03:00+01:00",
   "lifts": {
    "giggijoch": "open",
    "giggi_mini": "open",
@@ -280,8 +280,8 @@
    "rosskirpl": "open",
    "seekogl": "open",
    "einzeiger": "open",
-   "schwarzkogl": "closed",
-   "gletscherexpress": "closed",
+   "schwarzkogl": "open",
+   "gletscherexpress": "open",
    "gaislach1": "open",
    "gaislach2": "open",
    "gratl": "open",
@@ -290,9 +290,9 @@
    "innerwald": "open",
    "gaislachalm": "open",
    "zentrum": "open",
-   "schwarzeschneid1": "closed",
-   "schwarzeschneid2": "closed",
-   "tiefenbach": "closed",
+   "schwarzeschneid1": "open",
+   "schwarzeschneid2": "open",
+   "tiefenbach": "open",
    "seiterkar": "open",
    "mutkogl": "open",
    "karleskogl": "closed",
@@ -330,9 +330,9 @@
    "20": "open",
    "21": "open",
    "22": "open",
-   "23": "closed",
-   "24": "closed",
-   "25": "closed",
+   "23": "open",
+   "24": "open",
+   "25": "open",
    "30": "open",
    "31": "open",
    "32": "open",
@@ -424,16 +424,16 @@
    "Hainbachkar": "open",
    "Heidebahn": "open",
    "Rosskirpl": "open",
-   "Schwarzkogl": "closed",
+   "Schwarzkogl": "open",
    "Langegg": "open",
    "Seiterkar": "open",
    "Stabele": "open",
    "Wasserkar": "open",
    "Gaislachkogl I": "open",
-   "Gletscherexpress": "closed",
-   "Schwarze Schneid I": "closed",
-   "Schwarze Schneid II": "closed",
-   "Tiefenbach": "closed",
+   "Gletscherexpress": "open",
+   "Schwarze Schneid I": "open",
+   "Schwarze Schneid II": "open",
+   "Tiefenbach": "open",
    "Einzeiger": "open",
    "Silberbrünnl": "open",
    "Gletscherband": "open",
@@ -476,9 +476,9 @@
   "allHours": {},
   "counts": {
    "soelden": {
-    "lifts_open": 23,
+    "lifts_open": 28,
     "lifts_total": 31,
-    "runs_open": 38,
+    "runs_open": 41,
     "runs_total": 58
    },
    "gurgl": {
