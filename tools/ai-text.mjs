@@ -35,7 +35,7 @@ giggi: Giggijoch, Rotkogl og Hochsölden (breiðar brekkur, sól síðdegis)
 gaislach: Gaislachkogl 3.058 m (brattari, lengri brekkur, sól á morgnana)
 gletscher: Rettenbach- og Tiefenbachjökull upp í 3.340 m (hátt og berskjaldað)
 big3: BIG3 Rally um alla þrjá 3000 m tindana (langur dagur, aðeins í góðu veðri)
-gurgl: Obergurgl-Hochgurgl, 20 mín með skíðarútu upp dalinn
+gurgl: Obergurgl-Hochgurgl, um 30 mín. með leigubíl upp dalinn (pantaður kvöldið áður)
 thoka: dalbrekkurnar og neðri hlutar fjallanna (þoka, rok, lélegt skyggni)
 Regla hópsins: í þoku, roki eða mikilli snjókomu: thoka eða giggi. Í sól og logni: gletscher, big3 eða gaislach. Jöklarnir og Gaislachkogl II loka fyrst í roki.`;
 
