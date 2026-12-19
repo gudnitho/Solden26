@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T08:19:00+01:00",
+ "updated": "2026-12-19T10:56:00+01:00",
  "season": "Sölden: 28 af 31 lyftum opnar og 41 af 58 brekkum. Gurgl: 4 af 26 lyftum opnar.",
- "note": "Um 10 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
+ "note": "Um 12 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
  "resorts": [
   {
    "id": "vt",
    "name": "Sölden",
-   "snow_next_cm": 10,
+   "snow_next_cm": 12,
    "snow_days": 3,
    "avalanche": 3,
-   "freezing_m": 1950,
+   "freezing_m": 2000,
    "levels": [
     {
      "name": "Sölden 1.377 m",
@@ -18,7 +18,7 @@
      "icon_am": "skyjad",
      "icon_pm": "skyjad",
      "sky": "",
-     "wind": "19 km/klst SA",
+     "wind": "20 km/klst A",
      "fresh_cm": 0,
      "depth_cm": null
     },
@@ -26,10 +26,10 @@
      "name": "Gaislachkogl 3.058 m",
      "temp_am": -8,
      "temp_pm": -5,
-     "icon_am": "skyjad",
-     "icon_pm": "lettskyjad",
+     "icon_am": "snjokoma",
+     "icon_pm": "skyjad",
      "sky": "",
-     "wind": "54 km/klst S",
+     "wind": "37 km/klst SV",
      "fresh_cm": 0,
      "depth_cm": null
     }
@@ -39,16 +39,16 @@
      "date": "2026-12-19",
      "day": "Lau",
      "icon": "rigning",
-     "snow_cm": 0,
+     "snow_cm": 1,
      "t_min": 2,
      "t_max": 5,
-     "wind": 54
+     "wind": 55
     },
     {
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "rigning",
-     "snow_cm": 6,
+     "snow_cm": 7,
      "t_min": 0,
      "t_max": 6,
      "wind": 44
@@ -94,7 +94,7 @@
   {
    "id": "me",
    "name": "Jöklarnir",
-   "snow_next_cm": 12,
+   "snow_next_cm": 13,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2350,
@@ -104,20 +104,20 @@
      "temp_am": -5,
      "temp_pm": -4,
      "icon_am": "skyjad",
-     "icon_pm": "lettskyjad",
+     "icon_pm": "skyjad",
      "sky": "",
-     "wind": "45 km/klst S",
+     "wind": "32 km/klst SV",
      "fresh_cm": 0,
      "depth_cm": null
     },
     {
      "name": "Schwarze Schneid 3.340 m",
-     "temp_am": -10,
+     "temp_am": -9,
      "temp_pm": -7,
      "icon_am": "skyjad",
      "icon_pm": "lettskyjad",
      "sky": "",
-     "wind": "54 km/klst S",
+     "wind": "38 km/klst S",
      "fresh_cm": 1,
      "depth_cm": null
     }
@@ -139,7 +139,7 @@
      "snow_cm": 8,
      "t_min": -6,
      "t_max": -3,
-     "wind": 58
+     "wind": 56
     },
     {
      "date": "2026-12-21",
@@ -189,7 +189,7 @@
    "levels": [
     {
      "name": "Obergurgl 1.907 m",
-     "temp_am": -1,
+     "temp_am": 0,
      "temp_pm": -1,
      "icon_am": "skyjad",
      "icon_pm": "skyjad",
@@ -205,7 +205,7 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "20 km/klst SA",
+     "wind": "18 km/klst SA",
      "fresh_cm": 5,
      "depth_cm": null
     }
@@ -218,7 +218,7 @@
      "snow_cm": 4,
      "t_min": -1,
      "t_max": 1,
-     "wind": 29
+     "wind": 30
     },
     {
      "date": "2026-12-20",
@@ -227,7 +227,7 @@
      "snow_cm": 6,
      "t_min": -2,
      "t_max": 3,
-     "wind": 30
+     "wind": 32
     },
     {
      "date": "2026-12-21",
@@ -269,7 +269,7 @@
   }
  ],
  "status": {
-  "updated": "2026-12-19T08:19:00+01:00",
+  "updated": "2026-12-19T10:56:00+01:00",
   "lifts": {
    "giggijoch": "open",
    "giggi_mini": "open",
