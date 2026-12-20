@@ -1,66 +1,57 @@
 {
- "updated": "2026-12-19T22:52:00+01:00",
+ "updated": "2026-12-20T02:23:00+01:00",
  "season": "Sölden: 28 af 31 lyftum opnar og 41 af 58 brekkum. Gurgl: 6 af 26 lyftum opnar.",
- "note": "Um 19 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
+ "note": "Um 11 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 3/5.",
  "resorts": [
   {
    "id": "vt",
    "name": "Sölden",
-   "snow_next_cm": 19,
+   "snow_next_cm": 11,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2000,
    "levels": [
     {
      "name": "Sölden 1.377 m",
-     "temp_am": 3,
-     "temp_pm": 5,
-     "icon_am": "skyjad",
-     "icon_pm": "lettskyjad",
+     "temp_am": 4,
+     "temp_pm": 3,
+     "icon_am": "rigning",
+     "icon_pm": "rigning",
      "sky": "",
-     "wind": "21 km/klst A",
+     "wind": "20 km/klst SA",
      "fresh_cm": 0,
      "depth_cm": null
     },
     {
      "name": "Gaislachkogl 3.058 m",
-     "temp_am": -8,
-     "temp_pm": -6,
+     "temp_am": -5,
+     "temp_pm": -5,
      "icon_am": "snjokoma",
-     "icon_pm": "lettskyjad",
+     "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "52 km/klst S",
+     "wind": "49 km/klst S",
      "fresh_cm": 0,
      "depth_cm": null
     }
    ],
    "forecast": [
     {
-     "date": "2026-12-19",
-     "day": "Lau",
-     "icon": "skyjad",
-     "snow_cm": 0,
-     "t_min": 2,
-     "t_max": 6,
-     "wind": 53
-    },
-    {
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "rigning",
-     "snow_cm": 12,
+     "snow_cm": 10,
      "t_min": -1,
      "t_max": 6,
-     "wind": 51
+     "wind": 58
     },
     {
      "date": "2026-12-21",
      "day": "Mán",
      "icon": "snjokoma",
-     "snow_cm": 7,
-     "t_min": -2,
-     "t_max": 1,
-     "wind": 7
+     "snow_cm": 1,
+     "t_min": -4,
+     "t_max": 0,
+     "wind": 8
     },
     {
      "date": "2026-12-22",
@@ -87,6 +78,15 @@
      "snow_cm": 1,
      "t_min": -4,
      "t_max": 4,
+     "wind": 15
+    },
+    {
+     "date": "2026-12-25",
+     "day": "Fös",
+     "icon": "skyjad",
+     "snow_cm": 0,
+     "t_min": 4,
+     "t_max": 8,
      "wind": 13
     }
    ]
@@ -94,44 +94,35 @@
   {
    "id": "me",
    "name": "Jöklarnir",
-   "snow_next_cm": 21,
+   "snow_next_cm": 14,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2400,
    "levels": [
     {
      "name": "Rettenbach 2.675 m",
-     "temp_am": -5,
+     "temp_am": -3,
      "temp_pm": -3,
-     "icon_am": "skyjad",
-     "icon_pm": "lettskyjad",
+     "icon_am": "snjokoma",
+     "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "37 km/klst S",
+     "wind": "46 km/klst S",
      "fresh_cm": 0,
      "depth_cm": null
     },
     {
      "name": "Schwarze Schneid 3.340 m",
-     "temp_am": -9,
+     "temp_am": -7,
      "temp_pm": -7,
-     "icon_am": "skyjad",
-     "icon_pm": "lettskyjad",
+     "icon_am": "snjokoma",
+     "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "57 km/klst S",
-     "fresh_cm": 0,
+     "wind": "62 km/klst S",
+     "fresh_cm": 2,
      "depth_cm": null
     }
    ],
    "forecast": [
-    {
-     "date": "2026-12-19",
-     "day": "Lau",
-     "icon": "snjokoma",
-     "snow_cm": 1,
-     "t_min": -6,
-     "t_max": -3,
-     "wind": 60
-    },
     {
      "date": "2026-12-20",
      "day": "Sun",
@@ -145,10 +136,10 @@
      "date": "2026-12-21",
      "day": "Mán",
      "icon": "snjokoma",
-     "snow_cm": 6,
+     "snow_cm": 1,
      "t_min": -10,
      "t_max": -6,
-     "wind": 9
+     "wind": 13
     },
     {
      "date": "2026-12-22",
@@ -175,6 +166,15 @@
      "snow_cm": 1,
      "t_min": -8,
      "t_max": -4,
+     "wind": 15
+    },
+    {
+     "date": "2026-12-25",
+     "day": "Fös",
+     "icon": "skyjad",
+     "snow_cm": 0,
+     "t_min": -4,
+     "t_max": 0,
      "wind": 13
     }
    ]
@@ -182,60 +182,51 @@
   {
    "id": "co",
    "name": "Gurgl",
-   "snow_next_cm": 30,
+   "snow_next_cm": 20,
    "snow_days": 3,
    "avalanche": 3,
    "freezing_m": 2050,
    "levels": [
     {
      "name": "Obergurgl 1.907 m",
-     "temp_am": 0,
-     "temp_pm": -1,
-     "icon_am": "skyjad",
-     "icon_pm": "lettskyjad",
+     "temp_am": 2,
+     "temp_pm": 2,
+     "icon_am": "rigning",
+     "icon_pm": "rigning",
      "sky": "",
-     "wind": "21 km/klst SA",
+     "wind": "32 km/klst S",
      "fresh_cm": 0,
      "depth_cm": null
     },
     {
      "name": "Wurmkogl 3.030 m",
-     "temp_am": -9,
-     "temp_pm": -9,
+     "temp_am": -7,
+     "temp_pm": -7,
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "24 km/klst SA",
-     "fresh_cm": 3,
+     "wind": "37 km/klst SA",
+     "fresh_cm": 5,
      "depth_cm": null
     }
    ],
    "forecast": [
     {
-     "date": "2026-12-19",
-     "day": "Lau",
-     "icon": "snjokoma",
-     "snow_cm": 3,
-     "t_min": -1,
-     "t_max": 1,
-     "wind": 27
-    },
-    {
      "date": "2026-12-20",
      "day": "Sun",
      "icon": "snjokoma",
      "snow_cm": 18,
-     "t_min": -1,
+     "t_min": -2,
      "t_max": 3,
-     "wind": 35
+     "wind": 37
     },
     {
      "date": "2026-12-21",
      "day": "Mán",
      "icon": "snjokoma",
-     "snow_cm": 8,
-     "t_min": -5,
-     "t_max": -1,
+     "snow_cm": 2,
+     "t_min": -6,
+     "t_max": -2,
      "wind": 11
     },
     {
@@ -263,13 +254,22 @@
      "snow_cm": 0,
      "t_min": -3,
      "t_max": 4,
-     "wind": 16
+     "wind": 18
+    },
+    {
+     "date": "2026-12-25",
+     "day": "Fös",
+     "icon": "skyjad",
+     "snow_cm": 0,
+     "t_min": 2,
+     "t_max": 6,
+     "wind": 17
     }
    ]
   }
  ],
  "status": {
-  "updated": "2026-12-19T22:52:00+01:00",
+  "updated": "2026-12-20T02:23:00+01:00",
   "lifts": {
    "giggijoch": "open",
    "giggi_mini": "open",
