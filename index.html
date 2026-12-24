@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sölden 2026</title>
+<meta name="claude:search" content="Skíðaferðaapp fyrir hóp í Sölden og Gurgl í Ötztal: dagskrá, leiðsögn heim á hótelið, brekkukort, veður og opnunarstaða lyfta. Dökkt fjallaútlit með neðri valstiku eins og í símaforriti.">
 <meta name="description" content="Skíðaferðin til Sölden og Gurgl, 26. desember 2026 – 2. janúar 2027">
 <meta name="theme-color" content="#081426">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -35,7 +36,41 @@
 <link rel="apple-touch-startup-image" media="screen and (device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="splash/splash-1320x2868.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
-<style>html{box-sizing:border-box;-webkit-text-size-adjust:100%}body{margin:0;padding:0;background:#081426}[hidden]:not([hidden=until-found i]){display:none!important}img{max-width:100%}</style>
+<style>html{box-sizing:border-box;-webkit-text-size-adjust:100%}body{margin:0;padding:0;background:#081426}[hidden]:not([hidden=until-found i]){display:none!important}img{max-width:100%}/* GPS: Hvar er ég? */
+.rata-from{font-size:13px;opacity:.75;margin:8px 2px 0}
+.gps-btn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:0 0 12px;padding:12px 14px;border:0;border-radius:14px;cursor:pointer;color:var(--ink);background:color-mix(in srgb,var(--accent) 16%,var(--chip));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--accent) 60%,transparent);min-height:56px}
+.gps-btn svg{width:26px;height:26px;flex:none;color:var(--accent)}
+.gps-btn b{display:block;font:800 17px/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.gps-btn small{display:block;font-size:13px;opacity:.78;margin-top:2px}
+.gps-btn[disabled]{opacity:.6;cursor:progress}
+.gps-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.gps-card{margin:0 0 12px;padding:10px;border-radius:14px;background:var(--chip);border-left:4px solid var(--accent)}
+.gps-map{position:relative;border-radius:10px;overflow:hidden;line-height:0;background:#e8eef5}
+.gps-map svg{width:100%;height:auto;display:block}
+.gps-halo{fill:color-mix(in srgb,var(--accent) 30%,transparent);stroke:var(--accent);stroke-width:1.5;stroke-opacity:.6}
+.gps-dot{fill:var(--accent);stroke:#fff;stroke-width:2.5}
+.gps-txt{padding:10px 4px 2px;font-size:15px;line-height:1.45}
+.gps-txt p{margin:0 0 6px}
+.gps-txt p:last-child{margin-bottom:0}
+.gps-txt .note{font-size:13px;opacity:.75}
+.gps-demo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+
+@media (max-width:359px){}
+
+
+
+
+.lang-o{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 4px;border:0;border-radius:11px;background:var(--chip);color:var(--ink);font:600 15px/1 var(--body);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lang-o:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lang-o[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent);font-weight:800}
+.msheet-l,.lang-foot{display:flex;align-items:center;gap:6px;color:var(--ink)}
+.msheet-l{margin-top:12px}.msheet-l svg{display:none}.lang-foot svg{flex:none;opacity:.7}
+.msheet-l .lang-o{flex:1 1 0;min-width:0}
+@media (max-width:359px){.msheet-l .lang-o{font-size:13px;font-weight:600}}
+@media (max-width:699px) and (max-height:680px){.msheet-tip{display:none}.msheet .msheet-card{max-height:calc(100dvh - 16px);overflow-y:auto}}
+.lang-foot{justify-content:center;margin:34px 0 26px}.lang-foot .lang-o{min-width:104px}
+@media (max-width:699px){.lang-foot{display:none}}
+</style>
 </head>
 <body>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -557,7 +592,7 @@ ol.timeline li{grid-template-columns:70px 1fr;position:relative}
 .rm-3d{position:absolute;inset:0;background:linear-gradient(180deg,#7fb6ea 0%,#cfe3f5 55%,#e8f2fb 100%);overflow:hidden;touch-action:none}
 .rm-3d canvas{display:block;width:100%;height:100%;cursor:grab}
 .rm-3d canvas:active{cursor:grabbing}
-.rm-3d.loading::after{content:"Hleð 3D…";position:absolute;inset:0;display:grid;place-items:center;font:800 18px/1 var(--poster);color:#0d2236;letter-spacing:.06em;text-transform:uppercase}
+.rm-3d.loading::after{content:"Sæki fjöllin…";position:absolute;inset:0;display:grid;place-items:center;font:800 18px/1 var(--poster);color:#0d2236;letter-spacing:.06em;text-transform:uppercase}
 .rm-3dl{position:absolute;inset:0;pointer-events:none}
 .rm-3dl span{position:absolute;left:0;top:0;white-space:nowrap;font:800 12px/1.1 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#0d2236;background:rgba(255,255,255,.85);border-radius:6px;padding:3px 6px;box-shadow:0 2px 6px rgba(13,34,54,.18);text-align:center}
 .rm-3dl small{display:block;font-weight:600;font-size:10px;color:#4a6580}
@@ -1076,8 +1111,60 @@ html.rm-fs-on,html.rm-fs-on body{overflow:hidden}
 .rm-fs .rm-fsbtn,.rm-fs .rm-3dhint{display:none}
 .rm-fs .rm-hud{left:max(10px,env(safe-area-inset-left,0px));top:max(10px,env(safe-area-inset-top,0px))}
 .rm-fs .rm-mode{right:max(10px,env(safe-area-inset-right,0px));top:max(10px,env(safe-area-inset-top,0px))}
-.rm-fs-bar{position:absolute;right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,env(safe-area-inset-bottom,0px));display:flex;gap:8px;z-index:5}
-.rm-fs-bar button{width:44px;height:44px;border:0;border-radius:12px;background:rgba(13,34,54,.85);color:#fff;font:800 18px/1 var(--display);cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 14px -4px rgba(0,0,0,.5)}
+/* Kort · 3D · Skíðamaður */
+.rm-3d{touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.rm-fs .rm-3d{touch-action:none}
+.rm-3d canvas{position:absolute;left:0;top:0;width:auto;height:auto}
+.rm-3d canvas.rm-poster{width:100%;height:100%}
+.rm-3d canvas.rm-ov{pointer-events:none}
+.rm-3d.loading .rm-zoom{display:none}
+.rm-3dhint[hidden]{display:none}
+.rm-3dhint{right:50px;bottom:12px;z-index:2;animation:rmhint 5s ease .2s both}
+.rm-stage.ski .rm-zoom,.rm-stage.ski .rm-hud{display:none}
+.rm-var .rm-cred{display:none}
+.rm:not(.rm-var) .lg-old{display:none}
+.rm:not(.rm-var) .rm-legend .lg-l{background:#ffcd28;box-shadow:0 0 0 2px #101826,0 0 0 3px rgba(255,255,255,.55)}
+.rm:not(.rm-var) .rm-legend .lg-h{background:#b3286a}
+.rm-stage.nar .rm-mode{left:8px;right:8px;top:8px}
+.rm-stage.nar .rm-mode button{flex:1;padding:8px 4px}
+.rm-stage.nar .rm-hud{left:8px;top:50px;max-width:calc(100% - 70px)}
+.rm-cred{flex-basis:100%;opacity:.65;font-size:11px}
+/* spilaraslá: alltaf í Skíðamanni, og í öllum sýnum á öllum skjánum */
+.rm-bar{display:none;position:absolute;left:0;right:0;bottom:0;z-index:4;padding:26px 10px 8px;background:linear-gradient(180deg,rgba(7,18,30,0),rgba(7,18,30,.72) 45%,rgba(7,18,30,.88));color:#fff;user-select:none;-webkit-user-select:none;pointer-events:none}
+.rm-bar>*{pointer-events:auto}
+.rm-stage.ski .rm-bar,.rm-fs .rm-bar{display:block}
+.rm-skim .rm-ctrl,.rm-skim .rm-ok,.rm-skim .rm-spd{display:none}
+.rb-top{display:flex;align-items:center;gap:9px}
+.rb-t{font:700 13px/1 var(--display);letter-spacing:.03em;min-width:34px;font-variant-numeric:tabular-nums}
+.rb-t2{opacity:.75;text-align:right}
+.rb-trk{position:relative;flex:1;height:34px;touch-action:none;cursor:pointer;outline-offset:2px}
+.rb-trk i{position:absolute;display:block}
+.rb-bg,.rb-fg{left:0;right:0;top:14px;height:6px;border-radius:3px}
+.rb-bg{opacity:.5}
+.rb-fg{box-shadow:0 0 0 1px rgba(255,255,255,.85)}
+.rb-dot{left:0;top:7px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#ff5a36;box-shadow:0 0 0 3px #fff,0 2px 8px rgba(0,0,0,.5)}
+.rb-tip{position:absolute;bottom:36px;transform:translateX(-50%);white-space:nowrap;font:700 13px/1 system-ui,sans-serif;background:#ff5a36;color:#fff;border-radius:8px;padding:7px 10px}
+.rb-tip[hidden]{display:none}
+.rb-row{display:flex;gap:6px;align-items:center;margin-top:2px}
+.rb-row button{height:38px;min-width:38px;padding:0 9px;border:0;border-radius:11px;background:rgba(255,255,255,.16);color:#fff;font:700 13px/1 var(--display);letter-spacing:.03em;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+.rb-row .rb-play{background:#ff5a36;font-size:15px;min-width:44px}
+.rb-row .rb-spd{margin-left:auto;background:#fff;color:#0d2236;min-width:76px}
+.rm-stage.ski .rb-row{padding-right:42px}
+.rm-stage.nar .rb-row{gap:5px}.rm-stage.nar .rb-row button{padding:0 6px;font-size:12.5px;letter-spacing:0;flex:none}.rm-stage.nar .rb-row .rb-play{min-width:40px}.rm-stage.nar .rb-row .rb-spd{min-width:66px}
+.rm-fs .rm-stage .rb-row{padding-right:0}
+.rm-stage.ski .rm-3dhint{bottom:104px;right:10px}
+.rm-stage.ski .rm-fsbtn{z-index:5;bottom:10px;background:rgba(255,255,255,.16)}
+/* allur skjárinn: takkarnir efst, spilarasláin neðst */
+.rm-fs .rm-bar{padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px));padding-bottom:max(10px,env(safe-area-inset-bottom,0px))}
+.rm-fs .rm-zoom{left:max(10px,env(safe-area-inset-left,0px));bottom:108px}
+.rm-fs .rm-stage .rm-mode{left:auto;right:calc(max(10px,env(safe-area-inset-right,0px)) + 92px);top:max(8px,env(safe-area-inset-top,0px))}
+.rm-fs .rm-stage .rm-mode button{flex:none;padding:10px 12px}
+.rm-fs .rm-stage .rm-hud{left:max(10px,env(safe-area-inset-left,0px));top:max(8px,env(safe-area-inset-top,0px));max-width:calc(100% - 370px)}
+.rm-fs.norot .rm-stage .rm-mode button{padding:10px 8px}
+@media (orientation:portrait){.rm-fs.norot .rm-stage .rm-mode{left:8px;right:100px}.rm-fs.norot .rm-stage .rm-mode button{flex:1;padding:10px 4px}.rm-fs.norot .rm-stage .rm-hud{top:54px;max-width:calc(100% - 20px)}}
+.rm-fs-bar{position:absolute;right:max(10px,env(safe-area-inset-right,0px));top:max(8px,env(safe-area-inset-top,0px));display:flex;gap:6px;z-index:5}
+.rm-fs-bar .rm-fs-play{display:none!important}
+.rm-fs-bar button{width:40px;height:38px;border:0;border-radius:12px;background:rgba(13,34,54,.85);color:#fff;font:800 18px/1 var(--display);cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 14px -4px rgba(0,0,0,.5)}
 .rm-fs-bar .rm-fs-x{background:#ff5a36}
 .rm-fs:not(.rot):not(.norot) .rm-fs-rot{display:none}
 @media (orientation:landscape){.rm-fs-rot{display:none!important}}
@@ -1528,6 +1615,23 @@ html.wl-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.lr-track{transition:none;scroll-behavior:auto}}
 </style>
 
+<script>
+/* Tungumál. Íslenskan er í þessari skrá; önnur mál eru í mal-xx-N.js, búin til úr henni (mal/byggja.js). */
+(function(){var V="2",SKRA={en:"mal-en-"+V+".js",fr:"mal-fr-"+V+".js",de:"mal-de-"+V+".js"},m="is",d=document,x=false;
+ function get(){try{return JSON.parse(localStorage.getItem("so-mal"))}catch(e){return null}}
+ function put(v){try{localStorage.setItem("so-mal",JSON.stringify(v))}catch(e){}}
+ var q=/[?&#]mal=([a-z]{2})\b/.exec(location.search+location.hash);if(q&&(q[1]==="is"||SKRA[q[1]]))put(q[1]);
+ m=get()||(q&&q[1])||"is";
+ try{if(sessionStorage.getItem("so-mal-x")){sessionStorage.removeItem("so-mal-x");x=true}}catch(e){}
+ window.malVilla=function(){try{sessionStorage.setItem("so-mal-x","1");if(sessionStorage.getItem("so-mal-x"))location.reload()}catch(e){}};
+ window.setMal=function(v){if(v!=="is"&&!SKRA[v])return;put(v);if(v===window.MAL)return;
+  var u=location.search.replace(/([?&])mal=[a-z]{2}(&|$)/,function(_,a,b){return b?a:""}),h=location.hash.replace(/#?mal=[a-z]{2}/,"");
+  if(u!==location.search||h!==location.hash)location.replace(location.pathname+u+h);else location.reload()};
+ window.MAL=SKRA[m]&&!x?m:"is";
+ if(window.MAL==="is")return;
+ d.documentElement.lang=m;
+ d.write('<script defer src="'+SKRA[m]+'" onerror="malVilla()"><\/script><template id="isl">')})();
+</script>
 <header class="hero" id="hero">
   <div class="slides" id="slides" aria-hidden="true"></div>
   <canvas id="sky" aria-hidden="true"></canvas>
@@ -1609,8 +1713,8 @@ html.wl-open{overflow:hidden}
     </div>
     <figure class="box homemap" style="padding:10px">
       <h3 style="margin:2px 4px 8px">Yfirlitskort: leiðirnar heim á hótelið</h3>
-      <a href="#" class="mapOpen" aria-label="Opna kortið í fullri upplausn"><img src="kort-heim.jpg" alt="Opinbert brekkukort Sölden með leiðunum heim merktum: frá Giggijoch um brekku 21, frá jöklunum um brekku 30 og 7/22, og frá Gaislachkogl um 1, 6 og 7/22 eða niður í Gaislachkogl Tal" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px"></a>
-      <figcaption class="note" style="margin:8px 4px 0"><b style="color:#ff5a14">Appelsínugul</b>: frá Giggijoch og Hochsölden um 19 og 21 niður að Giggijoch Tal. <b style="color:#8c3cdc">Fjólublá</b>: frá jöklunum og Rettenbachtal um 30, 7, 22 og 21a niður í miðbæinn. <b style="color:#008c5a">Græn</b>: frá Gaislachkogl um 1, 1b og 6 yfir til Rettenbachtal, eða 9 og 10 niður í Gaislachkogl Tal og rútan heim. Hótelið er merkt með stjörnu. Ýttu á kortið til að opna það í fullri upplausn.</figcaption>
+      <a href="#" class="mapOpen" aria-label="Opna kortið í fullri upplausn"><img src="kort-heim.jpg" alt="Opinbert brekkukort Sölden með leiðunum heim merktum: frá Giggijoch um brekku 21, frá jöklunum um brekku 30 og 7a/22, og frá Gaislachkogl um 1, 6 og 7a/22 eða niður í Gaislachkogl Tal" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px"></a>
+      <figcaption class="note" style="margin:8px 4px 0"><b style="color:#ff5a14">Appelsínugul</b>: frá Giggijoch og Hochsölden um 19 og 21 niður að Giggijoch Tal. <b style="color:#8c3cdc">Fjólublá</b>: frá jöklunum og Rettenbachtal um 30, 7a, 22 og 21a niður í miðbæinn. <b style="color:#008c5a">Græn</b>: frá Gaislachkogl um 1, 1b og 6 yfir til Rettenbachtal, eða 9 og 10 niður í Gaislachkogl Tal og rútan heim. Hótelið er merkt með stjörnu. Ýttu á kortið til að opna það í fullri upplausn.</figcaption>
       <div class="lacts" style="margin:10px 4px 2px">
         <button type="button" class="lbtn" id="dlMap" style="background:var(--accent);color:#fff;border:0;cursor:pointer">⬇ Vista kortið í símann (HD)</button>
         <button type="button" class="lbtn mapOpen" style="border:0;cursor:pointer">Opna í fullri upplausn</button>
@@ -1829,7 +1933,7 @@ html.wl-open{overflow:hidden}
       </ul>
     </div>
     <div class="box pass">
-      <p style="margin:0">🎟️ <b>Lyftupassi:</b> 6 daga passinn (Ski pass Sölden &amp; Ötztal) er sjálfkrafa <b>Ötztal Superskipass</b>: hann gildir í Sölden, Obergurgl-Hochgurgl og fjórum smærri svæðum í dalnum, í skíðarútunum, og honum fylgir aðgangur að 007 ELEMENTS og Top Mountain Motorcycle Museum. Um hátíðarnar (háannatími 19. des – 6. jan) kostar hann um 478 € fyrir fullorðna í miðasölu, en ódýrara á netinu (soelden.com). Sækið í sjálfsala, opna allan sólarhringinn.</p>
+      <p style="margin:0">🎟️ <b>Lyftupassi:</b> 6 daga passinn (Ski pass Sölden &amp; Ötztal) er sjálfkrafa <b>Ötztal Superskipass</b>: hann gildir í Sölden, Obergurgl-Hochgurgl og fjórum smærri svæðum í dalnum, í skíðarútunum, og honum fylgir aðgangur að 007 ELEMENTS og Top Mountain Motorcycle Museum. Sækið í sjálfsala, opna allan sólarhringinn.</p>
     </div>
     <div class="box sv-fr">
       <h3>Smá þýska</h3>
@@ -2016,6 +2120,7 @@ html.wl-open{overflow:hidden}
     <div id="packlist"></div>
     <button class="btn ghost" id="resetPack" type="button">Hreinsa hök</button>
   </section>
+  <div class="lang-foot" role="group" aria-label="Tungumál"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><button type="button" class="lang-o" data-mal="is" lang="is">Íslenska</button><button type="button" class="lang-o" data-mal="en" lang="en">English</button><button type="button" class="lang-o" data-mal="fr" lang="fr">Français</button><button type="button" class="lang-o" data-mal="de" lang="de">Deutsch</button></div>
 
   
 </div>
@@ -2080,6 +2185,7 @@ html.wl-open{overflow:hidden}
       
       <button type="button" data-go="pakk"><span>Pakklisti</span><small>Hakaðu af</small></button>
     </div>
+    <div class="msheet-l" role="group" aria-label="Tungumál"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><button type="button" class="lang-o" data-mal="is" lang="is">Íslenska</button><button type="button" class="lang-o" data-mal="en" lang="en">English</button><button type="button" class="lang-o" data-mal="fr" lang="fr">Français</button><button type="button" class="lang-o" data-mal="de" lang="de">Deutsch</button></div>
     <p class="msheet-tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v3.5a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.6-2.2L4 15.6a1.5 1.5 0 0 1 2.3-2L9 16"/></svg>Haltu fingri á „Meira“ til að hoppa beint á síðu.</p>
   </div>
 </div>
@@ -2326,13 +2432,15 @@ setTimeout(function(){
    return["run","Skíðaðu "+g.n+cc+" að "+to+"."]})}
  var IC={lift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5l18-2M12 4v5"/><rect x="6" y="9" width="12" height="9" rx="2"/><path d="M6 14h12"/></svg>',run:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20L20 8M8 20l10-7"/><circle cx="15" cy="5" r="2"/></svg>',home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-7 11-7 11z"/></svg>'};
  function render(){var f=document.getElementById("rataFrom"),t=document.getElementById("rataTo"),o=document.getElementById("rataOut");if(!f||!t||!o)return;
-  var a=f.value,b=t.value,easy=document.getElementById("rataEasy").checked;
+  var a=f.value,b=t.value,easy=document.getElementById("rataEasy").checked,gpsFrom=a==="@gps";
+  if(gpsFrom){if(!window.GPSNODE){o.innerHTML='<p class="note" style="margin:12px 0 0">Leita að staðsetningunni þinni…</p>';return}a=window.GPSNODE}
+  var hd=gpsFrom?'<p class="rata-from">📍 Frá staðsetningunni þinni, nálægt '+nm(a)+'.</p>':"";
   try{localStorage.setItem("so-rata",JSON.stringify([a,b,easy]))}catch(e){}
-  if(a===b){o.innerHTML='<p class="note" style="margin:12px 0 0">Veldu tvo ólíka staði.</p>';return}
+  if(a===b){o.innerHTML=hd+'<p class="note" style="margin:12px 0 0">'+(gpsFrom?(b==="HOT"?"Þú ert við hótelið.":"Þú ert þegar hér. Veldu annan stað í „Til“."):"Veldu tvo ólíka staði.")+'</p>';return}
   var p=find(a,b,easy);if(!p){o.innerHTML='<p class="note" style="margin:12px 0 0">Engin leið fannst á milli þessara staða í gögnum appsins.</p>';return}
   var lifts=p.filter(function(g){return g.t==="lift"}).length,km=p.reduce(function(s,g){return s+(g.t==="run"?g.km||0:0)},0),mins=Math.round(p.reduce(function(s,g){return s+cost(g,false)},0)/5)*5;
   var hard=p.filter(function(g){return g.c==="r"||g.c==="k"}),unk=p.some(function(g){return g.c==="u"});
-  o.innerHTML='<p class="rata-time">Áætlaður tími: <b>~'+(mins>=60?Math.floor(mins/60)+" klst "+(mins%60?mins%60+" mín":""):mins+" mín")+'</b> · '+lifts+(lifts===1?' lyfta':' lyftur')+'</p>'+
+  o.innerHTML=hd+'<p class="rata-time">Áætlaður tími: <b>~'+(mins>=60?Math.floor(mins/60)+" klst "+(mins%60?mins%60+" mín":""):mins+" mín")+'</b> · '+lifts+(lifts===1?' lyfta':' lyftur')+'</p>'+
    (hard.length?'<div class="rata-warn">Á leiðinni '+(hard.some(function(g){return g.c==="k"})?"er svört brekka":"eru rauðar brekkur")+'. '+(easy?"Engin auðveldari leið fannst.":"Hakaðu við „Forðast rauðar og svartar“ til að leita að auðveldari leið.")+'</div>':"")+
    '<div class="rmap" id="rataMap"></div>'+
    '<p class="note" style="margin:10px 0 0">Tíminn er gróf áætlun án biðraða og hádegishlés. Athugið að lyfturnar séu opnar í flipanum Lyftur &amp; myndavélar'+(unk?"":"")+'.</p>';
@@ -2342,11 +2450,94 @@ setTimeout(function(){
   f.innerHTML=opts;t.innerHTML=opts;var sv=["SSN","HOT",false];try{var x=JSON.parse(localStorage.getItem("so-rata"));if(x&&RN[x[0]]&&RN[x[1]])sv=x}catch(e){}
   f.value=sv[0];t.value=sv[1];document.getElementById("rataEasy").checked=!!sv[2];
   f.onchange=t.onchange=document.getElementById("rataEasy").onchange=render;
-  document.getElementById("rataSwap").onclick=function(){var v=f.value;f.value=t.value;t.value=v;render()};
+  document.getElementById("rataSwap").onclick=function(){var v=f.value;if(v==="@gps"){v=window.GPSNODE||"HOT"}f.value=t.value;t.value=v;render()};
   render()}
  init();
 },200);
 
+/* ===== GPS: Hvar er ég? og Leiðin heim héðan (hnit lyftustöðva úr OpenStreetMap) ===== */
+setTimeout(function(){
+ var GN={"HOT": [46.9701, 11.0079], "GTA": [46.9725, 11.0087], "POS": [46.9701, 11.0074], "GIG": [46.9753, 10.976], "HOS": [46.9763, 10.9827], "RTV": [46.975, 10.9898], "ROJ": [46.9664, 10.9571], "SCK": [46.9576, 10.9536], "EIN": [46.9558, 10.9397], "RTT": [46.9651, 10.9825], "LGB": [46.9658, 10.9868], "RET": [46.9415, 10.9327], "RJ": [46.9344, 10.9246], "SSN": [46.9259, 10.9295], "TUN": [46.9299, 10.9384], "TBK": [46.9206, 10.9185], "TBG": [46.923, 10.9448], "GKG": [46.9425, 10.9672], "GMS": [46.951, 10.988], "GRT": [46.9538, 10.9727], "GRB": [46.9561, 10.9865], "A17": [46.9568, 10.9773], "WAK": [46.946, 10.9839], "WKB": [46.9545, 10.997], "GAL": [46.9362, 11.0029], "INW": [46.9636, 11.004], "GTL": [46.96, 11.0094]},GL=[[46.86853, 11.03977, "Top-Express"], [46.89775, 11.06057, "Top-Express"], [46.89818, 11.06095, "Top Wurmkoglbahn I"], [46.88466, 11.07904, "Top Wurmkoglbahn I"], [46.88726, 11.07527, "Top Wurmkoglbahn II"], [46.88028, 11.08382, "Top Wurmkoglbahn II"], [46.89864, 11.06119, "Top Schermer 3000"], [46.89079, 11.08286, "Top Schermer 3000"], [46.89971, 11.05173, "Große Karbahn"], [46.89984, 11.06508, "Große Karbahn"], [46.87572, 11.03308, "Festkoglbahn"], [46.85883, 11.0443, "Festkoglbahn"], [46.85977, 11.03898, "Gipfellift"], [46.85818, 11.04538, "Gipfellift"], [46.86951, 11.02689, "Roßkarbahn"], [46.86557, 11.03344, "Roßkarbahn"], [46.85953, 11.02847, "Plattachbahn I"], [46.85836, 11.03891, "Plattachbahn I"], [46.86922, 11.02696, "Hohe Mut Bahn I"], [46.8603, 11.02285, "Hohe Mut Bahn I"], [46.86022, 11.0207, "Bruggenbodenlift"], [46.85722, 11.02129, "Bruggenbodenlift"], [46.8614, 11.01735, "Steinmannbahn"], [46.85495, 11.02068, "Steinmannbahn"], [46.87291, 11.03167, "Wiesenlift"], [46.87393, 11.03398, "Wiesenlift"], [46.97504, 10.9754, "Hainbachkar"], [46.96845, 10.96165, "Hainbachkar"], [46.97519, 10.97541, "Silberbrünnl"], [46.96644, 10.95711, "Silberbrünnl"], [46.97607, 10.97512, "Giggijoch"], [46.97136, 10.96062, "Giggijoch"], [46.97712, 10.97527, "Rosskirpl"], [46.97656, 10.95421, "Rosskirpl"], [46.9658, 10.98676, "Langeggbahn"], [46.96572, 10.95854, "Langeggbahn"], [46.92295, 10.94478, "Tiefenbachbahn"], [46.92059, 10.91854, "Tiefenbachbahn"], [46.92342, 10.94527, "Seiterkar"], [46.92989, 10.93844, "Seiterkar"], [46.94104, 10.93158, "Schwarze Schneid I"], [46.93445, 10.92458, "Schwarze Schneid I"], [46.93299, 10.92605, "Karleskogl"], [46.9244, 10.92581, "Karleskogl"], [46.99221, 11.10129, "Schlepplift Daunscharte"], [46.99016, 11.09109, "Schlepplift Daunscharte"], [46.9725, 11.00868, "Giggijochbahn"], [46.97526, 10.97598, "Giggijochbahn"], [46.94305, 10.94304, "Seiterjöchl"], [46.93, 10.93796, "Seiterjöchl"], [46.95522, 10.94039, "Gletscherexpress"], [46.94155, 10.93274, "Gletscherexpress"], [46.95782, 10.94987, "Schwarzkogl"], [46.96367, 10.93967, "Schwarzkogl"], [46.95762, 10.95357, "Einzeiger"], [46.95584, 10.93969, "Einzeiger"], [46.9582, 10.95429, "Seekogl"], [46.96562, 10.95808, "Seekogl"], [46.97629, 10.98268, "Rotkogl II"], [46.97771, 10.97503, "Rotkogl II"], [46.96513, 10.98249, "Stabele"], [46.95683, 10.97731, "Stabele"], [46.95612, 10.98647, "Gratl"], [46.95381, 10.97267, "Gratl"], [46.8978, 11.04074, "Hochgurglbahn I"], [46.89923, 11.05195, "Hochgurglbahn I"], [46.89923, 11.05195, "Hochgurglbahn II"], [46.8867, 11.07379, "Hochgurglbahn II"], [46.89284, 11.04512, "Vorderer Wurmkogllift I"], [46.88877, 11.06388, "Vorderer Wurmkogllift I"], [46.8603, 11.02285, "Hohe Mut Bahn II"], [46.84885, 11.02889, "Hohe Mut Bahn II"], [46.96, 11.00942, "Gaislachkoglbahn I"], [46.95096, 10.98799, "Gaislachkoglbahn I"], [46.95448, 10.99703, "Wasserkar"], [46.94597, 10.98386, "Wasserkar"], [46.93953, 11.00291, "Heidebahn"], [46.9449, 10.98413, "Heidebahn"], [46.93616, 11.00294, "Gaislachalm"], [46.93786, 10.99609, "Gaislachalm"], [46.95123, 10.98789, "Gaislachkoglbahn II"], [46.94247, 10.96719, "Gaislachkoglbahn II"], [46.91843, 10.93091, "Mutkogl"], [46.917, 10.91934, "Mutkogl"], [46.92089, 10.94792, "Mini Tiefenbach"], [46.91917, 10.94386, "Mini Tiefenbach"], [46.85836, 11.03891, "Plattachbahn II"], [46.8552, 11.04965, "Plattachbahn II"], [46.85899, 11.04395, "Roßkarbahn"], [46.93445, 10.92458, "Schwarze Schneid II"], [46.92586, 10.92951, "Schwarze Schneid II"], [46.90928, 11.05329, "Kirchenkarbahn I"], [46.90397, 11.07121, "Kirchenkarbahn I"], [46.90218, 11.05184, "Krumpwasserlift"], [46.90338, 11.0584, "Krumpwasserlift"], [46.97483, 10.97556, "Minilift Giggijoch"], [46.97394, 10.97345, "Minilift Giggijoch"], [46.88868, 11.0628, "Vorderer Wurmkogllift II"], [46.88599, 11.06379, "Vorderer Wurmkogllift II"], [46.86744, 11.02288, "Mahdstuhllift"], [46.86573, 11.02216, "Mahdstuhllift"], [46.96356, 11.00398, "Innerwald I"], [46.96209, 10.99863, "Innerwald I"], [46.96361, 11.00396, "Innerwald II"], [46.96241, 10.99967, "Innerwald II"], [46.97658, 10.97414, "Færiband (Sölden)"], [46.97655, 10.97385, "Færiband (Sölden)"], [46.97683, 10.97441, "Færiband (Sölden)"], [46.97677, 10.97389, "Færiband (Sölden)"], [46.97665, 10.97453, "Færiband (Sölden)"], [46.97662, 10.97428, "Færiband (Sölden)"], [46.90397, 11.07121, "Kirchenkarbahn II"], [46.90431, 11.07792, "Kirchenkarbahn II"], [46.97674, 10.97449, "Færiband (Sölden)"], [46.97671, 10.97423, "Færiband (Sölden)"], [46.97694, 10.97446, "Færiband (Sölden)"], [46.97691, 10.9742, "Færiband (Sölden)"], [46.93397, 10.99575, "Kaðallyfta (Sölden)"], [46.93415, 10.99659, "Kaðallyfta (Sölden)"], [46.94019, 10.93483, "Gletscherband"], [46.94012, 10.93254, "Gletscherband"], [46.97497, 10.98979, "Rotkogl I"], [46.97629, 10.98268, "Rotkogl I"], [46.90194, 11.05202, "Færiband (Gurgl)"], [46.90044, 11.05325, "Færiband (Gurgl)"], [46.873, 11.03072, "Kaðallyfta (Gurgl)"], [46.87218, 11.03017, "Kaðallyfta (Gurgl)"]];
+ var N2H={GIG:"giggijoch",HOS:"hochsolden",RTV:"hochsolden",ROJ:"rotkogl",SCK:"schwarzkogl",EIN:"schwarzkogl",SSN:"schwarzeschneid",TUN:"rettenbach",RJ:"rettenbach",RET:"rettenbach",TBK:"tiefenbach",TBG:"tiefenbach",RTT:"rettenbachtal",LGB:"rettenbachtal",GKG:"gaislachkogl",GMS:"mittelstation",GRB:"mittelstation",WAK:"wasserkar",GAL:"gaislachalm",INW:"innerwald",GTL:"gaislachtal"};
+ var HOMEZ={HOT:1,GTA:1,POS:1};
+ var GURGL=[46.8705,11.0275];
+ function km(a,b){var dy=(a[0]-b[0])*111.2,dx=(a[1]-b[1])*76.0;return Math.sqrt(dx*dx+dy*dy)}
+ function xy(p){return[(p[1]-11.0)*76.0,(p[0]-46.95)*111.2]}
+ function inGurgl(p){return p[0]<46.915&&p[1]>10.995&&p[0]>46.84}
+ function bary(P,A,B,C){var d=(B[1]-C[1])*(A[0]-C[0])+(C[0]-B[0])*(A[1]-C[1]);if(Math.abs(d)<1e-9)return null;
+  var l1=((B[1]-C[1])*(P[0]-C[0])+(C[0]-B[0])*(P[1]-C[1]))/d,l2=((C[1]-A[1])*(P[0]-C[0])+(A[0]-C[0])*(P[1]-C[1]))/d;return[l1,l2,1-l1-l2]}
+ function ctrl(){return Object.keys(GN).filter(function(k){return RN[k]})}
+ function toArt(p){var ks=ctrl().sort(function(a,b){return km(p,GN[a])-km(p,GN[b])}).slice(0,8),P=xy(p),best=null;
+  for(var i=0;i<ks.length;i++)for(var j=i+1;j<ks.length;j++)for(var k=j+1;k<ks.length;k++){
+   var w=bary(P,xy(GN[ks[i]]),xy(GN[ks[j]]),xy(GN[ks[k]]));if(!w||Math.min(w[0],w[1],w[2])<-0.02)continue;
+   var per=km(GN[ks[i]],GN[ks[j]])+km(GN[ks[j]],GN[ks[k]])+km(GN[ks[i]],GN[ks[k]]);if(!best||per<best[0])best=[per,[ks[i],ks[j],ks[k]],w]}
+  if(best){var t=best[1],w=best[2];return[w[0]*RN[t[0]][0]+w[1]*RN[t[1]][0]+w[2]*RN[t[2]][0],w[0]*RN[t[0]][1]+w[1]*RN[t[1]][1]+w[2]*RN[t[2]][1]]}
+  var s=0,x=0,y=0;ks.slice(0,3).forEach(function(q){var w=1/Math.pow(Math.max(km(p,GN[q]),.05),2);s+=w;x+=w*RN[q][0];y+=w*RN[q][1]});return[x/s,y/s]}
+ function nearestLift(p){var b=null;GL.forEach(function(q){var d=km(p,q);if(!b||d<b.d)b={n:q[2],d:d}});return b}
+ function nearestNode(p){var b=null;ctrl().forEach(function(k){var d=km(p,GN[k]);if(!b||d<b.d)b={k:k,d:d}});return b}
+ function dist(d){return d<1?Math.max(10,Math.round(d*100)*10)+" m":d<20?(Math.round(d*10)/10).toString().replace(".",",")+" km":String(Math.round(d)).replace(/\B(?=(\d{3})+(?!\d))/g,".")+" km"}
+ function e(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+ function locate(){return new Promise(function(res,rej){
+  var q=/[?&]gps=(-?[\d.]+),(-?[\d.]+)/.exec(location.search)||/#gps-(\d+\.\d+)-(\d+\.\d+)/.exec(location.hash);if(q){res({lat:+q[1],lon:+q[2],acc:10,test:1});return}
+  if(!navigator.geolocation){rej("nogeo");return}
+  navigator.geolocation.getCurrentPosition(function(r){res({lat:r.coords.latitude,lon:r.coords.longitude,acc:Math.round(r.coords.accuracy||0)})},
+   function(er){rej(er&&er.code===1?"denied":er&&er.code===3?"timeout":"unavail")},{enableHighAccuracy:true,timeout:20000,maximumAge:20000})})}
+ function errText(c){var fr=false;try{fr=window.top!==window.self}catch(e){fr=true}if(fr)return "Staðsetning virkar ekki á prufusíðunni, bara í appinu sjálfu. Prófaðu með sýnidæmunum hér fyrir neðan.";return c==="denied"?"Appið fékk ekki leyfi til að sjá staðsetninguna. Leyfðu staðsetningu fyrir vafrann í stillingum símans (Safari eða Chrome) og reyndu aftur, eða veldu svæði hér fyrir neðan."
+  :c==="timeout"?"Það tók of langan tíma að finna staðsetninguna. Reyndu aftur, helst utandyra, eða veldu svæði hér fyrir neðan."
+  :"Ekki tókst að finna staðsetninguna hér. Opnaðu appið á gudnitho.github.io/Solden26 í símanum, eða veldu svæði hér fyrir neðan."}
+ function mapSvg(a){var src="kort-soelden.jpg",k=1400/1913,cx=a[0]*k,cy=a[1]*k,w=320,h=190,
+   x0=Math.max(0,Math.min(1400-w,cx-w/2)),y0=Math.max(0,Math.min(990-h,cy-h/2));
+  return'<div class="gps-map"><svg viewBox="'+x0.toFixed(1)+' '+y0.toFixed(1)+' '+w+' '+h+'" role="img" aria-label="Staðsetningin þín á kortinu (u.þ.b.)"><image href="'+src+'" x="0" y="0" width="1400" height="990" preserveAspectRatio="none"/><circle class="gps-halo" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="17"/><circle class="gps-dot" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="5.5"/></svg></div>'}
+ var DEMO=[["Giggijoch",46.9750,10.9745],["Rotkogljoch",46.9658,10.9585],["Gaislachkogl",46.9428,10.9680],["Rettenbachjökull",46.9405,10.9330],["Tiefenbachjökull",46.9225,10.9440],["Obergurgl",46.8690,11.0275]];
+ function demoBtns(){return'<div class="gps-demo">'+DEMO.map(function(d,i){return'<button type="button" class="lbtn" data-gpsdemo="'+i+'">'+e(d[0])+'</button>'}).join("")+'</div>'}
+ function here(p,box){
+  var P=[p.lat,p.lon],dv=km(P,GN.HOT),tag=p.demo?' <span class="note">(sýnidæmi)</span>':"",acc=p.acc&&!p.test?' GPS-nákvæmni ±'+p.acc+' m.':"";
+  if(dv>40){box.innerHTML='<div class="gps-card"><div class="gps-txt"><p><b>Þú ert ekki í Sölden núna</b>, um '+e(dist(dv))+' frá hótelinu.</p><p>Þegar þú ert á svæðinu sýnir þetta hvar þú ert og leiðina heim. Sjáðu sýnidæmi:</p>'+demoBtns()+'</div></div>';return}
+  var lift=nearestLift(P),t;
+  if(inGurgl(P)){
+   t='<p><b>Þú ert í Gurgl</b>'+tag+'. Næsta lyftustöð er <b>'+e(lift.n)+'</b>, um '+e(dist(lift.d))+' frá þér.</p><p>Heim til Sölden er farið með leigubíl, um 30 mín. Leiðbeiningarnar og símanúmer leigubíla eru hér fyrir neðan.</p><p class="note">Hótelið er um '+e(dist(dv))+' frá þér í beinni línu.'+acc+'</p>';
+   box.innerHTML='<div class="gps-card"><div class="gps-txt">'+t+'</div></div>';if(HOME.gurgl)pickHome("gurgl");return}
+  var nd=nearestNode(P),key=N2H[nd.k],act="";
+  if(nd.d>3){box.innerHTML='<div class="gps-card"><div class="gps-txt"><p><b>Þú ert utan skíðasvæðisins</b>'+tag+', um '+e(dist(dv))+' frá hótelinu.</p><p>Næsta lyftustöð er <b>'+e(lift.n)+'</b>, um '+e(dist(lift.d))+' í burtu.</p><p class="note">'+acc+'</p></div></div>';return}
+  var a=toArt(P);
+  t='<p><b>Þú ert hér</b>'+tag+'. Næsta lyftustöð er <b>'+e(lift.n)+'</b>, um '+e(dist(lift.d))+' frá þér.</p>';
+  if(HOMEZ[nd.k]&&dv<1.3){t+='<p>Þú ert í Sölden-þorpinu, um '+e(dist(dv))+' frá Hotel Tyrolerhof. Hótelið er í göngufæri.</p>'}
+  else if(key&&HOME[key]){t+='<p>Leiðin heim héðan er hér fyrir neðan (<b>'+e(HOME[key].name)+'</b>), með því hvenær þarf að leggja af stað.</p>';pickHome(key)}
+  else{t+='<p>Næsti staður í leiðsögninni er <b>'+e(RN[nd.k][3])+'</b>.</p>'}
+  if(!HOMEZ[nd.k])act='<div class="lacts" style="margin-top:8px"><button type="button" class="lbtn lgo" data-gpshome="'+nd.k+'">Leiðin heim héðan á korti</button></div>';
+  t+='<p class="note">Punkturinn er staðsettur u.þ.b. á teiknaða kortinu.'+acc+'</p>';
+  box.innerHTML='<div class="gps-card">'+mapSvg(a)+'<div class="gps-txt">'+t+act+'</div></div>'}
+ function ensureOpt(){var f=document.getElementById("rataFrom");if(!f)return null;var o=f.querySelector('option[value="@gps"]');
+  if(!o){var g=document.createElement("optgroup");g.label="Staðsetning";g.id="rataGpsGrp";o=document.createElement("option");o.value="@gps";g.appendChild(o);f.insertBefore(g,f.firstChild)}
+  o.textContent="📍 Ég er hér";return f}
+ var GPST=0;
+ function fromHere(n,toHome){window.GPSNODE=n;GPST=Date.now();var f=ensureOpt(),t=document.getElementById("rataTo");if(!f||!t)return;
+  showTab("heim");if(window.leidsogn)leidsogn("ab");f.value="@gps";if(toHome)t.value="HOT";f.dispatchEvent(new Event("change"));
+  setTimeout(function(){var r=document.getElementById("rata");if(r)scrollTo({top:r.getBoundingClientRect().top+scrollY-12,behavior:"smooth"})},380)}
+ window.gpsFromHere=fromHere;
+ var form=document.getElementById("whereForm"),lab=form&&form.querySelector('label[for="whereText"]'),box=null;
+ if(form&&lab&&!document.getElementById("gpsBtn")){
+  var nt=lab.nextElementSibling;if(nt&&nt.classList.contains("note"))nt.textContent="Eða sláðu inn nafn lyftunnar, brekkunnar (t.d. 11 eða 30), skálans eða skiltisins sem þú sérð.";
+  lab.insertAdjacentHTML("afterend",'<button type="button" class="gps-btn" id="gpsBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg><span><b>Hvar er ég?</b><small>Finna leiðina heim héðan með staðsetningu símans</small></span></button><div id="gpsOut" aria-live="polite"></div>');
+  var btn=document.getElementById("gpsBtn");box=document.getElementById("gpsOut");
+  btn.addEventListener("click",function(ev){ev.preventDefault();btn.disabled=true;box.innerHTML='<div class="gps-card"><div class="gps-txt"><p>Leita að staðsetningunni þinni…</p></div></div>';
+   locate().then(function(p){btn.disabled=false;here(p,box)},function(c){btn.disabled=false;box.innerHTML='<div class="gps-card"><div class="gps-txt"><p>'+e(errText(c))+'</p><p class="note">Sýnidæmi:</p>'+demoBtns()+'</div></div>'})});
+  box.addEventListener("click",function(ev){var d=ev.target.closest&&ev.target.closest("[data-gpsdemo],[data-gpshome]");if(!d)return;ev.preventDefault();
+   if(d.dataset.gpsdemo!=null){var q=DEMO[+d.dataset.gpsdemo];here({lat:q[1],lon:q[2],demo:1},box)}else fromHere(d.dataset.gpshome,true)});
+ }
+ var f=ensureOpt();
+ if(f)f.addEventListener("change",function(){if(f.value!=="@gps")return;if(window.GPSNODE&&Date.now()-GPST<60000)return;
+  window.GPSNODE=null;ensureOpt();var o=document.getElementById("rataOut");
+  locate().then(function(p){var P=[p.lat,p.lon];
+   if(km(P,GN.HOT)>40||inGurgl(P)){if(o)o.innerHTML='<p class="note" style="margin:12px 0 0">'+(inGurgl(P)?"Þú ert í Gurgl. Heim er farið með leigubíl, sjá „Heim á hótelið“ → Gurgl.":"Þú ert ekki í Sölden núna. Veldu stað í „Frá“.")+'</p>';f.value="HOT";return}
+   window.GPSNODE=nearestNode(P).k;GPST=Date.now();ensureOpt();f.dispatchEvent(new Event("change"))},
+   function(c){if(o)o.innerHTML='<p class="note" style="margin:12px 0 0">'+e(errText(c))+'</p>';f.value="HOT"})});
+},400);
+
+/* ===== Tungumál ===== */
+(function(){if(!window.setMal)return;var N=window.MAL||"is";
+ document.querySelectorAll("[data-mal]").forEach(function(o){o.setAttribute("aria-pressed",String(o.dataset.mal===N));o.addEventListener("click",function(){window.setMal(o.dataset.mal)})});
+})();
 /* ===== Kortið í fullum gæðum með zoom ===== */
 setTimeout(function(){
  var mapEl=document.getElementById("svMap");if(!mapEl)return;
@@ -2415,10 +2606,10 @@ setTimeout(function(){
  var MAP="kort-soelden.jpg";
  var A={
   all:{name:"Allt svæðið",c:"#E2E8F0",k:"Sölden og Gurgl · Ötztal Superskipass",km:256,l:56,top:"3.340",sub:"Sölden 144 km og 31 lyfta · Obergurgl-Hochgurgl 112 km og 25 lyftur · um 30 mín. akstur á milli"},
-  gi:{name:"Giggijoch & Hochsölden",c:"#7DD3FC",eat:"gi",k:"Austurhliðin · næst hótelinu",top:"2.662",sub:"Giggijoch 2.284 m · Rotkogljoch 2.662 m · Hochsölden 2.090 m · dalbrekkan 21 heim",
+  gi:{name:"Giggijoch & Hochsölden",c:"#7DD3FC",eat:"gi",k:"Norðurhlutinn · næst hótelinu",top:"2.662",sub:"Giggijoch 2.284 m · Rotkogljoch 2.662 m · Hochsölden 2.090 m · dalbrekkan 21 heim",
    poly:["890,335 1006,307 1205,327 1301,307 1369,359 1349,539 1289,678 1265,858 1046,902 950,846 930,678 910,559 870,439"],
    juicy:["<b>Giggijochbahn</b> er einn afkastamesti kláfur heims, 10 manna klefar og 4500 manns á klukkustund. Dalstöðin er um 250 m frá hótelinu.","Breiðustu brekkurnar í Sölden: <b>13 og 15</b> á Giggijoch eru fullkomnar til að hita upp.","<b>11</b> frá Rotkogljoch er löng og breið rauð, ein skemmtilegasta brekkan á svæðinu.","Frá Giggijoch liggur „Gullna hliðið að jöklinum“: Silberbrünnl, Einzeiger og Gletscherexpress yfir á jöklana.","<b>Hochsölden</b> (2.090 m) er lítið hótelþorp í miðri brekku, með Hochsölden-Rotkoglbahn upp á Giggijoch.","<b>Gampe Thaya</b> við brekku 11 er hefðbundinn fjallabær og einn vinsælasti skálinn í Sölden."]},
-  ga:{name:"Gaislachkogl",c:"#4ADE80",eat:"ga",k:"Vesturhliðin · ævintýrafjallið",top:"3.058",sub:"Gaislachkogl 3.058 m · Mittelstation 2.174 m · Gaislachalm 1.982 m · Gaislachkogl Tal 1.363 m",
+  ga:{name:"Gaislachkogl",c:"#4ADE80",eat:"ga",k:"Suðurhlutinn · ævintýrafjallið",top:"3.058",sub:"Gaislachkogl 3.058 m · Mittelstation 2.174 m · Gaislachalm 1.982 m · Gaislachkogl Tal 1.363 m",
    poly:["112,623 247,475 351,455 399,375 459,359 615,459 702,519 802,579 822,686 758,822 639,842 459,898 279,822 112,758"],
    juicy:["<b>Gaislachkogl</b> (3.058 m) er einn af BIG3-tindunum. Útsýnispallurinn er á þaki ice Q.","<b>ice Q</b> lék í James Bond-myndinni Spectre (2015) og <b>007 ELEMENTS</b> er Bond-sýning inni í fjallinu. Aðgangur fylgir 6 daga passanum.","Brekkurnar eru brattari en á Giggijoch: <b>1</b> frá toppnum, svarta <b>1a</b> og <b>3</b> frá Wasserkar.","Nýja <b>Gratl</b>-stólalyftan (6 sæta) þjónar rauðu brekkunum 4 og 5 í vetur.","<b>Sleðabrautin</b> frá Mittelstation niður í þorpið er 7,3 km.","Dalbrekkurnar <b>10, 9 og 8</b> liggja í gegnum skóginn: besti staðurinn í þoku."]},
   gl:{name:"Jöklarnir",c:"#C4B5FD",eat:"gl",k:"Rettenbach og Tiefenbach · hæst",top:"3.340",sub:"Rettenbachjökull 2.675 m · Schwarze Schneid 3.340 m · Tiefenbachjökull 2.796 m · Tiefenbachkogl 3.250 m",
@@ -2489,7 +2680,7 @@ const AREAS={
    ["15:30","Heim um 21","Löng rauð dalbrekka alla leið niður að Giggijoch Tal. Þaðan eru um 250 m á hótelið."]],
   runs:[["b","13","Breið blá frá Rotkogljoch niður á Giggijoch"],["b","15","Breiðasta brekkan á Giggijoch, með fun slope og hraðamæli"],["r","11","Löng og breið rauð frá Rotkogljoch niður dalinn"],["r","12 og 16","Rauðar niður á Giggijoch, fram hjá snjógarðinum"],["k","14","Svört og brött efst á Giggijoch"],["r","19 og 21","Frá Giggijoch um Hochsölden og dalbrekkan heim"]],
   lunches:["gampethaya","gampealm","rotkogl","wirtshaus","sonnblick","eugens"],
-  tips:["Giggijoch snýr til vesturs: sólin kemur á brekkurnar þegar líður á morguninn og helst fram eftir degi.","Dalbrekkan 21 getur verið hörð og þéttsetin síðdegis. Farið rólega og haldið hópinn."]},
+  tips:["Brekkurnar á Giggijoch snúa til austurs, niður að þorpinu: sólin kemur snemma á þær og skín fram yfir hádegi.","Dalbrekkan 21 getur verið hörð og þéttsetin síðdegis. Farið rólega og haldið hópinn."]},
  gaislach:{id:"gaislach",zone:"VT",chip:"Gaislachkogl",title:"Gaislachkogl – 3058 m og Bond-fjallið",
   sub:"Ævintýrafjallið: BIG3-pallurinn og ice Q á toppnum, brekka 1 niður, nýja Gratl-lyftan og Wasserkar.",
   items:[
@@ -2499,10 +2690,10 @@ const AREAS={
    ["10:30","Wasserkar og 2","Wasserkar-stólalyftan upp og bláa 2 niður vesturhlíðina að Gaislachalm. Heidebahn upp aftur og 3a eða svarta 3 niður að Mittelstation."],
    ["12:30","Hádegismatur","Sjá tillögur hér fyrir neðan."],
    ["14:00","Gratl (ný)","Gaislachkoglbahn II upp, brekka 1 og svo rauða 4 að nýju 6 sæta Gratl-stólalyftunni."],
-   ["15:15","Heim","Bláa 1b og 6 yfir til Rettenbachtal, svo 7, 22 og 21a niður í miðbæinn. Eða bláar 10 og 9 í skóginum niður að Gaislachkogl Tal og rútan heim."]],
+   ["15:15","Heim","Bláa 1b og 6 yfir til Rettenbachtal, svo 7a, 22 og 21a niður í miðbæinn. Eða bláar 10 og 9 í skóginum niður að Gaislachkogl Tal og rútan heim."]],
   runs:[["r","1","Frá toppnum (3058 m) niður að Mittelstation, með útsýni yfir allt svæðið"],["k","1a","Svarta afbrigðið efst á 1 – brött"],["b","2","Löng blá niður vesturhlíðina að Gaislachalm"],["k","3","Svört frá Wasserkar niður fram hjá Mittelstation"],["r","4 og 5","Rauðar við nýju Gratl-lyftuna"],["b","10 og 9","Dalbrekkurnar í skóginum niður að Gaislachkogl Tal"]],
   lunches:["bubis","loeple","falcon","iceq"],
-  tips:["Gaislachkogl snýr til austurs: sólin skín á brekkurnar fyrir hádegi. Farið þangað snemma.","Gaislachkoglbahn II er berskjölduð og getur lokað í roki. Athugið stöðuna í Lyftur-flipanum.","6 daga passanum fylgir aðgangur að 007 ELEMENTS á toppnum. Takið frá klukkutíma."]},
+  tips:["Brekkurnar á Gaislachkogl snúa til norðausturs: sól fyrir hádegi en skuggi fyrr en á Giggijoch. Farið þangað snemma.","Gaislachkoglbahn II er berskjölduð og getur lokað í roki. Athugið stöðuna í Lyftur-flipanum.","6 daga passanum fylgir aðgangur að 007 ELEMENTS á toppnum. Takið frá klukkutíma."]},
  gletscher:{id:"gletscher",zone:"ME",chip:"Jöklarnir",title:"Rettenbach- og Tiefenbachjökull",
   sub:"Hæst í Sölden: Schwarze Schneid (3340 m), skíðagöngin yfir á Tiefenbachjökul og 15 km leiðin niður í dal.",
   items:[
@@ -2512,8 +2703,8 @@ const AREAS={
    ["11:15","Skíðagöngin og Tiefenbach","Frá toppnum í gegnum skíðagöngin yfir á Tiefenbachjökul. Tiefenbachbahn upp á Tiefenbachkogl og BIG3-göngubrúin."],
    ["12:30","Hádegismatur","Sjá tillögur hér fyrir neðan."],
    ["13:45","Til baka","Seiterkar-stólalyftan aftur upp að göngunum og 34 niður á Rettenbachjökul."],
-   ["14:45","Heim, 15 km","Bláa 30 niður Rettenbachtal, svo 7, 22 og 21a niður í miðbæinn. Lengsta leiðin í Sölden."]],
-  runs:[["b","32 og 33","Breiðar bláar frá Schwarze Schneid niður Rettenbachjökul"],["k","31","Heimsbikarbrekkan á Rettenbachjökli (opnunarmótið í október)"],["b","38","Á Tiefenbachjökli frá Tiefenbachkogl"],["r","36","Rauð á Tiefenbachjökli frá Seiterkar"],["b","34","Frá göngunum niður á Rettenbachjökul"],["b","30","Niður Rettenbachtal frá jöklinum, um 6 km"]],
+   ["14:45","Heim, 15 km","Bláa 30 niður Rettenbachtal, svo 7a, 22 og 21a niður í miðbæinn. Lengsta leiðin í Sölden."]],
+  runs:[["b","32 og 33","Breiðar bláar frá Schwarze Schneid niður Rettenbachjökul"],["k","31","Heimsbikarbrekkan á Rettenbachjökli (opnunarmótið í október)"],["b","38","Á Tiefenbachjökli frá Tiefenbachkogl"],["r","36","Rauð á Tiefenbachjökli frá Seiterkar"],["b","34","Frá Seiterkar-lyftunni niður á Rettenbachjökul"],["b","30","Niður Rettenbachtal frá jöklinum, um 6 km"]],
   lunches:["gletscher","tiefenbach","huhner","rotkogl"],
   tips:["Jöklarnir eru hátt og berskjaldaðir. Veljið bjartan og lygnan dag og klæðið ykkur vel: frostið getur farið undir -15° um áramótin.","Leggið af stað heim af jöklunum ekki seinna en kl. 15. Leiðin niður er löng og það dimmir snemma."]},
  big3:{id:"big3",zone:"ME",chip:"BIG3 Rally",title:"BIG3 Rally – þrír 3000 m tindar á einum degi",
@@ -2527,8 +2718,8 @@ const AREAS={
    ["12:30","Hádegismatur","Á jöklinum eða í Hühnersteign á leiðinni niður 30."],
    ["13:45","Niður Rettenbachtal","Bláa 30 niður að Rettenbachtal og A17-stólalyftan upp, svo 1b yfir að Gaislachkogl Mittelstation."],
    ["14:30","BIG3 nr. 3: Gaislachkogl","Gaislachkoglbahn II upp (3058 m), pallurinn á þaki ice Q."],
-   ["15:15","Heim","Brekka 1 niður og svo 10 og 9 að Gaislachkogl Tal, eða 1b, 6, 7, 22 og 21a í miðbæinn."]],
-  runs:[["b","32","Frá Schwarze Schneid"],["b","38","Frá Tiefenbachkogl niður á Tiefenbachjökul"],["b","34","Frá göngunum á Rettenbachjökul"],["b","30","Niður Rettenbachtal"],["r","1","Frá Gaislachkogl niður að Mittelstation"]],
+   ["15:15","Heim","Brekka 1 niður og svo 10 og 9 að Gaislachkogl Tal, eða 1b, 6, 7a, 22 og 21a í miðbæinn."]],
+  runs:[["b","32","Frá Schwarze Schneid"],["b","38","Frá Tiefenbachkogl niður á Tiefenbachjökul"],["b","34","Frá Seiterkar-lyftunni á Rettenbachjökul"],["b","30","Niður Rettenbachtal"],["r","1","Frá Gaislachkogl niður að Mittelstation"]],
   lunches:["schwarzkogl","gletscher","huhner","tiefenbach"],
   tips:["Aðeins í góðu veðri: í roki loka Gletscherexpress, Schwarze Schneid og Gaislachkoglbahn II fyrstar.","Skráið passann í Sölden Winter Challenge á soelden.com, þá er ferðin skráð sjálfkrafa.","Ef hópurinn er seinn: sleppið Tiefenbach og farið beint niður 30."]},
  gurgl:{id:"gurgl",zone:"CO",chip:"Gurgl",title:"Obergurgl-Hochgurgl",
@@ -3270,7 +3461,7 @@ function renderHome(){
  if(typeof HOMESEGS!=="undefined"&&HOMESEGS&&HOMESEGS[homeSel])mountRoute($("#homeMap"),HOMESEGS[homeSel],{aspect:1.3,duration:7000});
 }
 renderHome();
-setInterval(()=>{if(!$("#tab-heim").hidden&&homeSel)renderHome()},60000);
+setInterval(()=>{if($("#tab-heim").hidden||!homeSel||!HOME[homeSel])return;const e=$("#homeRoute .leave"),q=leaveStatus(HOME[homeSel].leave);if(e){e.className="leave "+q.cls;e.textContent=q.txt}},60000);
 
 /* ===== Staðanafnaskrá – lyftu-, brekku- og staðanöfn af Sölden-kortinu, flokkuð eftir því hvaðan leiðin heim byrjar ===== */
 var GZ={
@@ -3348,16 +3539,26 @@ $("#whereForm").addEventListener("submit",e=>{e.preventDefault();askHome($("#whe
 
 /* ===== Leiðakort 2.0 – teiknað eftir afstöðu á Sölden-kortinu ===== */
 var RN={
- HOT:[1254,1227,1377,"Hotel Tyrolerhof",1],GTA:[1431,1218,1350,"Giggijoch Tal",1],POS:[1243,1194,1377,"Miðbærinn (21a)",1],GIG:[1601,688,2284,"Giggijoch",1],HOS:[1664,770,2090,"Hochsölden",1],RTV:[1623,866,1800,"Rotkogl-dalstöð",0],ROJ:[1306,490,2662,"Rotkogljoch",1],SCK:[1170,528,2450,"Einzeiger (neðst)",0],EIN:[1099,446,2700,"Einzeiger (efst)",1],RTT:[1080,814,1950,"Rettenbachtal",1],LGB:[1055,868,1850,"Langegg (neðst)",0],RET:[922,480,2675,"Rettenbachjökull",1],RJ:[853,382,2986,"Rettenbachjoch",1],SSN:[567,266,3340,"Schwarze Schneid",1],TUN:[561,357,3250,"Skíðagöngin",0],TBK:[489,281,3250,"Tiefenbachkogl",1],TBG:[303,551,2796,"Tiefenbachjökull",1],GKG:[570,521,3058,"Gaislachkogl",1],GMS:[620,784,2174,"Gaislachkogl Mittelstation",1],GRT:[833,656,2550,"Gratl (efst)",0],GRB:[797,797,2150,"Gratl (neðst)",0],A17:[919,688,2450,"A17 (efst)",0],WAK:[479,669,2700,"Wasserkar",1],WKB:[624,922,1950,"Wasserkar (neðst)",0],GAL:[207,938,1982,"Gaislachalm",1],INW:[879,1095,1480,"Innerwald",1],GTL:[661,1181,1363,"Gaislachkogl Tal",1]
+ HOT:[1254,1227,1377,"Hotel Tyrolerhof",1],GTA:[1431,1218,1350,"Giggijoch Tal",1],POS:[1243,1194,1377,"Miðbærinn (21a)",1],GIG:[1601,688,2284,"Giggijoch",1],HOS:[1664,770,2090,"Hochsölden",1],RTV:[1623,866,1800,"Rotkogl-dalstöð",0],ROJ:[1306,490,2662,"Rotkogljoch",1],SCK:[1170,528,2450,"Einzeiger (neðst)",0],EIN:[1099,446,2700,"Einzeiger (efst)",1],RTT:[1080,814,1950,"Rettenbachtal",1],LGB:[1055,868,1850,"Langegg (neðst)",0],RET:[922,480,2675,"Rettenbachjökull",1],RJ:[853,382,2986,"Rettenbachjoch",1],SSN:[567,266,3340,"Schwarze Schneid",1],TUN:[560,470,3040,"Seiterkar (efst)",0],TBK:[489,281,3250,"Tiefenbachkogl",1],TBG:[303,551,2796,"Tiefenbachjökull",1],GKG:[570,521,3058,"Gaislachkogl",1],GMS:[620,784,2174,"Gaislachkogl Mittelstation",1],GRT:[833,656,2550,"Gratl (efst)",0],GRB:[797,797,2150,"Gratl (neðst)",0],A17:[919,688,2450,"A17 (efst)",0],WAK:[479,669,2700,"Wasserkar",1],WKB:[624,922,1950,"Wasserkar (neðst)",0],GAL:[207,938,1982,"Gaislachalm",1],INW:[879,1095,1480,"Innerwald",1],GTL:[661,1181,1363,"Gaislachkogl Tal",1]
 };
 var MW=1913,MH=1352,HOTELK="HOT";
 var RPEAKS=[[407,52,"Wildspitze 3774"],[371,156,"Mutkogl 3312"],[798,195,"Hint. Brunnenkogl 3440"],[1155,302,"Karleskogl 3103"],[1505,300,"Schwarzkogl 3018"],[1866,345,"Rofelewand 3554"]];
 var RTOWNS=[[1185,1255,"Sölden"],[1450,1330,"Rechenau"],[700,1290,"Windau"]];
 var RCOL={b:"#2f7de1",r:"#e0393e",k:"#1b1f24",g:"#2aa45c",w:"#8a9bb0"};
+/* mældur hæðarferill hvers liðar (BEV): 2 stafir á punkt, (h−1200)/2 í 36-kerfi. KMM = mæld lengd brekku í km */
+var SEGZ={"GTA>HOT>Gangur um 250 m eftir Dorfstraße að hótelinu":"2120212121212122222223","POS>HOT>Farðu út af 21a þar sem hún liggur fram hjá hótelinu (um 40 m) og gakktu síðasta spölinn":"2h2f2d2928262423232323","GTL>HOT>Skíðarútan inn í miðbæinn (lyftupassinn gildir)":"2827252424242322222223","RTT>POS>7a yfir á 22, svo 22 og 21a (rauðar) niður í miðbæinn":"ai9w8a7e796m5y51463c2h","RET>RTT>30 (blá) niður Rettenbachtal":"kej5hafyezeddld1ckboai","GTA>GIG>Giggijochbahn":"21ex","GIG>ROJ>Silberbrünnl-stólalyftan":"ezkd","ROJ>GIG>13":"kcjoj3iji0hlhagmfvf4ex","ROJ>LGB>11":"kcj0hzgsfseccsbdauae9t","LGB>ROJ>Langegg-kláfurinn":"9tk8","ROJ>GIG>12 og 16":"kcjfiuibhihcgxgefpf7ex","GIG>HOS>19":"exezezeueldydkd2ctckc9","HOS>GIG>Hochsölden-Rotkoglbahn":"c9f1","GIG>GTA>19 og 21 – dalbrekkan heim":"exesd7c3an947p684t3o21","GTL>GMS>Gaislachkoglbahn I":"28dh","GMS>GKG>Gaislachkoglbahn II":"dhpk","GKG>GMS>1 og 1b":"pko8n4m0koich3gkfce6dh","GMS>WKB>3b":"dhcuc1bobcayala89v9e91","WKB>WAK>Wasserkar-stólalyftan":"91h0","WAK>GAL>2":"h0gfftfaeedscxchbharae","GAL>WAK>Heidebahn-stólalyftan":"aegw","WAK>GMS>3a":"h0gqggg4ftfff3ele3dmdh","GKG>GRB>1 og 4":"pkocnjmolokij2i5geefcv","GRB>GRT>Gratl-stólalyftan (ný)":"cvii","GRT>RTT>1b og 6 yfir til Rettenbachtal":"ijhth0gofvekcwcbbqb6ai","ROJ>SCK>23":"kck0jlj8j2ivioigiai5i1","SCK>EIN>Einzeiger-stólalyftan":"i1lp","EIN>RET>Gletscherexpress-kláfurinn":"lkke","RET>SSN>Schwarze Schneidbahn I + II":"kfse","SSN>RET>32 og 33":"ses4rbqfpmp5o8mml6klke","SSN>TBG>Skíðagöngin og 38 niður á Tiefenbachjökul":"ses2rwr2qdpkomnsncmvm3","TBG>TBK>Tiefenbachbahn":"m3se","TBK>TBG>38":"sermqtqbpmouo1nhn7msm3","TBG>TUN>Seiterkar-stólalyftan":"m4pn","TUN>RET>34":"pnotnzn5m8ldktkdk9kake","RTT>A17>A17-stólalyftan":"aigk","A17>GMS>1b yfir að Mittelstation":"glg7fvflf3eqefe6dxdkdh","GKG>GMS>1":"pkobnfmilajsi5hrfwemdh","GMS>GTL>10 og 9 niður í dalinn":"dhbp9o8k7b6b594m483f28","GMS>INW>10":"dhbua58x7x6z62584m4b3n","INW>GTL>9":"3n3l3j3i3f392u2k2d2828","GMS>GTL>3b, 10 og 9":"dhbnaj9a816v5m4r4a3h28","GTL>GTA>Skíðarútan að Giggijochbahn":"2827252423222221222121","HOS>GTA>21 í gegnum skóginn":"c9b9a89383735z52423821","GIG>GTA>19 og 21 (rauðar) – dalbrekkan heim að Giggijoch Tal":"exesd7c3an947p684t3o21","HOS>GTA>21 (rauð) niður að Giggijoch Tal":"c9b9a89383735z52423821","ROJ>GIG>13 (blá) niður á Giggijoch":"kcjoj3iji0hlhagmfvf4ex","SCK>ROJ>D50-stólalyftan (ný) upp að Rotkogljoch":"i2ka","SSN>RET>32 og 33 (bláar) niður á Rettenbachjökul":"ses4rbqfpmp5o8mml6klke","TBG>TUN>Seiterkar-stólalyftan upp á Seiterjöchl":"m4pn","TUN>RET>34 (blá) niður á Rettenbachjökul":"pnotnzn5m8ldktkdk9kake","GKG>GMS>1 (rauð) niður að Mittelstation":"pkobnfmilajsi5hrfwemdh","GMS>RTT>1b og 6 (bláar) yfir til Rettenbachtal":"dhdhdacyclc9bwbnbbauai","WAK>GMS>3a (blá) niður að Mittelstation":"h0gqggg4ftfff3ele3dmdh","GAL>GTL>8, 10 og 9 (bláar) niður að Gaislachkogl Tal":"ae9384766g645j4r4a3h28","INW>GTL>9 (blá) niður að Gaislachkogl Tal":"3n3l3j3i3f392u2k2d2828","LGB>RTT>Yfir í Rettenbachtal":"9t9x9za2a5a8abacafaiai","RET>RJ>Schwarze Schneidbahn I":"kfot","RJ>RET>33":"otobnzn7mblml2kqkkkeke","RET>EIN>Gletscherexpress-kláfurinn (til baka)":"kelk","EIN>SCK>24":"lplakuknk1jnjaj2iuigi1","GRT>GRB>4 eða 5":"iji9hmh1gifvfbeidtd4cv","GMS>GRB>6 að Gratl":"dhdjdidhdfdcd8d4d0cvcv","WAK>WKB>3 (svört)":"h0gifkekdgcmbsaza59h91","GTA>HOT>Gangur um 250 m að hótelinu":"2120212121212122222223","HOT>GTA>Gangur um 250 m að Giggijochbahn":"2322222221212121212021","HOT>GTL>Skíðarútan að Gaislachkoglbahn":"2322222223242425252728"};
+var KMM={"RTT>POS>7a yfir á 22, svo 22 og 21a (rauðar) niður í miðbæinn":3.0,"RET>RTT>30 (blá) niður Rettenbachtal":5.0,"ROJ>GIG>13":1.9,"ROJ>LGB>11":3.3,"ROJ>GIG>12 og 16":1.9,"GIG>HOS>19":1.3,"GIG>GTA>19 og 21 – dalbrekkan heim":4.4,"GKG>GMS>1 og 1b":4.5,"GMS>WKB>3b":1.5,"WAK>GAL>2":2.3,"WAK>GMS>3a":0.8,"GKG>GRB>1 og 4":3.7,"GRT>RTT>1b og 6 yfir til Rettenbachtal":3.2,"ROJ>SCK>23":1.1,"SSN>RET>32 og 33":2.4,"SSN>TBG>Skíðagöngin og 38 niður á Tiefenbachjökul":2.6,"TBK>TBG>38":2.2,"TUN>RET>34":2.0,"A17>GMS>1b yfir að Mittelstation":1.4,"GKG>GMS>1":4.0,"GMS>GTL>10 og 9 niður í dalinn":4.2,"GMS>INW>10":3.6,"INW>GTL>9":0.7,"GMS>GTL>3b, 10 og 9":4.6,"HOS>GTA>21 í gegnum skóginn":3.1,"GIG>GTA>19 og 21 (rauðar) – dalbrekkan heim að Giggijoch Tal":4.4,"HOS>GTA>21 (rauð) niður að Giggijoch Tal":3.1,"ROJ>GIG>13 (blá) niður á Giggijoch":1.9,"SSN>RET>32 og 33 (bláar) niður á Rettenbachjökul":2.4,"TUN>RET>34 (blá) niður á Rettenbachjökul":2.0,"GKG>GMS>1 (rauð) niður að Mittelstation":4.0,"GMS>RTT>1b og 6 (bláar) yfir til Rettenbachtal":1.9,"WAK>GMS>3a (blá) niður að Mittelstation":0.8,"GAL>GTL>8, 10 og 9 (bláar) niður að Gaislachkogl Tal":4.5,"INW>GTL>9 (blá) niður að Gaislachkogl Tal":0.7,"LGB>RTT>Yfir í Rettenbachtal":0.4,"RJ>RET>33":1.2,"EIN>SCK>24":1.3,"GRT>GRB>4 eða 5":1.3,"GMS>GRB>6 að Gratl":0.7,"WAK>WKB>3 (svört)":1.7};
+/* lyklar eru íslensku heitin; SKN: þýtt heiti → íslenskt (fyllt út í þýddu útgáfunum) */
+var SKN={};
+function segK(f,t,n){const k=f+">"+t+">"+n;return SKN[k]||k}
+function segG(s){const g=segK(s.f,s.to,s.n);if(SEGZ[g])return g;const p=s.f+">"+s.to+">";return Object.keys(SEGZ).find(k=>k.startsWith(p))||g}
+function segZ(g){const q=SEGZ[g];return q?q.match(/../g).map(x=>parseInt(x,36)*2+1200):null}
+function segAlt(s,u){const z=segZ(segG(s))||[RN[s.f][2],RN[s.to][2]],f=Math.max(0,Math.min(1,u))*(z.length-1),i=Math.min(z.length-2,Math.floor(f));return z[i]+(z[i+1]-z[i])*(f-i)}
+function isNum(v){return Math.round(v).toString().replace(/\B(?=(\d{3})+$)/g,".")}
 /* segment: [type, from, to, name, color(run), km(run), laps] */
-function S(t,f,to,n,c,km,laps){return{t,f,to,n,c:c||null,km:km||0,laps:laps||1}}
-var W_HOT=S("run","GTA","HOT","Gangur um 250 m eftir Dorfstraße að hótelinu","w",0.25,1),W_POS=S("run","POS","HOT","Gangur um miðbæinn að hótelinu","w",0.3,1),W_BUS=S("run","GTL","HOT","Skíðarútan inn í miðbæinn (lyftupassinn gildir)","w",2,1);
-var R_HOME7=S("run","RTT","POS","7 (svört, stutt), 22 og 21a (rauðar) niður í miðbæinn","k",5.5,1),R_30=S("run","RET","RTT","30 (blá) niður Rettenbachtal","b",6,1);
+function S(t,f,to,n,c,km,laps){return{t,f,to,n,c:c||null,km:KMM[segK(f,to,n)]||km||0,laps:laps||1}}
+var W_HOT=S("run","GTA","HOT","Gangur um 250 m eftir Dorfstraße að hótelinu","w",0.25,1),W_POS=S("run","POS","HOT","Farðu út af 21a þar sem hún liggur fram hjá hótelinu (um 40 m) og gakktu síðasta spölinn","w",0.1,1),W_BUS=S("run","GTL","HOT","Skíðarútan inn í miðbæinn (lyftupassinn gildir)","w",2,1);
+var R_HOME7=S("run","RTT","POS","7a yfir á 22, svo 22 og 21a (rauðar) niður í miðbæinn","r",5.5,1),R_30=S("run","RET","RTT","30 (blá) niður Rettenbachtal","b",6,1);
 var PLANS={
  giggi:{lunchAfter:6,segs:[S("lift","GTA","GIG","Giggijochbahn"),S("lift","GIG","ROJ","Silberbrünnl-stólalyftan"),S("run","ROJ","GIG","13","b",3.5,2),S("lift","GIG","ROJ","Silberbrünnl-stólalyftan"),S("run","ROJ","LGB","11","r",4.5,1),S("lift","LGB","ROJ","Langegg-kláfurinn"),S("run","ROJ","GIG","12 og 16","r",3,1),S("run","GIG","HOS","19","r",1.5,1),S("lift","HOS","GIG","Hochsölden-Rotkoglbahn"),S("run","GIG","GTA","19 og 21 – dalbrekkan heim","r",6,1),W_HOT]},
  gaislach:{lunchAfter:7,segs:[S("lift","GTL","GMS","Gaislachkoglbahn I"),S("lift","GMS","GKG","Gaislachkoglbahn II"),S("run","GKG","GMS","1 og 1b","r",5,1),S("run","GMS","WKB","3b","b",1.5,1),S("lift","WKB","WAK","Wasserkar-stólalyftan"),S("run","WAK","GAL","2","b",4,1),S("lift","GAL","WAK","Heidebahn-stólalyftan"),S("run","WAK","GMS","3a","b",3,1),S("lift","GMS","GKG","Gaislachkoglbahn II"),S("run","GKG","GRB","1 og 4","r",4,1),S("lift","GRB","GRT","Gratl-stólalyftan (ný)"),S("run","GRT","RTT","1b og 6 yfir til Rettenbachtal","b",3,1),R_HOME7,W_POS]},
@@ -3372,7 +3573,7 @@ var HOMESEGS={
  schwarzkogl:[S("lift","SCK","ROJ","D50-stólalyftan (ný) upp að Rotkogljoch"),S("run","ROJ","GIG","13 (blá) niður á Giggijoch","b",3.5,1),S("run","GIG","GTA","19 og 21 (rauðar) – dalbrekkan heim að Giggijoch Tal","r",6,1),W_HOT],
  schwarzeschneid:[S("run","SSN","RET","32 og 33 (bláar) niður á Rettenbachjökul","b",5,1),R_30,R_HOME7,W_POS],
  rettenbach:[R_30,R_HOME7,W_POS],
- tiefenbach:[S("lift","TBG","TUN","Seiterkar-stólalyftan upp að göngunum"),S("run","TUN","RET","34 (blá) niður á Rettenbachjökul","b",4,1),R_30,R_HOME7,W_POS],
+ tiefenbach:[S("lift","TBG","TUN","Seiterkar-stólalyftan upp á Seiterjöchl"),S("run","TUN","RET","34 (blá) niður á Rettenbachjökul","b",4,1),R_30,R_HOME7,W_POS],
  rettenbachtal:[R_HOME7,W_POS],
  gaislachkogl:[S("run","GKG","GMS","1 (rauð) niður að Mittelstation","r",4,1),S("run","GMS","RTT","1b og 6 (bláar) yfir til Rettenbachtal","b",3,1),R_HOME7,W_POS],
  mittelstation:[S("run","GMS","RTT","1b og 6 (bláar) yfir til Rettenbachtal","b",3,1),R_HOME7,W_POS],
@@ -3381,12 +3582,13 @@ var HOMESEGS={
  innerwald:[S("run","INW","GTL","9 (blá) niður að Gaislachkogl Tal","b",1.5,1),W_BUS],
  gaislachtal:[W_BUS]
 };
-function planStats(segs){let km=0,vert=0,lifts=0;segs.forEach(s=>{if(s.t==="run"){km+=s.km*s.laps;vert+=Math.max(0,RN[s.f][2]-RN[s.to][2])*s.laps}else lifts++});
+function planStats(segs){let km=0,vert=0,lifts=0;segs.forEach(s=>{if(s.t==="run"){if(s.c==="w")return;km+=s.km*s.laps;vert+=Math.max(0,segAlt(s,0)-segAlt(s,1))*s.laps}else lifts++});
  segs.forEach(s=>{if(s.t==="run"&&s.laps>1)lifts+=s.laps-1});return{km,vert,lifts}}
 function fmtKm(v){return v.toLocaleString("is-IS",{maximumFractionDigits:1,minimumFractionDigits:v%1?1:0})}
 
 var ORELLE2_SRC="kort-jokull.jpg";
 var ORELLE_SRC="kort-gurgl.jpg";
+/* einfalda varakortið: opinbera kortið undir leiðinni, aðeins sótt ef nýju kortin komast ekki í gang */
 var KORT3D_SRC="kort-3d.jpg";
 var SKYL={s:1,y:[0,0]};
 function shortN(n){return String(n).replace(/\s*\([^)]*\)/g,"")}
@@ -3451,6 +3653,8 @@ function mountRoute(host,segs,opt){
  const narrow=Math.min(host.clientWidth||9999,window.innerWidth||9999)<560;const AR=narrow?1.05:(opt.aspect||1.45);let w=x1-x0,h=y1-y0;if(w/h<AR){const nw=h*AR;x0-=(nw-w)/2;w=nw}else{const nh=w/AR;y0-=(nh-h)/2;h=nh}
  if(w<620){const k=620/w;const cx=x0+w/2,cy=y0+h/2;w*=k;h*=k;x0=cx-w/2;y0=cy-h/2}
  const fs=w/(narrow?34:48);
+ /* einfalda kortið heldur sínum hlutföllum; 3D og myndbandið fá hærri flöt í síma */
+ const vbK=[x0,y0,w,h].map(v=>v.toFixed(0)).join(" "),hT=narrow?w/.86:h,vbT=[x0,y0+(h-hT)/2,w,hT].map(v=>v.toFixed(0)).join(" ");
  // stats
  const st=planStats(segs);
  // svg
@@ -3475,26 +3679,27 @@ function mountRoute(host,segs,opt){
  const peakSvg=RPEAKS.filter(([x,y])=>vis(x,y)).map(([x,y,n])=>`<g transform="translate(${x} ${y})" opacity=".75"><path d="M${-fs*.4},0 L0,${-fs*.6} L${fs*.4},0Z" fill="#6f8aa6"/><text y="${-fs*.85}" text-anchor="middle" font-size="${fs*.62}" fill="#4d6680" font-family="Barlow Condensed,sans-serif" font-weight="600" letter-spacing=".06em">${esc(n.toUpperCase())}</text></g>`).join("")
   +RTOWNS.filter(([x,y])=>vis(x,y)).map(([x,y,n])=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${fs*.62}" fill="#55708a" font-family="Barlow Condensed,sans-serif" font-weight="600" letter-spacing=".05em">${esc(n.toUpperCase())}</text>`).join("");
  host.innerHTML=`<div class="rm">
-  <div class="rm-stats"><div><b>${fmtKm(st.km)}</b><span>km á skíðum (áætl.)</span></div><div><b>${st.vert.toLocaleString("is-IS")}</b><span>m fall</span></div><div><b>${st.lifts}</b><span>lyftuferðir</span></div></div>
-  <div class="rm-stage">
+  <div class="rm-stats"><div><b>${fmtKm(st.km)}</b><span>km af brekkum</span></div><div><b>${isNum(st.vert)}</b><span>m fall</span></div><div><b>${st.lifts}</b><span>lyftuferðir</span></div></div>
+  <div class="rm-stage${narrow?" nar":""}">
    <svg class="rm-svg" viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${w.toFixed(0)} ${h.toFixed(0)}" role="img" aria-label="Leiðakort: ${esc(segs.map(s=>s.n).join(", "))}">
-    ${rBg()}<image href="${KORT3D_SRC}" x="0" y="0" width="1913" height="1352" preserveAspectRatio="none"/><rect x="-300" y="-400" width="2600" height="1800" fill="#f4f8fc" opacity=".32"/>
+    ${rBg()}<image data-src="${KORT3D_SRC}" x="0" y="0" width="1913" height="1352" preserveAspectRatio="none"/><rect x="-300" y="-400" width="2600" height="1800" fill="#f4f8fc" opacity=".32"/>
     <g class="rm-route">${segSvg}</g>
     <path class="rm-done" d="${rd(allPts)}" fill="none" stroke="#ffd34d" stroke-width="${fs*.2}" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
     ${nodeSvg}
     <g class="rm-labels">${labSvg}</g>
     <g class="rm-marker"><circle r="${fs*1.15}" fill="#ff5a36" opacity=".25"><animate attributeName="r" values="${fs*.9};${fs*1.7};${fs*.9}" dur="1.6s" repeatCount="indefinite"/></circle><circle r="${fs*.62}" fill="#ff5a36" stroke="#fff" stroke-width="${fs*.2}"/></g>
    </svg>
-   <div class="rm-3d" hidden><canvas></canvas><div class="rm-3dl"></div><div class="rm-zoom"><button type="button" data-z="in" aria-label="Þysja inn">+</button><button type="button" data-z="out" aria-label="Þysja út">−</button><button type="button" data-z="fit" aria-label="Fylgja leiðinni">◎</button></div><div class="rm-3dhint">Dragðu til að snúa · klíptu til að þysja</div></div>
-   <div class="rm-mode" role="group" aria-label="Sýn"><button type="button" data-m="2d" aria-pressed="true">Kort</button><button type="button" data-m="3d" aria-pressed="false">3D</button></div><button type="button" class="rm-fsbtn" aria-label="Opna kortið á öllum skjánum"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+   <div class="rm-3d" hidden><div class="rm-zoom"><button type="button" data-z="in" aria-label="Þysja inn">+</button><button type="button" data-z="out" aria-label="Þysja út">−</button><button type="button" data-z="fit" aria-label="Öll leiðin eða fylgja henni eftir">◎</button></div><div class="rm-3dhint" hidden></div></div>
+   <div class="rm-mode" role="group" aria-label="Sýn"><button type="button" data-m="3d" aria-pressed="true">3D</button><button type="button" data-m="ski" aria-pressed="false">Skíðamaður</button><button type="button" data-m="kort" aria-pressed="false">Kort</button></div><button type="button" class="rm-fsbtn" aria-label="Opna kortið á öllum skjánum"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
    <div class="rm-hud"><span class="rm-clock"${opt.lunchAfter==null?" hidden":""} title="Áætlaður tími dags á leiðinni">kl. 09:00</span><span class="rm-now"></span></div>
    <div class="rm-badge" hidden>Hádegismatur</div>
+   <div class="rm-bar"><div class="rb-top"><span class="rb-t">0:00</span><div class="rb-trk" role="slider" tabindex="0" aria-label="Tímalína" aria-valuemin="0" aria-valuemax="100"><i class="rb-bg"></i><i class="rb-fg"></i><i class="rb-dot"></i><span class="rb-tip" hidden></span></div><span class="rb-t rb-t2">0:00</span></div><div class="rb-row"><button type="button" class="rb-play" aria-label="Spila eða gera hlé">❚❚</button><button type="button" data-j="-1" aria-label="Til baka um 10 sekúndur">−10 s</button><button type="button" data-j="1" aria-label="Áfram um 10 sekúndur">+10 s</button><button type="button" data-n="1" aria-label="Í næstu brekku eða lyftu">Næsta</button><button type="button" class="rb-spd" aria-label="Hraði">Hraði 1×</button></div></div>
   </div>
-  <div class="rm-legend">${[...new Set(segs.filter(s=>s.t==="run").map(s=>s.c||"b"))].map(c=>`<span><i class="lg-${c}"></i>${{b:"Blá brekka",r:"Rauð brekka",k:"Svört brekka",g:"Græn brekka",w:"Gangur / rúta"}[c]}</span>`).join("")}${segs.some(s=>s.t==="lift")?`<span><i class="lg-l"></i>Lyfta</span>`:""}<span><i class="lg-d"></i>Búið</span><span><i class="lg-p"></i>Þú</span>${segs.some(s=>s.to==="HOT")?`<span><i class="lg-h"></i>Hótelið</span>`:""}</div>
+  <div class="rm-legend">${[...new Set(segs.filter(s=>s.t==="run").map(s=>s.c||"b"))].map(c=>`<span><i class="lg-${c}"></i>${{b:"Blá brekka",r:"Rauð brekka",k:"Svört brekka",g:"Græn brekka",w:"Gangur / rúta"}[c]}</span>`).join("")}${segs.some(s=>s.t==="lift")?`<span><i class="lg-l"></i>Lyfta</span>`:""}<span class="lg-old"><i class="lg-d"></i>Búið</span><span><i class="lg-p"></i>Þú</span>${segs.some(s=>s.to==="HOT")?`<span><i class="lg-h"></i>Hótelið</span>`:""}<small class="rm-cred">Landslag: © BEV · Brekkur: © OpenStreetMap</small></div>
   <div class="rm-ctrl">
    <button type="button" class="rm-play" aria-label="Spila">❚❚</button>
    <input type="range" class="rm-seek" min="0" max="1000" value="0" aria-label="Staða á leiðinni">
-   <span class="rm-live"><b class="rm-km">0</b> km · <b class="rm-alt">${RN[segs[0].f][2]}</b> m</span>
+   <span class="rm-live"><b class="rm-km">0</b> km · <b class="rm-alt">${isNum(Math.round(segAlt(segs[0],0)))}</b> m</span>
   </div>
   <div class="rm-opts">
     <span class="rm-ok">Hraði</span><span class="rm-spd" role="group" aria-label="Hraði á afspilun"><button type="button" data-s="0.5">½×</button><button type="button" data-s="1">1×</button><button type="button" data-s="2">2×</button><button type="button" data-s="3">3×</button></span>
@@ -3503,11 +3708,11 @@ function mountRoute(host,segs,opt){
     <p class="rm-vnote" hidden></p>
    </div>
   <svg class="rm-prof" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"></svg>
-  <ol class="rm-steps">${segs.map((s,i)=>`<li data-i="${i}"><span class="rs-ic ${s.t}">${s.t==="lift"?STEPICON.lift:STEPICON.run}</span><span class="rs-tx"><b>${esc(s.n)}</b><small>${s.t==="lift"?`${esc(RN[s.f][3]||"")} → ${esc(RN[s.to][3]||"")} · upp ${Math.max(0,RN[s.to][2]-RN[s.f][2])} m`:`${{b:"Blá",r:"Rauð",k:"Svört",g:"Græn"}[s.c]||""} · ${s.laps>1?s.laps+"× ":""}${fmtKm(s.km)} km`}</small></span>${opt.lunchAfter===i?'<span class="rs-lunch">Hádegi</span>':""}</li>`).join("")}</ol>
+  <ol class="rm-steps">${segs.map((s,i)=>`<li data-i="${i}"><span class="rs-ic ${s.t}">${s.t==="lift"?STEPICON.lift:STEPICON.run}</span><span class="rs-tx"><b>${esc(s.n)}</b><small>${s.t==="lift"?`${esc(RN[s.f][3]||"")} → ${esc(RN[s.to][3]||"")} · upp ${isNum(Math.max(0,Math.round((segAlt(s,1)-segAlt(s,0))/10)*10))} m`:`${{b:"Blá",r:"Rauð",k:"Svört",g:"Græn"}[s.c]||""} · ${s.laps>1?s.laps+"× ":""}${fmtKm(s.km)} km`}</small></span>${opt.lunchAfter===i?'<span class="rs-lunch">Hádegi</span>':""}</li>`).join("")}</ol>
  </div>`;
  // profile
  const prof=host.querySelector(".rm-prof");const cum=[0];wts.forEach(v=>cum.push(cum[cum.length-1]+v));
- const altAt=(i,u)=>RN[segs[i].f][2]+(RN[segs[i].to][2]-RN[segs[i].f][2])*u;
+ const altAt=(i,u)=>segAlt(segs[i],u);
  const amin=1300,amax=3300,Y=a=>140-(a-amin)/(amax-amin)*125;
  let pp=[];segs.forEach((s,i)=>{for(let k=0;k<=10;k++){const u=k/10;pp.push([(cum[i]+wts[i]*u)/W*1000,Y(altAt(i,u))])}});
  let grid="";[1500,2000,2500,3000].forEach(a=>{grid+=`<line x1="0" x2="1000" y1="${Y(a)}" y2="${Y(a)}" stroke="currentColor" opacity=".12" vector-effect="non-scaling-stroke"/>`});
@@ -3525,8 +3730,10 @@ function mountRoute(host,segs,opt){
  done.style.strokeDasharray=totalPts;done.style.strokeDashoffset=totalPts;
  const cabinsEls=[...host.querySelectorAll(".cabins")];
  const reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
- const DUR=(opt.duration||Math.min(26000,Math.max(9000,segs.length*1900)))*1.8;
- let prog=0,playing=!reduce,last=null,lunchHold=0,v3=null,SPD=1,speakHold=false,curSeg=-1,speakTimer=0,guideOn=false;
+ const DUR=Math.max((opt.duration||Math.min(26000,Math.max(9000,segs.length*1900)))*1.8,segs.reduce((q,x)=>q+(x.t==="lift"?1.6:x.km),0)*2850);
+ let prog=0,playing=!reduce,last=null,lunchHold=0,v3=null,SPD=1,speakHold=false,curSeg=-1,speakTimer=0,guideOn=false,mode="3d",curI=0,curU=0,adv=false,resume=false,again=false,scrub=false;
+ /* hraði myndbandsins frá sjónarhóli skíðamanns: margfaldari á raunhraða */
+ const SKI={.5:1.5,1:3,2:5,3:7};
  const lunchFrac=opt.lunchAfter!=null&&opt.lunchAfter<segs.length?cum[opt.lunchAfter+1]/W:null;
  function setProg(p){prog=Math.max(0,Math.min(1,p));const t=prog*W;let i=0;while(i<segs.length-1&&cum[i+1]<t)i++;const u=Math.max(0,Math.min(1,(t-cum[i])/wts[i]));
   const g=geo[i].p,f=u*(g.length-1),k=Math.min(g.length-2,Math.floor(f)),r=f-k,x=g[k][0]+(g[k+1][0]-g[k][0])*r,y=g[k][1]+(g[k+1][1]-g[k][1])*r;
@@ -3534,8 +3741,8 @@ function mountRoute(host,segs,opt){
   // done path length up to here
   let acc=0;for(let j=0;j<i;j++)acc+=geo[j].L;acc+=geo[i].L*u;done.style.strokeDashoffset=Math.max(0,totalPts-acc);
   // km & alt
-  let km=0;for(let j=0;j<i;j++)if(segs[j].t==="run")km+=segs[j].km*segs[j].laps;if(segs[i].t==="run")km+=segs[i].km*segs[i].laps*u;
-  kmEl.textContent=fmtKm(Math.round(km*10)/10);altEl.textContent=Math.round(altAt(i,u)).toLocaleString("is-IS");
+  let km=0;for(let j=0;j<i;j++)if(segs[j].t==="run"&&segs[j].c!=="w")km+=segs[j].km*segs[j].laps;if(segs[i].t==="run"&&segs[i].c!=="w")km+=segs[i].km*segs[i].laps*u;
+  kmEl.textContent=fmtKm(Math.round(km*10)/10);altEl.textContent=isNum(Math.round(altAt(i,u)));
   // clock 09:00–16:15 with 1h lunch
   let minsDay=prog*(6.25*60);if(lunchFrac!=null&&prog>lunchFrac)minsDay+=60;const cm=9*60+Math.round(minsDay*(lunchFrac!=null?(6.25*60-60)/(6.25*60):1));
   clock.textContent="kl. "+String(Math.floor(cm/60)).padStart(2,"0")+":"+String(cm%60).padStart(2,"0");
@@ -3543,23 +3750,23 @@ function mountRoute(host,segs,opt){
   steps.forEach((li,j)=>{li.classList.toggle("on",j===i);li.classList.toggle("past",j<i)});
   rmls.forEach(el=>{const j=+el.dataset.i;el.classList.toggle("on",j===i);el.classList.toggle("past",j<i)});
   pmLine.setAttribute("x1",prog*1000);pmLine.setAttribute("x2",prog*1000);
-  if(v3)v3.set(i,u);
+  curI=i;curU=u;if(v3&&!adv)v3.set(i,u);bar&&bar();
   seek.value=Math.round(prog*1000);
   if(i!==curSeg){curSeg=i;if(playing&&guideOn)sayStep(i)}
  }
  function cabins(ts){cabinsEls.forEach(el=>{const i=+el.dataset.i,g=geo[i].p,a=g[0],b=g[g.length-1];let h="";for(let c=0;c<3;c++){const u=((ts/9000)+c/3)%1;const x=a[0]+(b[0]-a[0])*u,y=a[1]+(b[1]-a[1])*u;h+=`<rect x="${(x-fs*.3).toFixed(1)}" y="${(y+fs*.1).toFixed(1)}" width="${(fs*.6).toFixed(1)}" height="${(fs*.48).toFixed(1)}" rx="${fs*.1}" fill="${c%2?"#ff5a36":"#ffc531"}" stroke="#12263a" stroke-width="${fs*.05}"/>`}el.innerHTML=h})}
- function frame(ts){if(!host.isConnected)return;
+ function frame(ts){if(!wrap3.isConnected){if(v3)v3.dispose();return}
   if(last==null)last=ts;const dt=ts-last;last=ts;cabins(ts);
-  if(playing){
+  if(playing&&!scrub&&(rmEl.classList.contains("rm-var")||v3&&v3.own())){
    if(lunchHold>0){lunchHold-=dt;if(lunchHold<=0)badge.hidden=true}
-   else if(!speakHold){const np=prog+dt*SPD/DUR;if(lunchFrac!=null&&prog<lunchFrac&&np>=lunchFrac){setProg(lunchFrac);lunchHold=1400;badge.hidden=false;if(guideOn)speak(VL().lunch)}else setProg(np)}
-   if(prog>=1){playing=false;play.textContent="↻";play.setAttribute("aria-label","Spila aftur");if(guideOn)speak(segs[segs.length-1].to==="HOT"?VL().home:VL().end)}
+   else if(!speakHold){let np=prog+dt*SPD/DUR;if(mode!=="kort"&&!rmEl.classList.contains("rm-var")){const a=v3?v3.adv(Math.min(100,dt)/1000*(mode==="ski"?SKI[SPD]:SPD)):null;np=!a?prog:a.end?1:(cum[a.i]+wts[a.i]*a.u)/W+(a.u===0&&a.i?1e-7:0);adv=!!a}if(lunchFrac!=null&&prog<lunchFrac&&np>=lunchFrac){setProg(lunchFrac);lunchHold=1400;badge.hidden=false;if(guideOn)speak(VL().lunch)}else setProg(np);adv=false}
+   if(prog>=1){playing=false;if(v3)v3.done();play.textContent="↻";play.setAttribute("aria-label","Spila aftur");if(guideOn)speak(segs[segs.length-1].to==="HOT"?VL().home:VL().end)}
   }
   requestAnimationFrame(frame)}
- play.addEventListener("click",()=>{if(prog>=1){setProg(0)}playing=!playing;play.textContent=playing?"❚❚":"▶";play.setAttribute("aria-label",playing?"Gera hlé":"Spila")});
- seek.addEventListener("input",()=>{playing=false;play.textContent="▶";badge.hidden=true;lunchHold=0;setProg(seek.value/1000)});
- steps.forEach(li=>li.addEventListener("click",()=>{playing=false;play.textContent="▶";badge.hidden=true;setProg(cum[+li.dataset.i]/W+.0001);if(guideOn)sayStep(+li.dataset.i)}));
- seek.addEventListener("change",()=>{if(guideOn)sayStep(curSeg)});
+ play.addEventListener("click",()=>{if(prog>=1){setProg(0)}playing=!playing;play.textContent=playing?"❚❚":"▶";play.setAttribute("aria-label",playing?"Gera hlé":"Spila");if(playing&&v3){if(!v3.own())setMode(mode,true);v3.play()}});
+ seek.addEventListener("input",()=>{if(playing||prog>=1)again=true;playing=false;play.textContent="▶";badge.hidden=true;lunchHold=0;setProg(seek.value/1000);if(v3)v3.seekTo()});
+ steps.forEach(li=>li.addEventListener("click",()=>{playing=mode==="ski"&&!!v3;play.textContent=playing?"❚❚":"▶";badge.hidden=true;lunchHold=0;setProg(cum[+li.dataset.i]/W+1e-7);if(v3)v3.focus();if(playing){const st=wrap3.closest(".rm-stage"),b=st.getBoundingClientRect();if(b.bottom<120||b.top>innerHeight-120)st.scrollIntoView({behavior:"smooth",block:"center"})}if(guideOn)sayStep(+li.dataset.i)}));
+ seek.addEventListener("change",()=>{if(guideOn)sayStep(curSeg);if(again){again=false;if(prog<.999)play.click()}});
  // ---- Hraði ----
  const spdBtns=[...host.querySelectorAll(".rm-spd button")];
  function setSpd(v){SPD=v;spdBtns.forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.s===v)));try{localStorage.setItem("so-spd",String(v))}catch(e){}}
@@ -3589,24 +3796,55 @@ function mountRoute(host,segs,opt){
   if(guideOn){loadVoices();vSel.hidden=voices.length<2;vNote.hidden=!vNote.textContent;speak(stepText(Math.max(0,curSeg)),playing)}else{vSel.hidden=true;vNote.hidden=true;try{SS.cancel()}catch(e){}speakHold=false}});
  vSel.addEventListener("change",()=>{try{localStorage.setItem("so-voice",vSel.value)}catch(e){}if(guideOn)speak(stepText(Math.max(0,curSeg)))});
 
- // 2D / 3D toggle
- const modeBtns=[...host.querySelectorAll(".rm-mode button")],svgEl=host.querySelector(".rm-svg"),wrap3=host.querySelector(".rm-3d");
- 
+ // 3D · Skíðamaður · Kort (einfalda kortið)
+ const modeBtns=[...host.querySelectorAll(".rm-mode button")],svgEl=host.querySelector(".rm-svg"),wrap3=host.querySelector(".rm-3d"),rmEl=host.querySelector(".rm"),stageEl0=host.querySelector(".rm-stage"),hint=host.querySelector(".rm-3dhint");
  const errEl=document.createElement("p");errEl.className="rm-err";errEl.hidden=true;host.querySelector(".rm-legend").after(errEl);
- const me={host,off(){if(v3){try{v3.dispose()}catch(e){}v3=null}if(!wrap3.hidden){wrap3.hidden=true;svgEl.style.visibility="";modeBtns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.m==="2d")))}}};
- T3.live=(T3.live||[]).filter(o=>o.host.isConnected);T3.live.push(me);
- async function setMode(m,keep){modeBtns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.m===m)));
-  if(m==="3d"){if(!webglOK()){modeBtns[1].disabled=true;modeBtns[1].textContent="3D ekki í boði";setMode("2d",true);return}
-   T3.live.forEach(o=>{if(o!==me)o.off()});
-   wrap3.hidden=false;svgEl.style.visibility="hidden";errEl.hidden=true;
-   if(!v3){wrap3.classList.add("loading");try{await new Promise(r=>setTimeout(r,30));v3=create3D(svgEl.closest(".rm-stage"),segs,geo,{isPlaying:()=>playing});setProg(prog)}
-    catch(e){console.error(e);v3=null;wrap3.classList.remove("loading");wrap3.hidden=true;svgEl.style.visibility="";modeBtns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.m==="2d")));
-     errEl.textContent="3D-kortið náði ekki að hlaðast ("+String((e&&e.message)||"óþekkt villa").slice(0,140)+"). Ýttu aftur á 3D til að reyna aftur.";errEl.hidden=false;return}
-    wrap3.classList.remove("loading")}
-   else v3.refollow()}
-  else{wrap3.hidden=true;svgEl.style.visibility=""}
-  if(!keep)try{localStorage.setItem("so-mode",m)}catch(e){}}
- modeBtns.forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
+ const HINT={"3d":"Dragðu til að snúa · ◎ sýnir alla leiðina",ski:"Ýttu á myndina til að stöðva eða spila",kort:""};let hintT=0,tries=0;
+ function showSvg(on,msg){rmEl.classList.toggle("rm-var",on);svgEl.style.visibility=on?"":"hidden";if(!stageEl0.closest(".rm-fs"))svgEl.setAttribute("viewBox",on?vbK:vbT);if(on){wrap3.hidden=true;const im=svgEl.querySelector("image[data-src]");if(im){im.setAttribute("href",im.dataset.src);im.removeAttribute("data-src")}}errEl.textContent=msg||"";errEl.hidden=!msg}
+ function mark(m){modeBtns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.m===(m===undefined?mode:m))));stageEl0.classList.toggle("ski",mode==="ski");rmEl.classList.toggle("rm-skim",mode==="ski")}
+ function pause(){playing=false;play.textContent="▶";play.setAttribute("aria-label","Spila")}
+ function go(){playing=true;play.textContent="❚❚";play.setAttribute("aria-label","Gera hlé")}
+ function tip(){hint.hidden=true;clearTimeout(hintT);if(!HINT[mode])return;hint.textContent=HINT[mode];void hint.offsetWidth;hint.hidden=false;hintT=setTimeout(()=>{hint.hidden=true},5200)}
+ async function setMode(m,keep){if(m==="2d")m="kort";if(HINT[m]==null)m="3d";const ch=m!==mode||!v3;mode=m;mark();
+  if(!keep)try{localStorage.setItem("so-syn",m)}catch(e){}
+  if(m==="kort"){hint.hidden=true;if(v3)v3.mode="kort";showSvg(true);if(resume){resume=false;go()}barSeg();return}
+  if(!Synir.ok()){mode="kort";mark();modeBtns.forEach(b=>{b.disabled=b.dataset.m!=="kort"});showSvg(true,keep?"":"Vafrinn í þessu tæki styður ekki 3D-kortin. Hér er einfalda kortið í staðinn.");barSeg();return}
+  try{if(!v3)v3=Synir.view(stageEl0,wrap3,segs,{poi:opt.poi,poiName:opt.poiName,isPlaying:()=>playing&&!scrub,at:()=>[curI,curU],parked:()=>{if(mode==="kort")return;resume=playing;if(playing)pause()},
+     lost:()=>{if(mode==="kort")return;if(tries++<3&&wrap3.isConnected)setTimeout(()=>setMode(mode,true),300);else{pause();mode="kort";mark("");showSvg(true,"3D-kortin stöðvuðust. Hér er einfalda kortið í staðinn. Ýttu á 3D eða Skíðamaður til að reyna aftur.")}},
+     seen:()=>setMode(mode,true),tap:()=>{if(mode==="ski")play.click()}});
+   if(v3.own())v3.mode=mode;
+   else{showSvg(false);wrap3.hidden=false;wrap3.classList.add("loading");const slow=setTimeout(()=>showSvg(true,"3D-kortin eru enn að hlaðast. Hér er einfalda kortið á meðan."),15000);
+    try{await v3.attach(mode)}finally{clearTimeout(slow);wrap3.classList.remove("loading")}
+    if(!wrap3.isConnected)return;v3.mode=mode;if(mode==="kort")return;if(resume){resume=false;go()}if(playing)v3.play()}
+   showSvg(false);wrap3.hidden=false;v3.refollow();if(ch||!keep)tip();barSeg();
+   if(mode==="ski"&&!keep&&!playing)play.click()}
+  catch(e){console.error(e);if(v3){v3.dispose();v3=null}if(mode==="ski")pause();mode="kort";mark("");
+   showSvg(true,"3D-kortin náðu ekki að hlaðast ("+String((e&&e.message)||"óþekkt villa").slice(0,140)+"). Hér er einfalda kortið í staðinn. Ýttu á 3D eða Skíðamaður til að reyna aftur.")}}
+ modeBtns.forEach(b=>b.addEventListener("click",()=>{tries=0;setMode(b.dataset.m)}));
+ host.querySelectorAll(".rm-zoom button").forEach(b=>b.addEventListener("click",()=>{if(!v3)return;const z=b.dataset.z;if(z==="fit")v3.fit();else v3.zoom(z==="in"?.72:1/.72)}));
+ // ---- Spilarasláin: tímalína, ±10 s, næsti liður og hraði ----
+ const rb=q=>host.querySelector(q)||stageEl0.querySelector(q),trk=rb(".rb-trk"),rT=rb(".rb-t"),rT2=rb(".rb-t2"),rBg_=rb(".rb-bg"),rFg=rb(".rb-fg"),rDot=rb(".rb-dot"),rTip=rb(".rb-tip"),rPl=rb(".rb-play"),rSp=rb(".rb-spd");
+ const vid=()=>mode!=="kort"&&v3&&v3.own()&&v3.T()>0&&!rmEl.classList.contains("rm-var"),mm=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+ /* lengd og staða í sekúndum á 1× */
+ const len=()=>vid()?v3.T()/v3.rate():DUR/1000,at=()=>vid()?v3.time()/v3.rate():prog*DUR/1000;
+ function barSeg(){const L=len(),P=vid()?v3.parts().map(q=>[q.t0/v3.rate()/L,q.t1/v3.rate()/L,q.ai,q.walk]):segs.map((s,i)=>[cum[i]/W,cum[i+1]/W,i,0]);
+  const g=P.map(([a,b,i,w])=>{const k=w?"#8fa3b8":segs[i].t==="lift"?"#dfe7ef":RCOL[segs[i].c]||"#2f7de1";return k+" "+(a*100).toFixed(2)+"% "+(b*100).toFixed(2)+"%"}).join(",");
+  rBg_.style.background=rFg.style.background="linear-gradient(90deg,"+g+")";bar()}
+ function bar(){if(mode!=="ski"&&!stageEl0.closest(".rm-fs"))return;const L=len(),s=at(),f=Math.max(0,Math.min(1,s/L));rT.textContent=mm(s);rT2.textContent=mm(L);rFg.style.clipPath="inset(-2px "+(100-f*100).toFixed(2)+"% -2px 0)";rDot.style.left=(f*100).toFixed(2)+"%";rPl.textContent=scrub&&again?"❚❚":play.textContent;rSp.textContent="Hraði "+(SPD===.5?"½":SPD)+"×";trk.setAttribute("aria-valuenow",Math.round(f*100));trk.setAttribute("aria-valuetext",mm(s)+", "+segs[curI].n)}
+ function jump(s,smooth){s=Math.max(0,Math.min(len(),s));lunchHold=0;badge.hidden=true;speakHold=false;
+  if(vid()){const a=v3.jump(s*v3.rate(),smooth);adv=true;setProg(a.end?1:(cum[a.i]+wts[a.i]*a.u)/W+(a.u===0&&a.i?1e-7:0));adv=false}
+  else{setProg(s/len());if(v3)v3.seekTo()}
+  if(prog>=1&&!scrub)pause();else if(!playing&&play.textContent==="↻")play.textContent="▶";bar()}
+ const frac=e=>{const r=trk.getBoundingClientRect();return Math.max(0,Math.min(1,trk.closest(".rm-fs.rot")?(e.clientY-r.top)/r.height:(e.clientX-r.left)/r.width))};
+ function drag(e){const f=frac(e);jump(f*len());rTip.hidden=false;rTip.textContent=shortN(segs[curI].n);const w=rTip.offsetWidth/2,W0=trk.offsetWidth;rTip.style.left=Math.max(w-34,Math.min(W0-w+34,f*W0))+"px"}
+ trk.addEventListener("pointerdown",e=>{if(e.button)return;e.preventDefault();e.stopPropagation();try{trk.setPointerCapture(e.pointerId)}catch(_){}again=playing||prog>=1;scrub=true;pause();drag(e)});
+ trk.addEventListener("pointermove",e=>{if(scrub)drag(e)});
+ const drop=()=>{if(!scrub)return;scrub=false;rTip.hidden=true;if(guideOn)sayStep(curSeg);if(again&&prog<.999)go();again=false;bar()};trk.addEventListener("pointerup",drop);trk.addEventListener("pointercancel",drop);
+ trk.addEventListener("keydown",e=>{const k={ArrowLeft:-10,ArrowRight:10,PageDown:-60,PageUp:60}[e.key];if(k){e.preventDefault();jump(at()+k)}else if(e.key===" "||e.key==="Enter"){e.preventDefault();play.click()}});
+ rPl.addEventListener("click",()=>{play.click();bar()});
+ stageEl0.querySelectorAll(".rb-row [data-j]").forEach(b=>b.addEventListener("click",()=>jump(at()+10*b.dataset.j,true)));
+ stageEl0.querySelector(".rb-row [data-n]").addEventListener("click",()=>{const i=Math.min(segs.length-1,curI+1);if(i===curI)return jump(len());if(vid()){const q=v3.parts().find(q=>q.ai===i);jump(q.t0/v3.rate()+.02,true)}else jump((cum[i]/W+1e-6)*len())});
+ rSp.addEventListener("click",()=>{const o=[1,2,3,.5];setSpd(o[(o.indexOf(SPD)+1)%4]);bar()});
  // ---- Kortið á öllum skjánum (landscape; snúið ef síminn er uppréttur) ----
  {const stageEl=host.querySelector(".rm-stage"),fsBtn=host.querySelector(".rm-fsbtn"),vb0=svgEl.getAttribute("viewBox");let fs=null,ph=null,vb=null,inner=null,rot=false,fromHist=false;
   const setVB=()=>svgEl.setAttribute("viewBox",vb.map(v=>v.toFixed(1)).join(" "));
@@ -3624,10 +3862,10 @@ function mountRoute(host,segs,opt){
    fs.querySelector(".rm-fs-rot").addEventListener("click",()=>{fs.classList.toggle("norot");vb=null;layout()});
    try{history.pushState({rmfs:1},"")}catch(e){}
    try{if(fs.requestFullscreen&&matchMedia("(pointer:coarse)").matches)fs.requestFullscreen({navigationUI:"hide"}).then(()=>{try{screen.orientation.lock("landscape").catch(()=>{})}catch(e){}}).catch(()=>{})}catch(e){}
-   if(v3)v3.refollow()}
+   if(v3)v3.refollow();tip()}
   function close(pop){if(!fs)return;const el=fs;fs=null;removeEventListener("resize",layout);if(el._mo)el._mo.disconnect();
    try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}try{screen.orientation.unlock()}catch(e){}
-   ph.parentNode.insertBefore(stageEl,ph);ph.remove();el.remove();document.documentElement.classList.remove("rm-fs-on");svgEl.setAttribute("viewBox",vb0);vb=null;
+   ph.parentNode.insertBefore(stageEl,ph);ph.remove();el.remove();document.documentElement.classList.remove("rm-fs-on");vb=null;svgEl.setAttribute("viewBox",rmEl.classList.contains("rm-var")?vbK:vbT);
    if(!pop&&history.state&&history.state.rmfs){fromHist=true;history.back()}}
   addEventListener("popstate",()=>{if(fromHist){fromHist=false;return}if(fs)close(true)});
   document.addEventListener("fullscreenchange",()=>{if(fs&&!document.fullscreenElement&&fs._wasFs)close();if(fs&&document.fullscreenElement)fs._wasFs=true});
@@ -3646,8 +3884,9 @@ function mountRoute(host,segs,opt){
   svgEl.addEventListener("click",()=>{if(!fs&&moved<8)open()});
  }
  if(reduce){play.textContent="▶";setProg(1);cabins(0)}else setProg(0);
- {let pref=null;try{pref=localStorage.getItem("so-mode")}catch(e){}if((pref||(opt.default3d?"3d":"2d"))==="3d"&&webglOK()){
-  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){io.disconnect();if(host.isConnected)setMode("3d",true)}},{rootMargin:"80px"});io.observe(host)}else setMode("3d",true)}}
+ {let pref=null;try{pref=localStorage.getItem("so-syn")}catch(e){}mode=HINT[pref]!=null?pref:"3d";if(mode!=="kort"&&!Synir.ok())mode="kort";mark();
+  if(mode==="kort")showSvg(true);else{showSvg(false);wrap3.hidden=false;wrap3.classList.add("loading")}
+  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){io.disconnect();if(wrap3.isConnected)setMode(mode,true)}},{rootMargin:"80px"});io.observe(stageEl0)}else setMode(mode,true)}
  requestAnimationFrame(frame);
 }
 
@@ -3660,223 +3899,139 @@ function homeSteps(k){if(typeof HOMESEGS==="undefined"||!HOMESEGS||!HOMESEGS[k])
   if(/ heim| til | að | í /.test(sg.n))return["run",`Skíðaðu ${sg.n}${cc}.`];
   return["run",`Skíðaðu ${sg.n}${cc}${to?" að "+to:""}.`]})}
 
-/* ===== 3D-flug (eigin WebGL-vél, engin ytri söfn) ===== */
-var T3={grid:null};
-function webglOK(){if(T3.ok!=null)return T3.ok;try{const c=document.createElement("canvas"),g=c.getContext("webgl")||c.getContext("experimental-webgl");T3.ok=!!g;const l=g&&g.getExtension("WEBGL_lose_context");if(l)l.loseContext()}catch(e){T3.ok=false}return T3.ok}
-function terrainCtl(){
- const P=[];const add=(x,y,a)=>P.push([x,y,a]);
- Object.values(RN).forEach(([x,y,a])=>add(x,y,a));
- [[407,52,3768],[371,156,3312],[489,281,3250],[567,266,3340],[798,195,3440],[1155,302,3103],[1505,300,3018],[1600,330,2940],[1866,345,3554],[1830,470,2744],[1885,470,2739],[700,600,2950],[480,669,2700]].forEach(p=>add(...p));
- const line=(pts)=>{for(let i=0;i<pts.length-1;i++){const [x0,y0,a0]=pts[i],[x1,y1,a1]=pts[i+1];const n=Math.max(2,Math.round(Math.hypot(x1-x0,y1-y0)/45));for(let k=0;k<n;k++){const u=k/n;add(x0+(x1-x0)*u,y0+(y1-y0)*u,a0+(a1-a0)*u)}}add(...pts[pts.length-1])};
- // sjóndeildarhringur og efstu tindar
- line([[0,160,3300],[220,70,3600],[407,52,3768],[600,150,3400],[798,195,3440],[1000,200,3390],[1200,240,3390],[1400,260,3450],[1600,255,3420],[1866,265,3550],[1913,280,3400]]);
- line([[0,0,3500],[700,0,3800],[1400,0,3600],[1913,0,3500]]);
- // Gaislachkogl-hryggurinn niður til suðvesturs
- line([[570,521,3058],[480,669,2700],[350,800,2400],[207,938,1982],[120,1100,1600],[40,1260,1380]]);
- // hryggurinn milli Gaislachkogl og Rettenbachtal
- line([[570,521,3058],[700,600,2950],[850,650,2600],[950,760,2250],[1000,900,1900]]);
- // hryggurinn milli Rettenbachtal og Giggijoch
- line([[1155,302,3103],[1200,400,2900],[1306,490,2662],[1380,600,2500],[1450,800,2100],[1500,1000,1700],[1520,1150,1450]]);
- // austurhlíðar ofan við Giggijoch og Hochsölden
- line([[1505,300,3018],[1560,420,2950],[1700,470,2744],[1866,500,2739],[1913,520,2700]]);
- line([[1800,700,2450],[1850,900,2150],[1900,1100,1750],[1913,1250,1450]]);
- // Rettenbachtal
- line([[980,540,2650],[1040,700,2200],[1080,814,1950],[1085,950,1700],[1100,1100,1450],[1110,1250,1360]]);
- // Venter Tal til vinstri
- line([[0,600,2700],[60,800,2300],[0,1000,1800]]);
- // dalbotninn
- [[0,1352,1300],[400,1352,1320],[800,1352,1340],[1200,1352,1360],[1600,1352,1360],[1913,1352,1380],[0,1220,1420],[600,1240,1380],[1913,1220,1450]].forEach(p=>add(...p));
- return P;
-}
-function vnoise(x,y){const i=Math.floor(x),j=Math.floor(y),f=x-i,g=y-j;const h=(a,b)=>{let n=(a*374761393+b*668265263)|0;n=Math.imul(n^(n>>>13),1274126177);return((n^(n>>>16))&1023)/1023};
- const s=t=>t*t*(3-2*t);const a=h(i,j),b=h(i+1,j),c=h(i,j+1),d=h(i+1,j+1);return a+(b-a)*s(f)+(c-a)*s(g)+(a-b-c+d)*s(f)*s(g)}
-function terrainGrid(){if(T3.grid)return T3.grid;
- const P=terrainCtl(),step=8,nx=Math.ceil(MW/step)+1,ny=Math.ceil(MH/step)+1,H=new Float32Array(nx*ny);
- for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const x=i*step,y=j*step;let ws=0,as=0,hit=null;
-  for(let q=0;q<P.length;q++){const px=P[q][0],py=P[q][1];const d2=(px-x)*(px-x)+(py-y)*(py-y);if(d2<1){hit=P[q][2];break}const w=1/Math.pow(d2,1.35);ws+=w;as+=w*P[q][2]}
-  let a=hit!=null?hit:as/ws;
-  const n=vnoise(x/38,y/38)*.6+vnoise(x/14,y/14)*.3+vnoise(x/6,y/6)*.1;a+=(n-.5)*Math.min(220,Math.max(40,(a-1200)*.12));
-  H[j*nx+i]=a}
- // (VT27: mýking á Orelle-hliðinni; ekki notuð hér)
- const om=(x,y)=>0;
- const blur=(src,r)=>{const t=new Float32Array(src.length),o=new Float32Array(src.length);
-  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){let s=0,c=0;for(let k=-r;k<=r;k++){const ii=i+k;if(ii<0||ii>=nx)continue;s+=src[j*nx+ii];c++}t[j*nx+i]=s/c}
-  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){let s=0,c=0;for(let k=-r;k<=r;k++){const jj=j+k;if(jj<0||jj>=ny)continue;s+=t[jj*nx+i];c++}o[j*nx+i]=s/c}return o};
- const B=blur(blur(H,6),6);
- for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const m=om(i*step,j*step);if(!m)continue;const k=j*nx+i;let v=H[k]*(1-.65*m)+B[k]*.65*m;v=2500+(v-2500)*(1-.5*m);H[k]=v}
- const H0=H.slice(),hAt=(x,y)=>{const fx=Math.max(0,Math.min(nx-1.001,x/step)),fy=Math.max(0,Math.min(ny-1.001,y/step)),i=Math.floor(fx),j=Math.floor(fy),u=fx-i,v=fy-j;return H0[j*nx+i]*(1-u)*(1-v)+H0[j*nx+i+1]*u*(1-v)+H0[(j+1)*nx+i]*(1-u)*v+H0[(j+1)*nx+i+1]*u*v};
- for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const x=i*step,y=j*step,ys=skyY(x),d=ys-y;if(d<=0)continue;const wo=1-Math.max(0,Math.min(1,(x-1380)/60));if(!wo)continue;const k=j*nx+i;const tg=Math.min(H[k],hAt(x,ys)+6-d*9);H[k]=H[k]*(1-wo)+tg*wo}
- T3.grid={step,nx,ny,H};return T3.grid}
-function altAt(x,y){const g=terrainGrid();const fx=Math.max(0,Math.min(g.nx-1.001,x/g.step)),fy=Math.max(0,Math.min(g.ny-1.001,y/g.step));const i=Math.floor(fx),j=Math.floor(fy),u=fx-i,v=fy-j;
- const h=(a,b)=>g.H[b*g.nx+a];return h(i,j)*(1-u)*(1-v)+h(i+1,j)*u*(1-v)+h(i,j+1)*(1-u)*v+h(i+1,j+1)*u*v}
-var T3S=.19,T3B=1100;
-function t3pos(x,y,lift){return[x-MW/2,(altAt(x,y)-T3B)*T3S+(lift||0),y-MH/2]}
-/* tiny vector/matrix helpers */
-var V={sub:(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],add:(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],mul:(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
- cross:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],len:a=>Math.hypot(a[0],a[1],a[2]),norm:a=>{const l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]},lerp:(a,b,u)=>[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u,a[2]+(b[2]-a[2])*u]};
-function m4persp(fov,asp,n,f){const t=1/Math.tan(fov/2);return[t/asp,0,0,0,0,t,0,0,0,0,(f+n)/(n-f),-1,0,0,2*f*n/(n-f),0]}
-function m4look(e,c,up){const z=V.norm(V.sub(e,c)),x=V.norm(V.cross(up,z)),y=V.cross(z,x);return[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-V.dot(x,e),-V.dot(y,e),-V.dot(z,e),1]}
-function m4mul(a,b){const r=new Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];r[i*4+j]=s}return r}
-function m4xf(m,p){const x=p[0],y=p[1],z=p[2];const w=m[3]*x+m[7]*y+m[11]*z+m[15];return[(m[0]*x+m[4]*y+m[8]*z+m[12])/w,(m[1]*x+m[5]*y+m[9]*z+m[13])/w,(m[2]*x+m[6]*y+m[10]*z+m[14])/w,w]}
-function hex3(h){return[((h>>16)&255)/255,((h>>8)&255)/255,(h&255)/255]}
-/* geometry builders → {p:[],n:[],c:[],i:[]} */
-function gNew(){return{p:[],n:[],c:[],i:[]}}
-function gTube(g,pts,r,rad,col){const base=g.p.length/3;const N=pts.length;let prevN=null;
- for(let k=0;k<N;k++){const a=pts[Math.max(0,k-1)],b=pts[Math.min(N-1,k+1)];const t=V.norm(V.sub(b,a));let nrm=prevN?V.norm(V.sub(prevN,V.mul(t,V.dot(prevN,t)))):V.norm(V.cross(t,Math.abs(t[1])<.9?[0,1,0]:[1,0,0]));prevN=nrm;const bn=V.cross(t,nrm);
-  for(let s=0;s<rad;s++){const an=s/rad*Math.PI*2,d=V.add(V.mul(nrm,Math.cos(an)),V.mul(bn,Math.sin(an)));const q=V.add(pts[k],V.mul(d,r));g.p.push(...q);g.n.push(...d);g.c.push(...col)}}
- for(let k=0;k<N-1;k++)for(let s=0;s<rad;s++){const a=base+k*rad+s,b=base+k*rad+(s+1)%rad,c=a+rad,d=b+rad;g.i.push(a,c,b,b,c,d)}}
-function gBox(g,c,sx,sy,sz,col){const base=g.p.length/3;const F=[[[1,0,0],[0,1,0],[0,0,1]],[[-1,0,0],[0,1,0],[0,0,-1]],[[0,1,0],[0,0,1],[1,0,0]],[[0,-1,0],[0,0,-1],[1,0,0]],[[0,0,1],[1,0,0],[0,1,0]],[[0,0,-1],[-1,0,0],[0,1,0]]];
- F.forEach(([n,u,v],f)=>{const s=[sx/2,sy/2,sz/2];const ctr=[c[0]+n[0]*s[0],c[1]+n[1]*s[1],c[2]+n[2]*s[2]];const U=[u[0]*s[0],u[1]*s[1],u[2]*s[2]],W=[v[0]*s[0],v[1]*s[1],v[2]*s[2]];
-  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach(([a,b])=>{g.p.push(ctr[0]+U[0]*a+W[0]*b,ctr[1]+U[1]*a+W[1]*b,ctr[2]+U[2]*a+W[2]*b);g.n.push(...n);g.c.push(...col)});const o=base+f*4;g.i.push(o,o+1,o+2,o,o+2,o+3)})}
-function gSphere(g,r,col){const base=g.p.length/3,R=14,S=10;for(let j=0;j<=S;j++){const v=j/S*Math.PI;for(let i=0;i<=R;i++){const u=i/R*Math.PI*2;const n=[Math.sin(v)*Math.cos(u),Math.cos(v),Math.sin(v)*Math.sin(u)];g.p.push(...V.mul(n,r));g.n.push(...n);g.c.push(...col)}}
- for(let j=0;j<S;j++)for(let i=0;i<R;i++){const a=base+j*(R+1)+i,b=a+R+1;g.i.push(a,b,a+1,a+1,b,b+1)}}
-function gRing(g,r0,r1,col){const base=g.p.length/3,R=32;for(let i=0;i<=R;i++){const u=i/R*Math.PI*2,c=Math.cos(u),s=Math.sin(u);g.p.push(c*r0,0,s*r0,c*r1,0,s*r1);g.n.push(0,1,0,0,1,0);g.c.push(...col,...col)}for(let i=0;i<R;i++){const a=base+i*2;g.i.push(a,a+1,a+2,a+1,a+3,a+2)}}
-function kortImg(cb){const I=T3.img;if(I&&I.complete&&I.naturalWidth){setTimeout(()=>{try{cb(I)}catch(e){}},0);return}
- if(!I){T3.cbs=[];const im=new Image();im.decoding="async";im.onload=()=>{const c=T3.cbs||[];T3.cbs=[];c.forEach(f=>{try{f(im)}catch(e){}})};im.onerror=()=>{T3.img=null};T3.img=im;im.src=KORT3D_SRC}
- T3.cbs.push(cb)}
-function gRibbon(g,p2,wd,col,lift){const base=g.p.length/3,N=p2.length,W2=wd/2,E=wd*.22,offs=[-W2,-W2+E,W2-E,W2],white=[1,1,1];
- for(let k=0;k<N;k++){const a=p2[Math.max(0,k-1)],b=p2[Math.min(N-1,k+1)];const dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1,px=-dy/l,py=dx/l;
-  offs.forEach((o,j)=>{g.p.push(...t3pos(p2[k][0]+px*o,p2[k][1]+py*o,lift));g.n.push(0,1,0);g.c.push(...(j===0||j===3?white:col))})}
- for(let k=0;k<N-1;k++)for(let j=0;j<3;j++){const a=base+k*4+j,b=a+1,c=a+4,d=c+1;g.i.push(a,c,b,b,c,d)}}
-function rResample(p2,st){const out=[p2[0]];for(let k=1;k<p2.length;k++){const a=p2[k-1],b=p2[k],n=Math.max(1,Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/st));for(let j=1;j<=n;j++){const u=j/n;out.push([a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u])}}return out}
-function create3D(stage,segs,geo,opts){
- const wrap=stage.querySelector(".rm-3d"),canvas=wrap.querySelector("canvas"),labelsEl=wrap.querySelector(".rm-3dl");
- const gl=canvas.getContext("webgl",{antialias:true,alpha:true,premultipliedAlpha:false})||canvas.getContext("experimental-webgl");if(!gl)throw new Error("síminn gaf ekki WebGL-samhengi");
- const ext=gl.getExtension("OES_element_index_uint");
- const vs=`attribute vec3 aP;attribute vec3 aN;attribute vec3 aC;attribute vec3 aT;uniform mat4 uVP;uniform vec3 uOff;uniform float uScale;varying vec3 vN;varying vec3 vC;varying vec3 vW;varying vec3 vT;
- void main(){vec3 w=aP*uScale+uOff;vW=w;vN=aN;vC=aC;vT=aT;gl_Position=uVP*vec4(w,1.0);}`;
- const fs=`#ifdef GL_FRAGMENT_PRECISION_HIGH
-precision highp float;
-#else
-precision mediump float;
-#endif
-varying vec3 vN;varying vec3 vC;varying vec3 vW;varying vec3 vT;uniform vec3 uL;uniform vec3 uCam;uniform vec3 uFog;uniform vec2 uFogR;uniform float uUnlit;uniform float uAlpha;uniform sampler2D uTex;uniform float uTexOn;
- void main(){vec3 n=normalize(vN);float d=max(dot(n,normalize(uL)),0.0);float h=.5+.5*n.y;vec3 c;
-  if(uTexOn>.5){vec3 t=texture2D(uTex,vT.xy).rgb;float l=dot(t,vec3(.3,.59,.11));t=mix(t,vec3(l),.22)*.9+.1;c=t*(.76+.36*d)*(.9+.1*h);}
-  else{vec3 lit=vC*(vec3(.5,.56,.68)*h+vec3(.3,.34,.42)*(1.0-h)+vec3(1.0,.95,.86)*d*.78);c=mix(lit,vC,uUnlit);}
-  c=mix(c,uFog,vT.z);float f=smoothstep(uFogR.x,uFogR.y,distance(vW,uCam));gl_FragColor=vec4(mix(c,uFog,f*.75),uAlpha);}`;
- function sh(t,src){const s=gl.createShader(t);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error("shader: "+gl.getShaderInfoLog(s));return s}
- const prg=gl.createProgram();gl.attachShader(prg,sh(gl.VERTEX_SHADER,vs));gl.attachShader(prg,sh(gl.FRAGMENT_SHADER,fs));gl.bindAttribLocation(prg,0,"aP");gl.linkProgram(prg);if(!gl.getProgramParameter(prg,gl.LINK_STATUS))throw new Error("link: "+gl.getProgramInfoLog(prg));gl.useProgram(prg);
- const A={p:gl.getAttribLocation(prg,"aP"),n:gl.getAttribLocation(prg,"aN"),c:gl.getAttribLocation(prg,"aC"),t:gl.getAttribLocation(prg,"aT")};
- const U={};["uVP","uOff","uScale","uL","uCam","uFog","uFogR","uUnlit","uAlpha","uTex","uTexOn"].forEach(k=>U[k]=gl.getUniformLocation(prg,k));
- const bufs=[];
- function upload(g){const big=g.p.length/3>65535;if(big&&!ext)return null;const m={};
-  const arrs=[["p",g.p],["n",g.n],["c",g.c]];if(g.t)arrs.push(["t",g.t]);
-  arrs.forEach(([k,arr])=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(arr),gl.STATIC_DRAW);m[k]=b;bufs.push(b)});
-  const ib=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,big?new Uint32Array(g.i):new Uint16Array(g.i),gl.STATIC_DRAW);bufs.push(ib);
-  m.i=ib;m.count=g.i.length;m.type=big?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT;return m}
- function draw(m,o){if(!m)return;o=o||{};gl.uniform3fv(U.uOff,o.off||[0,0,0]);gl.uniform1f(U.uScale,o.scale||1);gl.uniform1f(U.uUnlit,o.unlit||0);gl.uniform1f(U.uAlpha,o.alpha==null?1:o.alpha);gl.uniform1f(U.uTexOn,o.tex?1:0);
-  [["p",A.p],["n",A.n],["c",A.c]].forEach(([k,loc])=>{gl.bindBuffer(gl.ARRAY_BUFFER,m[k]);gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,3,gl.FLOAT,false,0,0)});
-  if(A.t>=0){if(m.t){gl.bindBuffer(gl.ARRAY_BUFFER,m.t);gl.enableVertexAttribArray(A.t);gl.vertexAttribPointer(A.t,3,gl.FLOAT,false,0,0)}else{gl.disableVertexAttribArray(A.t);gl.vertexAttrib3f(A.t,0,0,0)}}
-  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,m.i);gl.drawElements(gl.TRIANGLES,o.count==null?m.count:o.count,m.type,0)}
- // landslag: brekkukortið lagt yfir hæðarlíkanið
- // jaðar utan kortsins (500 einingar) svo landið endi ekki í beinni brún; hverfur í móðu
- const gx=[],gy=[];for(let v=-500;v<0;v+=50)gx.push(v);for(let v=0;v<1913;v+=6)gx.push(v);gx.push(1913);for(let v=1963;v<=2413;v+=50)gx.push(v);
- for(let v=-500;v<0;v+=50)gy.push(v);for(let v=0;v<MH;v+=6)gy.push(v);gy.push(MH);for(let v=MH+50;v<=MH+500;v+=50)gy.push(v);
- const nx=gx.length,ny=gy.length,T=gNew();T.t=[];const PP=[];
- for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const x=gx[i],y=gy[j];const p=t3pos(x,y);T.p.push(...p);PP.push(p);
-  const o=Math.max(0,-x,x-1913,-y,y-MH),hz=Math.min(1,o/160);const mx=x<0?-x:x>1913?2*1913-x:x,my=y<0?-y:y>MH?2*MH-y:y;T.t.push(Math.max(0,Math.min(1,mx/1913)),Math.max(0,Math.min(1,my/MH)),Math.max(behindSky(Math.max(0,Math.min(1913,x)),y)*.96,hz*.97))}
- const P_=(i,j)=>PP[Math.max(0,Math.min(ny-1,j))*nx+Math.max(0,Math.min(nx-1,i))];
- for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const n=V.norm(V.cross(V.sub(P_(i,j+1),P_(i,j-1)),V.sub(P_(i+1,j),P_(i-1,j))));T.n.push(...n);
-  const x=gx[i],y=gy[j],a=PP[j*nx+i][1]/T3S+T3B;let c=[.95,.97,.99];const forest=a<1950&&vnoise(x/9,y/9)>.38-(1950-a)/900;
-  if(forest){const t=Math.min(1,(1950-a)/300);c=[.95-.6*t,.97-.52*t,.99-.6*t]}
-  if(n[1]<.72&&!forest){const t=Math.min(1,(.72-n[1])/.25)*.7;c=[c[0]*(1-t)+.5*t,c[1]*(1-t)+.55*t,c[2]*(1-t)+.62*t]}
-  T.c.push(...c)}
- for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){const a=j*nx+i,b=a+1,c=a+nx,d=c+1;T.i.push(a,c,b,b,c,d)}
- const mTerrain=upload(T);
- let tex=null;
- kortImg(im=>{if(!alive)return;let src=im;const mx=gl.getParameter(gl.MAX_TEXTURE_SIZE)||2048;
-  if(mx<im.naturalWidth){const c=document.createElement("canvas");c.width=Math.min(2048,mx);c.height=c.width/2;c.getContext("2d").drawImage(im,0,0,c.width,c.height);src=c}
-  const tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
-  const put=x=>{try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,x);return gl.getError()!==gl.OUT_OF_MEMORY}catch(e){return false}};
-  if(!put(src)){const c=document.createElement("canvas");c.width=2048;c.height=1024;c.getContext("2d").drawImage(im,0,0,2048,1024);src=c;if(!put(src)){gl.deleteTexture(tx);return}}
-  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
-  const pot=(src.width&(src.width-1))===0&&(src.height&(src.height-1))===0;
-  if(pot){gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)}else gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
-  const af=gl.getExtension("EXT_texture_filter_anisotropic")||gl.getExtension("WEBKIT_EXT_texture_filter_anisotropic");if(af)gl.texParameterf(gl.TEXTURE_2D,af.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(8,gl.getParameter(af.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
-  tex=tx;wrap.classList.add("tex")});
- // leiðin: brekkur sem borðar á landinu (hvítir kantar), lyftur sem kaplar með möstrum
- const PC3={b:0x2f7de1,r:0xe0393e,k:0x1b1f24,g:0x2aa45c,w:0x8a9bb0};const R=gNew(),RB=gNew();const all=[],lifts=[];
- segs.forEach((s,i)=>{const p2=geo[i].p;let pts;
-  if(s.t==="lift"){const a=t3pos(...p2[0]),b=t3pos(...p2[p2.length-1]);const ha=a[1]+16,hb=b[1]+16;pts=p2.map((q,k)=>{const u=k/(p2.length-1);const x=a[0]+(b[0]-a[0])*u,z=a[2]+(b[2]-a[2])*u;const gy=t3pos(x+MW/2,z+MH/2)[1];return[x,Math.max(ha+(hb-ha)*u-Math.sin(u*Math.PI)*6,gy+12),z]});
-   gTube(R,pts,1.4,5,hex3(0x12263a));
-   const L=V.len(V.sub(pts[pts.length-1],pts[0])),n=Math.max(2,Math.round(L/70));
-   for(let k=0;k<=n;k++){const q=pts[Math.round(k/n*(pts.length-1))];const gy=t3pos(q[0]+MW/2,q[2]+MH/2)[1];const h=Math.max(4,q[1]-gy);gBox(R,[q[0],gy+h/2,q[2]],1.8,h,1.8,hex3(0x31475c))}
-   lifts.push(pts)}
-  else{const q2=rResample(p2,3);gRibbon(RB,q2,10,hex3(PC3[s.c]||0x2f7de1),1.6);pts=q2.map(q=>t3pos(q[0],q[1],2.4))}
-  all.push(pts)});
- const vt=t3pos(RN.HOT[0],RN.HOT[1]);gBox(R,[vt[0],vt[1]+9,vt[2]],7,18,7,hex3(0xff5a36));gBox(R,[vt[0],vt[1]+20,vt[2]],10,4,10,hex3(0xffffff));
- const mRoute=upload(R),mRib=upload(RB);
- const flat=all.flat().map(p=>[p[0],p[1]+.6,p[2]]),TR=gNew();gTube(TR,flat,1.5,5,hex3(0xffd34d));const mTrail=upload(TR);
- const cum=[0];for(let k=1;k<flat.length;k++)cum.push(cum[k-1]+V.len(V.sub(flat[k],flat[k-1])));
- const MB=gNew();gSphere(MB,4.6,hex3(0xff5a36));const mBall=upload(MB);
- const HR=gNew();gRing(HR,6.5,9.5,hex3(0xff5a36));const mHalo=upload(HR);
- const CB=gNew();gBox(CB,[0,0,0],4.6,4,4.6,hex3(0xffc531));const mCab=upload(CB);const CB2=gNew();gBox(CB2,[0,0,0],4.6,4,4.6,hex3(0xff5a36));const mCab2=upload(CB2);
- // merkingar (raðað eftir mikilvægi, þær sem skarast faldar)
- const used=[...new Set(segs.flatMap(s=>[s.f,s.to]))].filter(k=>RN[k][3]&&k!=="CARb");
- labelsEl.innerHTML=used.map(k=>`<span data-k="${k}"${k==="HOT"?' class="home"':""}>${esc(RN[k][3])}<small>${RN[k][2]} m</small></span>`).join("");
- const first=segs[0].f,lastK=segs[segs.length-1].to;
- const lab=[...labelsEl.children].map(el=>{const k=el.dataset.k;return{el,v:t3pos(RN[k][0],RN[k][1],12),pri:k==="HOT"||k===first||k===lastK?1:2}});
- const CN={b:"Blá",r:"Rauð",k:"Svört",g:"Græn"};
- const segLab=segs.map((sg,i)=>{const pts=all[i],m=pts[Math.floor(pts.length/2)];const el=document.createElement("span");el.className="sl "+(sg.t==="lift"?"lift":"run c-"+(sg.c||"b"));
-  el.innerHTML=sg.t==="lift"?`<i></i>${esc(shortN(sg.n))}`:`<i></i>${esc(shortN(sg.n))}${sg.laps>1?` <em>${sg.laps}×</em>`:""}`;el.title=sg.t==="lift"?"Lyfta":(CN[sg.c]||"");labelsEl.appendChild(el);return{el,v:[m[0],m[1]+(sg.t==="lift"?8:10),m[2]],lift:sg.t==="lift"}});
- // myndavél: alltaf horft „framan á“ kortið eins og á brekkukortinu
- const narrowV=Math.min(wrap.clientWidth||9999,window.innerWidth||9999)<560;let yaw=.3,pitch=narrowV?.8:.74,dist=narrowV?880:800,follow=true,drag=null,tgt=null,cpos=null,yt=0;
- const YAW=1.05,clampYaw=v=>Math.max(-YAW,Math.min(YAW,v)),clampD=v=>Math.max(150,Math.min(1150,v));
- const reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
- const ptrs=new Map();let pinch=null;
- canvas.addEventListener("pointerdown",e=>{ptrs.set(e.pointerId,[e.clientX,e.clientY]);follow=false;try{canvas.setPointerCapture(e.pointerId)}catch(_){}
-  if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1]),dist};drag=null}else drag={x:e.clientX,y:e.clientY,yaw,pitch}});
- canvas.addEventListener("pointermove",e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);
-  if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()];const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d>10)dist=clampD(pinch.dist*pinch.d/d);return}
-  if(!drag)return;let dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(wrap.closest(".rm-fs.rot")){const t=dx;dx=dy;dy=-t}yaw=clampYaw(drag.yaw-dx*.006);pitch=Math.max(.3,Math.min(1.3,drag.pitch+dy*.004))});
- const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size)drag=null;else if(ptrs.size===1){const [p]=[...ptrs.values()];drag={x:p[0],y:p[1],yaw,pitch}}};
- canvas.addEventListener("pointerup",up);canvas.addEventListener("pointercancel",up);
- canvas.addEventListener("wheel",e=>{e.preventDefault();dist=clampD(dist*(1+Math.sign(e.deltaY)*.1))},{passive:false});
- wrap.querySelectorAll(".rm-zoom button").forEach(b=>b.addEventListener("click",()=>{const z=b.dataset.z;if(z==="in")dist=clampD(dist*.78);else if(z==="out")dist=clampD(dist*1.28);else{follow=true;dist=narrowV?880:800;pitch=narrowV?.8:.74;yaw=.3;yt=0}}));
- let si=0,su=0,alive=true,last=performance.now();
- const segLen=all.map(pts=>{let L=0;for(let k=1;k<pts.length;k++)L+=V.len(V.sub(pts[k],pts[k-1]));return L});
- function at(i,u){const pts=all[i],f=u*(pts.length-1),k=Math.min(pts.length-2,Math.floor(f));return V.lerp(pts[k],pts[k+1],f-k)}
- function doneIndexCount(){let L=0;for(let j=0;j<si;j++)L+=segLen[j];L+=segLen[si]*su;let k=0;while(k<cum.length-1&&cum[k+1]<L)k++;return k*5*6}
- const FOG=[.83,.91,.97];
- function size(el){const on=el.classList.contains("on")?1:0;if(!el["_w"+on]){el["_w"+on]=el.offsetWidth;el["_h"+on]=el.offsetHeight}return[el["_w"+on],el["_h"+on]]}
- function frame(ts){if(!alive)return;if(!stage.isConnected){dispose();return}
-  const dt=Math.min(80,ts-last);last=ts;
-  if(!wrap.hidden){
-   const W=wrap.clientWidth||600,H=wrap.clientHeight||400,dpr=Math.min(2,window.devicePixelRatio||1);
-   if(canvas.width!==Math.round(W*dpr)||canvas.height!==Math.round(H*dpr)){canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr)}
-   gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);
-   const mp=at(si,su);
-   if(follow&&!reduce&&opts.isPlaying()){yt+=dt*.00012;yaw=.3+Math.sin(yt)*.4}
-   tgt=tgt?V.lerp(tgt,mp,.07):mp;
-   const want=[tgt[0]+Math.sin(yaw)*Math.cos(pitch)*dist,tgt[1]+Math.sin(pitch)*dist,tgt[2]+Math.cos(yaw)*Math.cos(pitch)*dist];
-   cpos=cpos?V.lerp(cpos,want,.09):want;
-   const VP=m4mul(m4persp(.75,W/H,3,5000),m4look(cpos,tgt,[0,1,0]));
-   gl.uniformMatrix4fv(U.uVP,false,new Float32Array(VP));gl.uniform3fv(U.uL,[-.55,.7,.45]);gl.uniform3fv(U.uCam,cpos);gl.uniform3fv(U.uFog,FOG);gl.uniform2fv(U.uFogR,[dist*1.3,dist*1.3+1800]);
-   gl.disable(gl.BLEND);
-   if(tex){gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uTex,0)}
-   draw(mTerrain,{tex:!!tex});
-   gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(-2,-8);draw(mRib,{unlit:.55});gl.disable(gl.POLYGON_OFFSET_FILL);
-   draw(mRoute);draw(mTrail,{unlit:.6,count:doneIndexCount()});
-   lifts.forEach((pts,li)=>{for(let c=0;c<3;c++){const u=((ts/14000)+c/3+li*.17)%1,f=u*(pts.length-1),k=Math.min(pts.length-2,Math.floor(f));const q=V.lerp(pts[k],pts[k+1],f-k);draw(c%2?mCab2:mCab,{off:[q[0],q[1]-4.5,q[2]]})}});
-   const ks=Math.max(1,dist/480);draw(mBall,{off:mp,unlit:.5,scale:ks});
-   gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);
-   draw(mHalo,{off:[mp[0],mp[1]-2,mp[2]],scale:ks*(1+.3*Math.sin(ts/260)),unlit:1,alpha:.45});gl.depthMask(true);
-   const cand=[];
-   segLab.forEach((o,j)=>{const q=m4xf(VP,o.v);const ok=(!o.lift||j===si)&&q[3]>0&&q[0]>-1.1&&q[0]<1.1&&q[1]>-1.1&&q[1]<1.1;o.el.classList.toggle("on",j===si);o.el.classList.toggle("past",j<si);
-    if(!ok){o.el.style.display="none";return}if(j===si){const m=m4xf(VP,[mp[0],mp[1]+6,mp[2]]);cand.push({el:o.el,x:(m[0]+1)/2*W,y:(1-m[1])/2*H-14,pri:0,oy:-1});return}cand.push({el:o.el,x:(q[0]+1)/2*W,y:(1-q[1])/2*H,pri:3,oy:-.5})});
-   lab.forEach(o=>{const q=m4xf(VP,o.v);if(!(q[3]>0&&q[0]>-1.1&&q[0]<1.1&&q[1]>-1.1&&q[1]<1.1)){o.el.style.display="none";return}cand.push({el:o.el,x:(q[0]+1)/2*W,y:(1-q[1])/2*H,pri:o.pri,oy:-1.2})});
-   cand.sort((a,b)=>a.pri-b.pri);const placed=[];
-   cand.forEach(c=>{c.el.style.display="";const [w,h]=size(c.el);const l=c.x-w/2,t=c.y+c.oy*h;
-    const hit=c.pri>0&&placed.some(r=>l<r[2]+3&&l+w>r[0]-3&&t<r[3]+3&&t+h>r[1]-3);
-    if(hit){c.el.style.display="none";return}placed.push([l,t,l+w,t+h]);c.el.style.transform=`translate(${l.toFixed(0)}px,${t.toFixed(0)}px)`});
-  }
-  requestAnimationFrame(frame)}
- requestAnimationFrame(frame);
- function dispose(){alive=false;bufs.forEach(b=>gl.deleteBuffer(b));if(tex)gl.deleteTexture(tex);gl.deleteProgram(prg);const l=gl.getExtension("WEBGL_lose_context");if(l)l.loseContext()}
- return{set(i,u){si=i;su=u},refollow(){follow=true},dispose};
-}
-/* ===== Lyftustaða + tillaga morgundagsins ===== */
+/* ===== Kort, 3D og Skíðamaður: raunverulegt landslag í einni sameiginlegri vél =====
+   Landslag og húsahæðir: © BEV (ALS DTM/DSM, CC BY 4.0). Brekkur, lyftur og hús: © OpenStreetMap contributors.
+   Vélin, gögnin og myndirnar (kort-*-1.*) eru sótt þegar fyrsta kortið birtist á skjánum. */
+var Synir=(function(){"use strict";
+const SRC={vel:"kort-vel-s1.js",gogn:"kort-gogn-s1.js",haed:"kort-haed-s1.png",fjaer:"kort-fjaer-s1.png",snjor:"kort-snjor-s1.webp"};
+let P=null,F=null,own=null,cv=null,ov=null,c=null,CSS=[],ql=1,raf=0,okGL=null;
+const clamp=(v,a,b)=>v<a?a:v>b?b:v,$n=v=>v.toFixed(0).replace(/(\d)(\d{3})$/,"$1.$2");
+function ok(){if(okGL!=null)return okGL;try{const q=document.createElement("canvas"),g=q.getContext("webgl2");okGL=!!g;const l=g&&g.getExtension("WEBGL_lose_context");if(l)l.loseContext()}catch(e){okGL=false}return okGL}
+function script(u){return new Promise((y,n)=>{const s=document.createElement("script");s.src=u;s.onload=()=>y();s.onerror=()=>{s.remove();n(new Error("náði ekki í "+u))};document.head.appendChild(s)})}
+function load(){return P||(P=(async()=>{await Promise.all([self.KORT?0:script(SRC.gogn),self.Fjoll?0:script(SRC.vel)]);if(!self.KORT||!self.Fjoll)throw new Error("kortagögnin vantar");
+  const a=document.createElement("canvas"),b=document.createElement("canvas");b.className="rm-ov";const f=await self.Fjoll.create(a,b,"",{files:[SRC.haed,SRC.fjaer,SRC.snjor]});
+  cv=a;ov=b;F=f;c=f.ctx;CSS=f.COL.map(q=>"rgb("+q.join()+")");ql=Math.min(devicePixelRatio||1,1.75);
+  a.addEventListener("webglcontextlost",e=>{e.preventDefault();if(cv!==a)return;const o=own;own=null;P=F=null;a.remove();b.remove();if(o)o.lost()});return f})().catch(e=>{P=null;throw e}))}
+const PV=[["Sölden",2126,6500],["Hochsölden",300,7490],["Zwieselstein",3322,2801],["Vent",-5188,-5870],["Obergurgl",3581,-4558],["Hochgurgl",5790,-1278],["Untergurgl",4304,-2612]];
+const FAR=[];
+const PK={"Wildspitze":4,"Gaislachkogel":4,"Innere Schwarze Schneide":3,"Tiefenbachkogel":3,"Rotkogel":2,"Schwarzkogel":2,"Karleskogel":2,"Mutkogel":2,"Hinterer Wurmkogel":3,"Schermerspitze":3,"Festkogel":2,"Hohe Mut":3,"Hangerer":1,"Nederkogel":2,"Großer Ramolkogel":2,"Gampleskogel":1,"Hoher Nebelkogel":1};
+const dec=a=>{const o=[];let x=0,y=0;for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];o.push([x,y])}return o};
+/* liðir leiðarinnar -> raunverulegar línur. ai = númer liðarins í appinu */
+function build(segs,poi){const K=self.KORT,out=[],nm=n=>String(n).replace(/\s*\([^)]*\)/g,"");
+ segs.forEach((s,i)=>{const g=segG(s),pv=segs[i-1],nx=segs[i+1],raw=K.seg[g];if(!raw)throw new Error("brekku eða lyftu vantar: "+g);
+  if(s.c==="w"){const bus=/rút|bus|navette/i.test(s.n);out.push({walk:true,gang:true,bus,name:bus?"Skíðarúta":s.to==="HOT"?"Gangur að hótelinu":"Gangur",c:4,p:dec(raw),ai:i});return}
+  if(s.t==="lift")out.push({lift:1,ty:raw[0],c:4,name:nm(s.n),p:dec(raw.slice(1)),ai:i});
+  else out.push({name:nm(s.n),c:{g:0,b:1,r:2,k:3}[s.c]||0,laps:s.laps,p:dec(pv&&K.var[g+"@"+segG(pv)]||raw),ai:i})});
+ {const T=K.tng||{},r=p=>Math.round(p[0])+","+Math.round(p[1]);for(let i=out.length-1;i>0;i--){const a=out[i-1].p,b=out[i].p,t=T[r(a[a.length-1])+">"+r(b[0])];if(t)out.splice(i,0,{walk:true,name:"",c:4,p:dec(t),ai:out[i].ai})}}
+ /* síðasti spölurinn að veitingastaðnum sjálfum */
+ const q=poi&&K.poi&&K.poi[poi];if(q&&out.length){const L=out[out.length-1].p,e=L[L.length-1],P=dec(q[2]);let m=0;P.forEach((p,i)=>{if(Math.hypot(p[0]-e[0],p[1]-e[1])<Math.hypot(P[m][0]-e[0],P[m][1]-e[1]))m=i});const T=[e,...P.slice(Math.min(m+(Math.hypot(P[m][0]-e[0],P[m][1]-e[1])<12?1:0),P.length-1))];let l=0;T.forEach((p,i)=>{if(i)l+=Math.hypot(p[0]-T[i-1][0],p[1]-T[i-1][1])});if(l>7)out.push({walk:true,post:1,name:"",c:4,p:T,ai:segs.length-1})}
+ return out}
+/* --- ein sýn á hvern spilara; aðeins ein þeirra á vélina í einu --- */
+function view(stage,box,segs,hk){
+ let R=null,mode="3d",t=0,TL=null,TT=0,st="follow",vis=true,dirty=true,top=52,bot=48,dead=false;
+ const orb={x:0,y:0,z:2400,d:9000,yaw:0,pit:.5};let A=null;
+ const poster=document.createElement("canvas");poster.className="rm-poster";box.insertBefore(poster,box.firstChild);
+ const me={own:()=>own===me,get mode(){return mode},get route(){return R}};
+ function fitP(P,m){let a=1e9,b=-1e9,d=1e9,e=-1e9,z=0;for(const p of P){a=Math.min(a,p[0]);b=Math.max(b,p[0]);d=Math.min(d,p[1]);e=Math.max(e,p[1]);z+=p[2]/P.length}
+  const W=F.W||1,H=F.H||1,v=clamp((H-top-bot)/H,.35,1),off=(bot-top)/2/H,w=b-a,h=e-d,asp=W/(H*v),o={x:(a+b)/2,y:(d+e)/2,z};o.h=Math.max(h*1.22,w*1.3/asp,m||900)/v;o.d=(Math.max(w*1.02/Math.min(asp,1.4),h*.95)+(m?m*.9:1200))/Math.pow(v,.8);o.offh=off;return o}
+ /* --- eltimyndavél: fyrir aftan staðinn okkar, horfir í ferðastefnuna. Öll leiðin er reiknuð og jöfnuð fyrirfram svo myndin sé stöðug --- */
+ let C3=null;
+ function blur(a,r){r=Math.max(1,Math.round(r));for(let k=0;k<3;k++){const n=a.length,p=new Float64Array(n+1),o=new Float64Array(n);for(let i=0;i<n;i++)p[i+1]=p[i]+a[i];for(let i=0;i<n;i++){const w=Math.min(r,i,n-1-i);o[i]=(p[i+w+1]-p[i-w])/(2*w+1)}a=o}return a}
+ /* stutt stopp við lyftuhúsið áður en lagt er af stað: tími í lið -> staða á línunni (og til baka) */
+ const DV=2.3,SM=.008,wf=(q,u)=>{if(!q.dv)return u;const k=q.dv;return u<k?SM*u/k:SM+(1-SM)*Math.pow((u-k)/(1-k),1.3)},wb=(q,u)=>{if(!q.dv)return u;const k=q.dv;return u<SM?k*u/SM:k+(1-k)*Math.pow((u-SM)/(1-SM),1/1.3)};
+ function chase(){const S=F.route.S,DT=.1,tl=[];let a=1.4; /* stutt bið við upphafspunktinn */ for(const q of S){const d=q.post?clamp(q.len/45,2,5):q.gang?clamp(q.len/(q.bus?170:60),2.5,8):q.walk?Math.max(.8,q.len/110):q.lift?clamp(q.len/250,3.5,10)+DV:Math.max(2.2,q.len/125);tl.push({ai:q.ai,walk:!!q.walk&&!q.gang,post:!!q.post,dv:q.lift?DV/d:0,t0:a,t1:a+=d})}
+  const home=!!F.route.fin,stad=!home&&!!(hk.poi&&F.K.poi&&F.K.poi[hk.poi]),T=a+(home?6:stad?6.5:2),n=Math.ceil(T/DT)+2,X=new Float64Array(n),Y=new Float64Array(n),Z=new Float64Array(n),U=new Float64Array(n),V=new Float64Array(n),D=new Float64Array(n),B=new Float64Array(n);let k=0;
+  for(let m=0;m<n;m++){const t=Math.min(T,m*DT);while(k<S.length-1&&t>tl[k].t1)k++;const q=S[k],e=t>a,p=F.at3(q,wf(tl[k],clamp((t-tl[k].t0)/(tl[k].t1-tl[k].t0),0,1))*q.len);X[m]=p[0];Y[m]=p[1];Z[m]=p[2];const nx=S[k+1],stq=!e&&(q.lift&&t-tl[k].t0<DV+.5||nx&&nx.lift&&tl[k].t1-t<1.5),top_=!e&&q.lift&&tl[k].t1-t<1.3;/* nær við lyftustöðvar og veitingastaðinn sjálfan */D[m]=e&&home?300:stad&&(e||q.post)?150:stad&&k>=S.length-2&&a-t<1.6?420:stq?120:top_?420:q.lift?1150:q.walk?800:1000;B[m]=e&&home?.2:stad&&(e||q.post)?.3:stq?.27:q.lift?.36:.39}
+  for(let m=0;m<n;m++){const i=Math.max(0,m-6),j=Math.min(n-1,m+52),dx=X[j]-X[i],dy=Y[j]-Y[i],l=Math.hypot(dx,dy);U[m]=l>1?dx/l:0;V[m]=l>1?dy/l:0}
+  /* stefna: jöfnuð sem vigur, svo snúningshraði takmarkaður fram og aftur í tíma */
+  const u=blur(U,12),v=blur(V,12),A=new Float64Array(n);let last=null;for(let m=0;m<n;m++){const t=m*DT;let h=Math.hypot(u[m],v[m])>.12?Math.atan2(v[m],u[m]):last;if(home&&t>a-1.5)h=F.K.vant[2];if(h==null)h=Math.atan2(V[0],U[0]);if(last!=null){while(h-last>Math.PI)h-=2*Math.PI;while(h-last<-Math.PI)h+=2*Math.PI}A[m]=last=h}
+  const f=Float64Array.from(A),g=Float64Array.from(A),lim=.052;for(let i=1;i<n;i++)f[i]=f[i-1]+clamp(A[i]-f[i-1],-lim,lim);for(let i=n-2;i>=0;i--)g[i]=g[i+1]+clamp(A[i]-g[i+1],-lim,lim);
+  const H=blur(f.map((q,i)=>(q+g[i])/2),7),x=blur(X,3),y=blur(Y,3),z=blur(Z,4),d=blur(D.map(Math.log),13).map(Math.exp),P=new Float64Array(n);
+  /* halli: nógu hátt til að fjallið fyrir aftan skyggi aldrei á */
+  for(let m=0;m<n;m++){const cx=Math.cos(H[m]),cy=Math.sin(H[m]);let need=B[m];for(const s of[.06,.12,.2,.3,.42,.56,.72,.88,1,1.1]){const L=d[m]*s,h=F.ht(x[m]-cx*L,y[m]-cy*L)+(s<.15?8:s<.5?25:60)*Math.min(1,d[m]/620);need=Math.max(need,Math.atan2(h-z[m],L)+.04)}P[m]=Math.min(1.2,need)}
+  const Q=new Float64Array(n);for(let m=0;m<n;m++){let b=0;for(let i=Math.max(0,m-9);i<=Math.min(n-1,m+9);i++)b=Math.max(b,P[i]);Q[m]=b}
+  return{tl,T,n,DT,x,y,z,H,d,P:blur(Q,7)}}
+ const off={yaw:0,pit:0,z:1};let from=null,fk=0;
+ function goal(){if(st==="all"){A=A||fitP([].concat(...F.route.S.map(q=>q.p3)));return{x:A.x,y:A.y+A.offh*A.d*.95,z:A.z,d:A.d,yaw:0,pit:.5}}
+  const r=C3,q=clamp(tC()/r.DT,0,r.n-1.001),i=q|0,f=q-i,g=k=>k[i]*(1-f)+k[i+1]*f,h=g(r.H),D=g(r.d)*(F.W<F.H*1.15?1.12:1),cx=Math.cos(h),cy=Math.sin(h),d=clamp(D*off.z,120,9000),l=d*.17;
+  return{x:g(r.x)+cx*l,y:g(r.y)+cy*l,z:g(r.z),d,yaw:Math.atan2(-cx,-cy)+off.yaw,pit:clamp(g(r.P)+off.pit,.06,1.5)}}
+ function ease(dt,snap){if(st==="free")return;const g=goal();if(snap)from=null;
+  if(from){fk=Math.min(1,fk+dt/1.3);const w=fk*fk*(3-2*fk),L=(a,b)=>a+(b-a)*w;let y0=from.yaw;while(y0-g.yaw>Math.PI)y0-=2*Math.PI;while(y0-g.yaw<-Math.PI)y0+=2*Math.PI;orb.x=L(from.x,g.x);orb.y=L(from.y,g.y);orb.z=L(from.z,g.z);orb.d=Math.exp(L(Math.log(from.d),Math.log(g.d)));orb.yaw=L(y0,g.yaw);orb.pit=L(from.pit,g.pit);dirty=true;if(fk>=1)from=null}
+  else Object.assign(orb,g)}
+ const glide=()=>{from={...orb};fk=0;dirty=true};
+ function cam(){if(mode==="ski"){const k=F.skier(t);me.sk=k;return{e:k.e,f:k.f,roll:0,fov:F.W<F.H?1.22:.98,near:.6,pov:true,nd:k.nd,lf:k.q.lift&&k.s>14&&k.q.len-k.s>16?1+(k.q.ty||0):0}}
+  const cp=Math.cos(orb.pit),f=[-Math.sin(orb.yaw)*cp,-Math.cos(orb.yaw)*cp,-Math.sin(orb.pit)],e=[orb.x-f[0]*orb.d,orb.y-f[1]*orb.d,orb.z-f[2]*orb.d];e[2]=Math.max(e[2],F.ht(e[0],e[1])+60);const w=F.where(t);return{e,f,fov:.72,near:12,dist:orb.d,cur:F.route.S.indexOf(w.q),fr:w.s/w.q.len}}
+ /* --- merkimiðar --- */
+ const used=[];function free(x,y,w,h){for(const u of used)if(x<u[0]+u[2]&&x+w>u[0]&&y<u[1]+u[3]&&y+h>u[1])return false;return x>3&&y>3&&x+w<F.W-3&&y+h<F.H-3}
+ function rr(x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else c.rect(x,y,w,h)}
+ const font=(s,w)=>c.font=(w||650)+" "+s+"px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
+ function text(s,x,y,sz,col,halo,w){font(sz,w);c.lineJoin="round";c.lineWidth=sz*.28;c.strokeStyle=halo;c.strokeText(s,x,y);c.fillStyle=col;c.fillText(s,x,y)}
+ function lab(p,s,o){const q=F.proj(p);if(!q||q[0]<0||q[1]<0||q[0]>F.W||q[1]>F.H)return false;if(!o.nohide&&mode!=="kort"&&F.hidden(p))return false;font(o.sz,o.w);const w=c.measureText(s).width,h=o.sz*1.25;
+  for(const a of[[-w/2,-h-7],[9,-h/2],[-w-9,-h/2],[-w/2,8],...(o.dot&&o.pill?[[-w/2,-h-24],[-w/2,-h-38],[22,-h/2],[-w-22,-h/2],[-w/2,24]]:[])]){const x=q[0]+a[0],y=q[1]+a[1];if(!free(x-3,y-2,w+6,h+4))continue;used.push([x-5,y-3,w+10,h+6]);
+   if(o.pill){c.fillStyle=o.pill;rr(x-7,y-3,w+14,h+5,8);c.fill();if(o.ring){c.strokeStyle=o.ring;c.lineWidth=1.5;c.stroke()}c.fillStyle=o.col;font(o.sz,o.w);c.fillText(s,x,y+o.sz)}else text(s,x,y+o.sz,o.sz,o.col,o.halo,o.w);
+   if(o.dot){c.fillStyle=o.dot;c.beginPath();if(o.tri){c.moveTo(q[0],q[1]-5);c.lineTo(q[0]+5,q[1]+4);c.lineTo(q[0]-5,q[1]+4);c.closePath()}else c.arc(q[0],q[1],3.4,0,7);c.fill();c.strokeStyle="#fff";c.lineWidth=1.2;c.stroke()}return true}return false}
+ function marker(){const w=F.where(t),q=F.proj([w.p[0],w.p[1],w.p[2]+(w.q.lift?0:3)]);if(!q)return;c.beginPath();c.arc(q[0],q[1],15,0,7);c.fillStyle="rgba(255,90,54,.28)";c.fill();c.beginPath();c.arc(q[0],q[1],8.5,0,7);c.fillStyle="#ff5a36";c.fill();c.lineWidth=3;c.strokeStyle="#fff";c.stroke();used.push([q[0]-14,q[1]-14,28,28])}
+ function overlay(){c.setTransform(F.DPR,0,0,F.DPR,0,0);c.clearRect(0,0,F.W,F.H);used.length=0;if(mode==="ski")return hud();const RT=F.route,k3=mode!=="kort",sm=F.W<420,z=sm?.9:1;
+  used.push([0,0,F.W,top],[0,F.H-bot,F.W,bot]);if(bot>60)used.push([0,F.H-146,128,50]);
+  const w0=F.where(t),cur=w0.q,seen=new Set,nmL=(q,on)=>{/* nafnið við lyftuhúsið sjálft áður en lagt er af stað */for(const f of q.lift&&k3&&(!on||w0.s<q.len*SM*1.6)?[0,.5,.35,.65,.22,.8]:[.5,.35,.65,.22,.8]){const p=F.at3(q,q.len*f);if(lab([p[0],p[1],p[2]+(q.lift?f?0:on?17:5:4)],q.name+(q.laps>1?" "+q.laps+"×":""),{sz:(on?14.5:13)*z,w:700,col:"#fff",pill:on?"#ff5a36":q.lift?"#26303f":CSS[q.c],ring:q.lift&&!on?"#ffcd28":"#fff",nohide:on||q.lift}))return true}return false};
+  /* hvar við erum, svo hótelið, svo aðrir liðir leiðarinnar */
+  if((!cur.walk||cur.gang)&&!/tengileið/.test(cur.name)){marker();nmL(cur,true);seen.add(cur.name)}else marker();
+  if(hk.poi&&F.K.poi&&F.K.poi[hk.poi]){const p=F.K.poi[hk.poi];lab([p[0],p[1],F.ht(p[0],p[1])+15],hk.poiName||"Staðurinn",{sz:14*z,w:750,col:"#fff",pill:"#0b7a5c",ring:"#fff",nohide:true,dot:"#0b7a5c"})}
+  if(F.hotel)lab(F.hotel,"Hotel Tyrolerhof",{sz:13*z,w:750,col:"#fff",pill:"#b3286a",ring:"#fff",nohide:true,dot:"#b3286a"});
+  const chs=st==="follow";let cnt=0;for(const q of chs?RT.S.slice(RT.S.indexOf(cur)+1):RT.S){if(q.walk||/tengileið/.test(q.name)||seen.has(q.name))continue;if(nmL(q,false))seen.add(q.name);if(chs&&++cnt>=2)break}
+  /* nöfn á lyftuhúsum í nánd, í lit skiltanna */
+  if(k3&&orb.d<(chs?1500:2600)){const m=chs?w0.p:[orb.x,orb.y],L=[],ci=RT.S.indexOf(cur),NB=RT.S.filter((q,i)=>q.lift&&(!chs||i>=ci&&i<ci+4)).map(q=>q.p3[0]);F.LIFT.forEach((l,i)=>{if(!l.name||l.ty===3||l.ty===5||l.len<150)return;const p=l.p[0],d=Math.hypot(p[0]-m[0],p[1]-m[1]);if(d<(chs?430:900))L.push([d,l,i])});L.sort((a,b)=>a[0]-b[0]);let n=0;for(const[,l,i]of L){const nm=l.name,k=nm;const p=l.p[0];if([...seen].some(s=>s.includes(k))||NB.some(b=>Math.hypot(b[0]-p[0],b[1]-p[1])<60))continue;if(lab([p[0],p[1],p[2]+5],nm,{sz:11.5*z,w:700,col:"#fff",pill:"#18324f",ring:"#fff",dot:"#fff"})){seen.add(nm);if(++n>=(sm?2:3))break}}}
+  for(const v of PV)if(orb.d>1200||v[0]!=="Sölden")lab([v[1],v[2],F.ht(v[1],v[2])+8],v[0],{sz:15*z,w:750,col:"#0b1c2e",halo:"rgba(255,255,255,.92)",dot:"#0b1c2e"});
+  const sc=orb.d;for(const l of[4,3,2,1]){if(sc>16000&&l<3||sc>9500&&l<2)continue;for(const p of F.K.peaks)if(PK[p[0]]===l)lab([p[1],p[2],Math.max(F.ht(p[1],p[2]),p[3]-12)+6],p[0]+"  "+$n(p[3])+" m",{sz:12.5*z,w:600,col:"#22364c",halo:"rgba(255,255,255,.85)",dot:"#4b617a",tri:true})}
+  if(k3)for(const p of FAR)lab([p[1],p[2],p[3]],p[0]+"  "+$n(p[3])+" m",{sz:12.5*z,w:600,col:"#22364c",halo:"rgba(255,255,255,.8)",dot:"#4b617a",tri:true});
+  /* aðrar brekkur og lyftur þegar þysjað er inn */
+  if(!chs&&orb.d<4200){for(const l of F.LIFT){if(!l.name||l.ty===3||l.len<500||seen.has(l.name))continue;lab(l.p[l.p.length>>1],l.name,{sz:11.5*z,w:600,col:"#26303f",halo:"rgba(255,255,255,.88)",nohide:true})}
+   for(const r of F.RUN)if(r.name&&r.len>450&&!seen.has(r.name)){const p=r.p[r.p.length>>1];if(lab([p[0],p[1],F.ht(p[0],p[1])+3],r.name,{sz:11.5*z,w:650,col:CSS[r.c],halo:"rgba(255,255,255,.92)"}))seen.add(r.name)}}}
+ function next(i){for(let j=i+1;j<F.route.S.length;j++)if(!F.route.S[j].walk&&!/tengileið/.test(F.route.S[j].name))return F.route.S[j];return null}
+ function hud(){const k=me.sk,q=k.q,W=F.W,yT=52,big=W>=420,s1=big?17:15.5,s2=big?13:12.5;
+  const n=next(k.i),nm=k.fin?"Hotel Tyrolerhof":q.post?hk.poiName||"Að staðnum":q.gang?q.name:q.walk?(n&&!n.lift?"Að brekkunni":"Að lyftunni"):q.name,left=q.len-k.s,km=left>950?(left/1000).toFixed(1).replace(".",",")+" km":Math.max(0,Math.round(left/10)*10)+" m";font(s1,750);const tw=c.measureText(nm).width,p2=(q.walk?"":(q.lift?"Lyfta":["Græn","Blá","Rauð","Svört"][q.c])+(q.laps>1?" · "+q.laps+" ferðir":"")+" · ")+km+" eftir",p3=k.fin?"Komin heim":q.post?"Síðasti spölurinn · "+km:p2;font(s2,600);
+  const a=$n(Math.round(F.ht(k.p[0],k.p[1])))+" m";font(s1-1,750);const al=c.measureText(a).width,w=Math.min(W-al-50,Math.max(tw,c.measureText(p3).width)+46);
+  c.fillStyle="rgba(7,18,30,.84)";rr(10,yT,w,48,12);c.fill();c.fillStyle=k.fin?"#b3286a":q.lift?"#cdd8e6":q.walk?"#ff7550":CSS[q.c];rr(19,yT+9,12,30,6);c.fill();c.strokeStyle="rgba(255,255,255,.75)";c.lineWidth=1.3;c.stroke();c.fillStyle="#fff";font(s1,750);c.fillText(nm,41,yT+21,w-41);font(s2,600);c.fillStyle="#b9c9da";c.fillText(p3,41,yT+39,w-41);
+  c.fillStyle="rgba(7,18,30,.84)";rr(W-al-30,yT,al+20,33,11);c.fill();c.fillStyle="#fff";font(s1-1,750);c.fillText(a,W-al-20,yT+22);
+  if(n&&left<650){const s="Næst: "+n.name;font(13,650);const l=c.measureText(s).width;c.fillStyle="rgba(255,117,80,.95)";rr(10,yT+54,Math.min(W-20,l+22),27,9);c.fill();c.fillStyle="#1a0a05";c.fillText(s,21,yT+72,W-42)}}
+ function draw(){if(!F||own!==me||!F.route)return;F.draw(cam(),performance.now()/1000);overlay()}
+ function size(){if(own!==me)return;const w=stage.clientWidth,h=stage.clientHeight;if(w<20||h<20)return;const fs=!!stage.closest(".rm-fs");top=fs?54:w<560?84:52;bot=fs?84:48;if(w!==F.W||h!==F.H||F.DPR!==ql){const ch=Math.abs(w-F.W)>2||Math.abs(h-F.H)>2;F.resize(w,h,ql);A=null;if(ch&&st!=="free")ease(0,true);dirty=true}}
+ /* --- tími: vélin geymir sekúndur, appið lið og hlutfall --- */
+ /* t er alltaf tími vélarinnar (skíðamaðurinn); í 3D er sama leið spiluð á eigin tímalínu, C3 */
+ const P3=()=>mode==="ski"?TL:C3.tl,TN=()=>mode==="ski"?TT:C3.T;let t3=0;const tC=()=>t3;
+ function tIn(L,i,u){const q=L.find(q=>q.ai===i&&!q.walk),f=L.find(q=>q.ai===i);if(!q)return 0;return u<.001&&f?(i?f.t0:0):q.t0+wb(q,u)*(q.t1-q.t0)}
+ const last=()=>TL[TL.length-1].t1,to3=x=>{const j=TL.findIndex(q=>x<=q.t1);if(j<0)return Math.min(C3.T,C3.tl[C3.tl.length-1].t1+(x-last()));const q=TL[j],c=C3.tl[j];return c.t0+wb(c,clamp((x-q.t0)/(q.t1-q.t0||1),0,1))*(c.t1-c.t0)},toS=x=>{const j=C3.tl.findIndex(q=>x<=q.t1);if(j<0)return Math.min(TT,last()+.01);const q=C3.tl[j],c=TL[j];return c.t0+wf(q,clamp((x-q.t0)/(q.t1-q.t0||1),0,1))*(c.t1-c.t0)};
+ const pos=()=>{const L=P3(),x=mode==="ski"?t:t3,N=TN(),q=L.find(q=>x<=q.t1)||L[L.length-1];return{i:q.ai,u:q.walk?(q.post?x<N-1e-6?.9999:1:0):wf(q,clamp((x-q.t0)/(q.t1-q.t0),0,1))*(x<N-1e-6?.9999:1),end:x>=N-1e-6}};
+ const move=x=>{if(mode==="ski"){t=clamp(x,0,TT);t3=to3(t)}else{t3=clamp(x,0,C3.T);t=clamp(toS(t3),0,TT)}dirty=true};
+ me.set=(i,u)=>{if(TL)move(tIn(P3(),i,u))};
+ me.adv=dt=>{if(!TL||own!==me)return null;move((mode==="ski"?t:t3)+dt);return pos()};
+ me.jump=(x,g)=>{if(!TL)return null;if(g&&mode!=="ski"&&st==="follow")glide();else from=null;move(x);return pos()};me.time=()=>mode==="ski"?t:t3;me.parts=()=>P3();
+ me.snap=()=>{if(own!==me||!F)return;try{draw();poster.width=cv.width;poster.height=cv.height;const x=poster.getContext("2d");x.drawImage(cv,0,0);x.drawImage(ov,0,0)}catch(e){}};
+ me.park=()=>{if(own!==me)return;me.snap();own=null;cv.remove();ov.remove();hk.parked&&hk.parked()};
+ me.attach=async(m)=>{await load();if(dead)return;R=R||build(segs,hk.poi);if(own!==me){if(own)own.park();own=me;box.insertBefore(cv,poster.nextSibling);cv.after(ov);F.setRoute(R);const S=F.route.S;for(let j=S.length-1;j>=0;j--)if(S[j].ai===undefined)S[j].ai=j+1<S.length?S[j+1].ai:segs.length-1;
+    const keep=TL?t:null;TL=S.map(q=>({ai:q.ai,walk:!!q.walk&&!q.gang,post:!!q.post,t0:q.t0,t1:q.t1}));TT=F.route.T;C3=C3||chase();if(keep==null&&hk.at){const a=hk.at();me.set(a[0],a[1])}size();A=null;if(st!=="free")ease(0,true)}me.mode=m;dirty=true;loop()};
+ Object.defineProperty(me,"mode",{get:()=>mode,set:v=>{if(v!==mode){mode=v;dirty=true}},configurable:true});
+ me.play=()=>{if(st==="free"){st="follow";off.yaw=off.pit=0;off.z=1;glide()}};me.focus=()=>{if(st!=="follow"){st="follow";off.yaw=off.pit=0;off.z=1}glide()};me.done=()=>{};me.seekTo=()=>{if(st==="free"){st="follow";off.yaw=off.pit=0;off.z=1}from=null;dirty=true};
+ /* ◎: fyrst aftur í rétta stöðu fyrir aftan, svo öll leiðin, svo aftur að elta */
+ me.fit=()=>{glide();if(st==="follow"&&(Math.abs(off.yaw)+Math.abs(off.pit)>.12||Math.abs(off.z-1)>.15)){off.yaw=off.pit=0;off.z=1}else if(st==="follow")st="all";else{st="follow";off.yaw=off.pit=0;off.z=1}};
+ me.zoom=k=>{if(st==="follow"){off.z=clamp(off.z*k,.3,7);dirty=true;return}st="free";orb.d=clamp(orb.d*k,700,32000);dirty=true};me.view=()=>st;me._cam=()=>{ease(0,true);return cam()};me._m=()=>F.where(t).p;
+ me.T=()=>C3?TN():0;me.rate=()=>mode==="ski"?3:1;me.lost=()=>{TL=null;hk.lost&&hk.lost()};me.refollow=()=>{size();dirty=true};me.dispose=()=>{dead=true;if(own===me){own=null;cv.remove();ov.remove()}ro&&ro.disconnect();io&&io.disconnect()};
+ me.tick=dt=>{if(!vis||document.hidden||mode==="kort")return;const pl=hk.isPlaying();if(mode!=="ski")ease(dt);if(dirty||pl&&mode!=="ski"){dirty=false;draw()}if(pl&&dt>0){me.ac=(me.ac||0)+dt;if((me.an=(me.an||0)+1)>=30){const m=me.ac/me.an;me.ac=me.an=0;if(m>.036&&ql>.8){ql=Math.max(.8,ql*.86);size()}}}};
+ me.dirty=()=>{dirty=true};
+ const ro="ResizeObserver"in window?new ResizeObserver(()=>size()):null;if(ro)ro.observe(stage);
+ const io="IntersectionObserver"in window?new IntersectionObserver(es=>{const v=es[es.length-1].isIntersecting;if(v&&!vis&&own!==me)hk.seen&&hk.seen();vis=v;dirty=true}):null;if(io)io.observe(stage);
+ /* --- snerting: draga, klípa, snúa. Í spjaldinu má áfram skruna síðunni lóðrétt --- */
+ const pt=new Map;let g0=null,mv=0,t0=0;const rot=()=>!!stage.closest(".rm-fs.rot"),sta=()=>{const a=[...pt.values()];return a.length>1?{x:(a[0][0]+a[1][0])/2,y:(a[0][1]+a[1][1])/2,d:Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1])||1,r:Math.atan2(a[1][1]-a[0][1],a[1][0]-a[0][0]),n:2}:{x:a[0][0],y:a[0][1],d:0,r:0,n:1}};
+ box.addEventListener("pointerdown",e=>{if(e.target.closest("button"))return;if(own!==me){hk.seen&&hk.seen();return}try{box.setPointerCapture(e.pointerId)}catch(_){}if(!pt.size){mv=0;t0=e.timeStamp}pt.set(e.pointerId,[e.clientX,e.clientY]);g0=sta()});
+ const up=e=>{if(!pt.delete(e.pointerId))return;if(!pt.size&&e.type==="pointerup"&&mv<8&&e.timeStamp-t0<450)hk.tap&&hk.tap();g0=pt.size?sta():null};box.addEventListener("pointerup",up);box.addEventListener("pointercancel",up);
+ box.addEventListener("pointermove",e=>{if(!pt.has(e.pointerId)||!g0||own!==me)return;pt.set(e.pointerId,[e.clientX,e.clientY]);const n=sta();let dx=n.x-g0.x,dy=n.y-g0.y;if(rot())[dx,dy]=[dy,-dx];mv+=Math.abs(dx)+Math.abs(dy)+(n.n>1?9:0);if(mode==="ski"){g0=n;return}if(st==="follow"){if(mv>6){if(n.n>1&&g0.n>1){off.z=clamp(off.z*g0.d/n.d,.3,7);let r=n.r-g0.r;while(r>Math.PI)r-=2*Math.PI;while(r<-Math.PI)r+=2*Math.PI;off.yaw-=r}else if(n.n<2){off.yaw+=dx*.0055;off.pit=clamp(off.pit+dy*.004,-1,1.2)}dirty=true}g0=n;return}if(mv>6)st="free";
+  if(n.n>1){const k=orb.d*.0011,a=Math.cos(orb.yaw),b=Math.sin(orb.yaw);orb.x+=(dx*a-dy*b)*k;orb.y+=(-dx*b-dy*a)*k;if(g0.n>1){orb.d=clamp(orb.d*g0.d/n.d,700,32000);let r=n.r-g0.r;while(r>Math.PI)r-=2*Math.PI;while(r<-Math.PI)r+=2*Math.PI;orb.yaw-=r}}
+  else{orb.yaw+=dx*.0055;orb.pit=clamp(orb.pit+dy*.004,.08,1.5)}g0=n;dirty=true});
+ box.addEventListener("wheel",e=>{if(own!==me||mode==="ski")return;if(!e.ctrlKey&&!stage.closest(".rm-fs")&&st!=="free")return;e.preventDefault();me.zoom(Math.exp(clamp(e.deltaY*(e.deltaMode===1?16:1),-160,160)*.0022))},{passive:false});
+ return me}
+let last=0;function loop(){if(raf)return;last=0;const f=n=>{raf=0;if(!own)return;const dt=last?Math.min(.1,(n-last)/1000):0;last=n;try{own.tick(dt)}catch(e){console.error(e);const o=own;own=null;if(o)o.lost(e);return}raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)}
+return{ok,load,view,SRC}})();
+
 var LIFTN={giggijoch:"Giggijochbahn",silberbrunnl:"Silberbrünnl",rotkogl:"Hochsölden-Rotkogl",langegg:"Langegg",hainbachkar:"Hainbachkar",seekogl:"Seekogl",rosskirpl:"Roßkirpl",einzeiger:"Einzeiger",gletscherexpress:"Gletscherexpress",gaislach1:"Gaislachkogl I",gaislach2:"Gaislachkogl II",gratl:"Gratl",heidebahn:"Heidebahn",wasserkar:"Wasserkar",innerwald:"Innerwald",zentrum:"Zentrum Shuttle",schwarzeschneid1:"Schwarze Schneid I",schwarzeschneid2:"Schwarze Schneid II",tiefenbach:"Tiefenbachbahn",seiterkar:"Seiterkar",mutkogl:"Mutkogl",g_hohemut1:"Hohe Mut I",g_hohemut2:"Hohe Mut II",g_festkogl:"Festkoglbahn",g_topexpress:"Top-Express",g_wurmkogl1:"Wurmkogl I",g_wurmkogl2:"Wurmkogl II",g_kirchenkar:"Kirchenkarbahn",g_steinmann:"Steinmannbahn"};
 var RUNN={"1":"1","1a":"1a","1b":"1b","2":"2","3":"3","3a":"3a","4":"4","6":"6","7":"7","7a":"7a","8":"8","9":"9","10":"10","11":"11","12":"12","13":"13","14":"14","15":"15","19":"19","21":"21","22":"22","23":"23","30":"30","31":"31","32":"32","33":"33","34":"34","36":"36","38":"38",g1:"1 (Hohe Mut)",g6:"6 (Festkogl)",g12:"12",g26:"26",g28:"28 (Wurmkogl)",g33:"33 (Hochgurgl)"};
 var AREA_KEYS={
@@ -4202,7 +4357,7 @@ document.addEventListener("click",function(e){const b=e.target.closest&&e.target
  {"id":3,"a":"hm","hm":1,"r":1,"q":"Þú ert á Giggijoch og vilt skíða heim. Hvaða brekkur ferðu?","o":["19 og 21 niður að Giggijoch Tal","30 niður Rettenbachtal","1 niður að Mittelstation","13 upp að Rotkogljoch"],"x":"19 fer niður til Hochsölden og 21 heldur áfram alla leið niður að Giggijoch Tal. Þaðan eru um 250 m á hótelið.","h":"Tvær rauðar, önnur heitir eftir tölunni á eftir 20."},
  {"id":4,"a":"gi","q":"Hvaða lyfta fer frá Giggijoch upp að Rotkogljoch?","o":["Silberbrünnl","Gaislachkoglbahn II","Tiefenbachbahn","Seiterkar"],"x":"Silberbrünnl er 8 manna stólalyfta á Giggijoch, fyrsti hlekkurinn í „Gullna hliðinu“ að jöklunum.","h":"Silfur…"},
  {"id":5,"a":"gi","q":"Hvaða brekka er löng og breið rauð frá Rotkogljoch?","o":["11","15","1a","38"],"x":"11 er ein skemmtilegasta brekkan í Sölden. Langegg-kláfurinn tekur þig aftur upp.","h":"Tveir eins tölustafir."},
- {"id":6,"a":"gi","q":"Í hvaða átt snýr Giggijoch-hliðin, og hvenær er sólin þar?","o":["Til vesturs – sól þegar líður á daginn","Til austurs – sól snemma morguns","Til norðurs – alltaf í skugga","Til suðurs – sól allan daginn"],"x":"Giggijoch er austan megin í dalnum og snýr til vesturs. Gaislachkogl er hinum megin og fær morgunsólina.","h":"Fjallið er austan við þorpið."},
+ {"id":6,"a":"gi","q":"Í hvaða átt snýr Giggijoch-hliðin, og hvenær er sólin þar?","o":["Til austurs – sól fyrir hádegi","Til vesturs – sól síðdegis","Til norðurs – alltaf í skugga","Til suðurs – sól allan daginn"],"x":"Allt skíðasvæðið er vestan við þorpið. Brekkurnar á Giggijoch snúa niður að þorpinu, til austurs, og fá morgunsólina. Gaislachkogl er sunnar, sömu megin í dalnum, og snýr meira til norðausturs.","h":"Brekkurnar snúa að þorpinu."},
  {"id":7,"a":"gi","q":"Hvar er Hochsölden?","o":["Í miðri brekku neðan við Giggijoch, 2090 m","Á toppi Gaislachkogl","Í Gurgl","Á Rettenbachjökli"],"x":"Hochsölden er lítið hótelþorp neðan við Giggijoch. Hochsölden-Rotkoglbahn tengir það við Giggijoch.","h":"„Há-Sölden“."},
  {"id":8,"a":"ga","q":"Hvað er efst á Gaislachkogl (3058 m)?","o":["ice Q, 007 ELEMENTS og BIG3-pallurinn","Skíðagöngin","Hohe Mut Alm","Giggijoch-snjógarðurinn"],"x":"ice Q lék í Spectre og 007 ELEMENTS er Bond-sýning inni í fjallinu. BIG3-pallurinn er á þaki ice Q.","h":"James Bond…"},
  {"id":9,"a":"ga","q":"Hvaða kláfar fara upp á Gaislachkogl?","o":["Gaislachkoglbahn I og II","Giggijochbahn og Silberbrünnl","Schwarze Schneidbahn I og II","Hohe Mut I og II"],"x":"Gaislachkoglbahn I fer upp að Mittelstation (2174 m) og Gaislachkoglbahn II, 3S-kláfur, upp á toppinn.","h":"Sama nafn og fjallið."},
@@ -4212,7 +4367,7 @@ document.addEventListener("click",function(e){const b=e.target.closest&&e.target
  {"id":13,"a":"gl","q":"Hver er hæsti punkturinn í Sölden?","o":["Schwarze Schneid, 3340 m","Gaislachkogl, 3058 m","Rotkogljoch, 2662 m","Giggijoch, 2284 m"],"x":"Schwarze Schneid (3340 m) er efst á Rettenbachjökli. Þar er BIG3-náttúrupallurinn.","h":"Svart…"},
  {"id":14,"a":"gl","r":1,"q":"Hvernig kemstu frá Giggijoch yfir á jöklana?","o":["Silberbrünnl, 23, Einzeiger og Gletscherexpress","Gaislachkoglbahn I og II","Með bíl eftir jöklaveginum","Top-Express"],"x":"Þetta er „Gullna hliðið að jöklinum“. Jöklavegurinn er lokaður bílum þegar vetrarsvæðið er opið.","h":"Síðasta lyftan heitir eftir jöklinum."},
  {"id":15,"a":"gl","q":"Hvað tengir Rettenbachjökul og Tiefenbachjökul?","o":["Skíðagöngin","Top-Express","Langegg-kláfurinn","Skíðarúta"],"x":"Skíðagöngin eru við efri stöð Schwarze Schneid. Seiterkar-stólalyftan tekur þig til baka að þeim.","h":"Í gegnum fjallið."},
- {"id":16,"a":"gl","r":1,"q":"Þú ert á Rettenbachjökli kl. 15. Hvernig kemstu heim?","o":["30 niður Rettenbachtal og svo 7, 22 og 21a í miðbæinn","Gletscherexpress niður í dal","Gangandi eftir jöklaveginum","Schwarze Schneidbahn niður"],"x":"Bláa 30 fer niður Rettenbachtal. Þaðan liggja 7, 22 og 21a niður í miðbæinn.","h":"Þrítug brekka."},
+ {"id":16,"a":"gl","r":1,"q":"Þú ert á Rettenbachjökli kl. 15. Hvernig kemstu heim?","o":["30 niður Rettenbachtal og svo 7a, 22 og 21a í miðbæinn","Gletscherexpress niður í dal","Gangandi eftir jöklaveginum","Schwarze Schneidbahn niður"],"x":"Bláa 30 fer niður Rettenbachtal. Þaðan liggja 7a, 22 og 21a niður í miðbæinn.","h":"Þrítug brekka."},
  {"id":17,"a":"gl","q":"Hvað er lengsta brekkan í Sölden löng?","o":["Um 15 km","Um 5 km","Um 8 km","Um 25 km"],"x":"Frá Schwarze Schneid niður að Gaislachkoglbahn: um 15 km og tæpir 2000 m fall.","h":"Meira en 10 km."},
  {"id":18,"a":"gl","q":"Hvaða þrír tindar eru BIG3?","o":["Gaislachkogl, Tiefenbachkogl og Schwarze Schneid","Giggijoch, Rotkogl og Hochsölden","Hohe Mut, Wurmkogl og Festkogl","Wildspitze, Mutkogl og Karleskogl"],"x":"Sölden er eina skíðasvæðið í Austurríki þar sem lyftur fara upp á þrjá tinda yfir 3000 m.","h":"Allir yfir 3000 m og allir í Sölden."},
  {"id":19,"a":"gl","q":"Hvaða tvær lyftur fara upp á Schwarze Schneid?","o":["Schwarze Schneidbahn I og II","Einzeiger og Silberbrünnl","Tiefenbachbahn og Seiterkar","Gaislachkoglbahn I og II"],"x":"Fyrri kláfurinn fer frá Rettenbachjökli upp í um 3000 m og sá seinni upp í 3340 m.","h":"Heita eftir tindinum."},
@@ -4221,7 +4376,7 @@ document.addEventListener("click",function(e){const b=e.target.closest&&e.target
  {"id":22,"a":"gu","q":"Hvaðan sjást 21 tindar yfir 3000 m?","o":["Frá Hohe Mut Alm í Obergurgl","Frá Giggijoch","Frá Mittelstation","Frá Hochsölden"],"x":"Hohe Mut Alm er í 2670 m hæð með stórum sólpalli.","h":"Hohe…"},
  {"id":23,"a":"rt","r":1,"q":"Hvaða lyftur loka fyrst síðdegis?","o":["Lyfturnar á jöklunum og tengilyfturnar","Giggijochbahn niður","Skíðarútan","Gaislachkoglbahn I"],"x":"Seiterkar og Gletscherexpress loka um kl. 15:30–15:45. Sjá „Síðustu lyftur heim“ í Leiðsögn.","h":"Hæst uppi."},
  {"id":24,"a":"rt","r":1,"q":"Þú ert í Gaislachkogl Tal. Hvernig kemstu á hótelið?","o":["Með ókeypis skíðarútunni inn í miðbæinn","Með Giggijochbahn","Á skíðum niður 21","Með Top-Express"],"x":"Skíðarútan gengur eftir Dorfstraße á milli lyftanna og stoppar í miðbænum.","h":"Lyftupassinn gildir sem farmiði."},
- {"id":25,"a":"rt","r":1,"q":"Hvaða brekkur tengja Rettenbachtal við miðbæinn?","o":["7 og 22","1 og 1b","13 og 15","38 og 39"],"x":"Nýja tengingin milli 7 og 22 nær til allra fjögurra dalstöðvanna á skíðum. 7 er stutt svört brekka.","h":"Sjö og tuttugu og tveir."},
+ {"id":25,"a":"rt","r":1,"q":"Hvaða brekkur tengja Rettenbachtal við miðbæinn?","o":["7a og 22","1 og 1b","13 og 15","38 og 39"],"x":"Tengibrautin 7a liggur frá Rettenbachtal yfir á brekku 22, og þaðan er skíðað niður í miðbæinn. Brekka 7 fer hins vegar beint niður að Ausserwald, utar í dalnum.","h":"Sjö a og tuttugu og tveir."},
  {"id":26,"a":"rt","q":"Hvað þýðir appelsínugul strikalína á kortinu?","o":["Skíðaleið: merkt en hvorki troðin né vöktuð","Auðveld brekka","Sleðabraut","Gönguleið"],"x":"Skíðaleiðir (Skirouten) eru varðar gegn snjóflóðum en ekki troðnar. Farið aldrei ein.","h":"Ekki troðin."},
  {"id":27,"a":"all","q":"Hvað þarf 6 daga passinn að vera til að gilda líka í Gurgl?","o":["Ekkert: 3 daga passi og lengri er sjálfkrafa Ötztal Superskipass","Sérstakur Gurgl-passi","Aukagjald á dag","Hann gildir ekki í Gurgl"],"x":"Passar sem gilda í 3 daga eða lengur gilda á öllum sex skíðasvæðum Ötztal.","h":"Ötztal…"},
  {"id":28,"a":"all","q":"Hvaða neyðarnúmer er fjallabjörgun í Austurríki?","o":["140","112 eingöngu","144","911"],"x":"140 er fjallabjörgun. 112 virkar líka alls staðar og 144 er sjúkrabíll.","h":"Hundrað og fjörutíu."},
@@ -4231,7 +4386,7 @@ document.addEventListener("click",function(e){const b=e.target.closest&&e.target
  {"id":32,"t":"map","big":1,"a":"gl","q":"Hvar er Schwarze Schneid (3340 m)?","o":["SSN","GKG","ROJ","TBK"],"x":"Schwarze Schneid er efst á Rettenbachjökli, vinstra megin ofarlega á kortinu.","h":"Hæsti punkturinn."},
  {"id":33,"t":"map","a":"gi","q":"Hvar er Rotkogljoch?","o":["ROJ","GIG","HOS","WAK"],"x":"Rotkogljoch (2662 m) er efst á Giggijoch-svæðinu, þar sem 11 og 13 byrja.","h":"Ofan við Giggijoch."},
  {"id":34,"t":"map","a":"ga","q":"Hvar er Gaislachkogl Mittelstation?","o":["GMS","GKG","GTL","RTT"],"x":"Mittelstation (2174 m) er miðja vegu upp Gaislachkogl, þar sem skipt er um kláf.","h":"Miðja vegu."},
- {"id":35,"t":"map","a":"gl","r":1,"q":"Hvar er Rettenbachtal, þar sem brekka 30 endar?","o":["RTT","RET","INW","GTA"],"x":"Rettenbachtal er neðst í dalnum milli fjallanna. Þaðan liggja 7, 22 og 21a niður í miðbæinn.","h":"Í dalnum á milli fjallanna."}
+ {"id":35,"t":"map","a":"gl","r":1,"q":"Hvar er Rettenbachtal, þar sem brekka 30 endar?","o":["RTT","RET","INW","GTA"],"x":"Rettenbachtal er neðst í dalnum milli fjallanna. Þaðan liggja 7a, 22 og 21a niður í miðbæinn.","h":"Í dalnum á milli fjallanna."}
 ];
  const AR={all:["Allt svæðið","#F2F6FB"],map:["Á kortinu","#C4B5FD"],rt:["Leiðir","#FDE68A"],hm:["Við hótelið","#F9A8D4"],gi:["Giggijoch","#7DD3FC"],ga:["Gaislachkogl","#4ADE80"],gl:["Jöklarnir & BIG3","#C4B5FD"],gu:["Gurgl","#FF6B3D"]};
  const N=10,MIX={hm:2,gi:2,ga:2,gl:2,gu:1,rt:1};
@@ -4310,9 +4465,9 @@ document.addEventListener("click",function(e){const b=e.target.closest&&e.target
  const M=(x,y,l,s,c)=>[x,y,l,s,"dot",c],Z=(x,y,l,k)=>[x,y,l,"c","zone",ZC[k]],S=(x,y,l,s)=>[x,y,l,s,"star"],P=(x,y,l)=>[x,y,l,"c","pill"];
  const C=[
   {k:"ov",c:"#F2F6FB",s:"Yfirlit",t:"Svona liggur svæðið",
-   lead:"Sölden liggur í Ötztal. Tvö fjöll eru sitt hvorum megin við þorpið og jöklarnir tveir innst og hæst.",
+   lead:"Sölden liggur í Ötztal og allt skíðasvæðið er vestan við þorpið: Giggijoch norðan við Rettenbachtal, Gaislachkogl sunnan við það, og jöklarnir tveir innst og hæst. Opinbera kortið horfir til vesturs, svo norður er til hægri.",
    fig:{vb:[0,0,1400,990],zones:["gl","ga","gi"],alt:"Kort af Sölden með svæðunum litamerktum",pins:[Z(359,279,"Jöklarnir","gl"),Z(459,678,"Gaislachkogl","ga"),Z(1137,639,"Giggijoch","gi"),S(918,898,"Hótelið","t")]},
-   keys:[["Giggijoch","Hægra megin á kortinu, austan við þorpið. Næst hótelinu."],["Gaislachkogl","Vinstra megin, vestan við þorpið. Bond-fjallið, 3058 m."],["Jöklarnir","Efst á kortinu: Rettenbach og Tiefenbach, upp í 3340 m."],["Gurgl","Ekki á þessu korti. Sérstakt svæði innar í dalnum."]],
+   keys:[["Giggijoch","Hægra megin á kortinu, norðan við Rettenbachtal. Næst hótelinu."],["Gaislachkogl","Vinstra megin, sunnan við Rettenbachtal. Bond-fjallið, 3058 m."],["Jöklarnir","Efst á kortinu: Rettenbach og Tiefenbach, upp í 3340 m."],["Gurgl","Ekki á þessu korti. Sérstakt svæði innar í dalnum."]],
    note:"Rettenbachtal er dalurinn milli fjallanna. Þar mætast leiðirnar niður af jöklunum og frá Gaislachkogl.",
    acts:[["Opna kortið","map",[700,495,1400]]]},
   {k:"hm",c:ZC.hm,s:"Heima",t:"Hotel Tyrolerhof",
@@ -4329,12 +4484,12 @@ document.addEventListener("click",function(e){const b=e.target.closest&&e.target
   {k:"ga",c:ZC.ga,s:"Hinum megin",t:"Gaislachkogl",
    lead:"Brattara og meira krefjandi. Á toppnum (3058 m) eru ice Q, 007 ELEMENTS og BIG3-pallurinn.",
    fig:{vb:[100,339,738,579],hl:["ga"],alt:"Gaislachkogl á kortinu",pins:[M(417,381,"Gaislachkogl 3058 m","t",ZC.ga),M(454,574,"Mittelstation","r",ZC.ga),M(350,490,"Wasserkar","l",ZC.ga),M(152,686,"Gaislachalm","b",ZC.ga),M(484,864,"Gaislachkogl Tal","b",ZC.ga)]},
-   keys:[["Upp","Skíðarútan að Gaislachkoglbahn, kláfur I að Mittelstation og II á toppinn."],["Brekkur","1 og 1a frá toppnum, 2 og 3 frá Wasserkar, 4 og 5 við nýju Gratl."],["Heim","10 og 9 niður í dal og rútan, eða 1b, 6, 7, 22 og 21a í miðbæinn."]],
+   keys:[["Upp","Skíðarútan að Gaislachkoglbahn, kláfur I að Mittelstation og II á toppinn."],["Brekkur","1 og 1a frá toppnum, 2 og 3 frá Wasserkar, 4 og 5 við nýju Gratl."],["Heim","10 og 9 niður í dal og rútan, eða 1b, 6, 7a, 22 og 21a í miðbæinn."]],
    acts:[["Prófa mig á Gaislachkogl","quiz","ga"],["Opna kortið","map",[440,680,760]]]},
   {k:"gl",c:ZC.gl,s:"Hæst",t:"Jöklarnir",
    lead:"Rettenbach- og Tiefenbachjökull, tengdir með skíðagöngum. Hæst er Schwarze Schneid, 3340 m.",
    fig:{vb:[140,120,658,399],hl:["gl"],alt:"Jöklarnir á kortinu",pins:[M(415,195,"Schwarze Schneid 3340 m","t",ZC.gl),M(358,206,"Tiefenbachkogl","l",ZC.gl),M(674,351,"Rettenbachjökull","b",ZC.gl),M(221,403,"Tiefenbachjökull","b",ZC.gl)]},
-   keys:[["Þangað","Frá Giggijoch: Silberbrünnl, 23, Einzeiger og Gletscherexpress."],["Upp","Schwarze Schneidbahn I og II upp í 3340 m."],["Heim","30 niður Rettenbachtal, svo 7, 22 og 21a í miðbæinn."]],
+   keys:[["Þangað","Frá Giggijoch: Silberbrünnl, 23, Einzeiger og Gletscherexpress."],["Upp","Schwarze Schneidbahn I og II upp í 3340 m."],["Heim","30 niður Rettenbachtal, svo 7a, 22 og 21a í miðbæinn."]],
    note:"Leggið af stað heim af jöklunum ekki seinna en kl. 15.",
    acts:[["Prófa mig á jöklunum","quiz","gl"],["Opna kortið","map",[440,250,700]]]},
   {k:"gu",c:ZC.gu,s:"Innar í dalnum",t:"Gurgl",
@@ -4609,7 +4764,7 @@ try{showTab(bootTab)}catch(e){console.error(e);if(window.vtErr)vtErr(e);try{show
     tt.style.opacity=k<.2?0:k<.6?Math.min(1,(k-.2)*5):Math.max(0,1-(k-.6)*5);tt.style.transform=`scale(${.9+k*.25})`;
     requestAnimationFrame(f)};requestAnimationFrame(f)})}
  /* 9 — Lyftupassi: passi rennur upp, grænn skanni fer yfir – GILT */
- async function txPass(t,d){tx.innerHTML=`<div class="tps-bg"></div><div class="tps"><div class="tps-card" style="--pc:${d.c2}"><div class="tps-top"><span>LES 3 VALLÉES</span><span>6 JOURS</span></div><b></b><small></small><div class="tps-bar"></div><div class="tps-scan"></div><div class="tps-ok">✓ GILT</div></div></div>`;
+ async function txPass(t,d){tx.innerHTML=`<div class="tps-bg"></div><div class="tps"><div class="tps-card" style="--pc:${d.c2}"><div class="tps-top"><span>ÖTZTAL · SÖLDEN</span><span>6 TAGE</span></div><b></b><small></small><div class="tps-bar"></div><div class="tps-scan"></div><div class="tps-ok">✓ GILT</div></div></div>`;
   tx.querySelector(".tps-card b").textContent=d.name;tx.querySelector(".tps-card small").textContent=d.sub;
   const bg=tx.querySelector(".tps-bg"),cd=tx.querySelector(".tps-card"),sc=tx.querySelector(".tps-scan"),ok=tx.querySelector(".tps-ok");
   bg.animate([{opacity:0},{opacity:1}],{duration:220,fill:"forwards"});
@@ -4779,5 +4934,6 @@ var PEPP_MP3="";
 </script>
 <script>(function(){var t0=Date.now(),n=0;function show(m){if(n++>1)return;var d=document.createElement("div");d.setAttribute("role","alert");d.style.cssText="position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:99999;background:#b3261e;color:#fff;border-radius:14px;padding:12px 14px;font:15px/1.35 -apple-system,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4);display:flex;flex-wrap:wrap;gap:8px;align-items:center";d.innerHTML='<b style="flex-basis:100%">Appið lenti í villu</b><span style="flex-basis:100%;font-size:13px;opacity:.9"></span><button type="button" style="border:0;border-radius:999px;padding:8px 14px;background:#fff;color:#b3261e;font-weight:700">Endurhlaða</button><button type="button" style="border:0;border-radius:999px;padding:8px 14px;background:rgba(255,255,255,.2);color:#fff">Loka</button>';d.querySelector("span").textContent=m+" — sendu Guðna skjámynd.";var b=d.querySelectorAll("button");b[0].onclick=function(){location.reload()};b[1].onclick=function(){d.remove()};(document.body||document.documentElement).appendChild(d)}window.vtErr=function(e){show(String(e&&e.message||e).slice(0,160))};addEventListener("error",function(e){if(!e.message||/^Script error|ResizeObserver/i.test(e.message)||Date.now()-t0>15000)return;show(e.message.slice(0,140)+(e.lineno?" (lína "+e.lineno+")":""))})})();</script>
 <script>if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
+</template><!-- lokar íslensku útgáfunni þegar annað mál er valið -->
 </body>
 </html>
