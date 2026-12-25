@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-25T01:24:00+01:00",
+ "updated": "2026-12-25T02:29:00+01:00",
  "season": "Sölden: 16 af 31 lyftum opnar og 31 af 58 brekkum. Gurgl: 0 af 26 lyftum opnar.",
- "note": "Um 40 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 4/5.",
+ "note": "Um 37 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 4/5.",
  "resorts": [
   {
    "id": "vt",
    "name": "Sölden",
-   "snow_next_cm": 40,
+   "snow_next_cm": 37,
    "snow_days": 3,
    "avalanche": 4,
-   "freezing_m": 1750,
+   "freezing_m": 1800,
    "levels": [
     {
      "name": "Sölden 1.377 m",
-     "temp_am": 3,
+     "temp_am": 2,
      "temp_pm": 5,
      "icon_am": "rigning",
      "icon_pm": "rigning",
      "sky": "",
-     "wind": "12 km/klst A",
+     "wind": "11 km/klst A",
      "fresh_cm": 1,
      "depth_cm": null
     },
@@ -29,8 +29,8 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "45 km/klst NV",
-     "fresh_cm": 20,
+     "wind": "44 km/klst NV",
+     "fresh_cm": 22,
      "depth_cm": null
     }
    ],
@@ -39,18 +39,18 @@
      "date": "2026-12-25",
      "day": "Fös",
      "icon": "rigning",
-     "snow_cm": 36,
+     "snow_cm": 33,
      "t_min": 2,
      "t_max": 5,
-     "wind": 47
+     "wind": 48
     },
     {
      "date": "2026-12-26",
      "day": "Lau",
      "icon": "rigning",
      "snow_cm": 0,
-     "t_min": 2,
-     "t_max": 8,
+     "t_min": 3,
+     "t_max": 6,
      "wind": 23
     },
     {
@@ -94,7 +94,7 @@
   {
    "id": "me",
    "name": "Jöklarnir",
-   "snow_next_cm": 40,
+   "snow_next_cm": 36,
    "snow_days": 3,
    "avalanche": 4,
    "freezing_m": 2300,
@@ -106,8 +106,8 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "40 km/klst V",
-     "fresh_cm": 21,
+     "wind": "36 km/klst NV",
+     "fresh_cm": 22,
      "depth_cm": null
     },
     {
@@ -117,8 +117,8 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "36 km/klst NV",
-     "fresh_cm": 20,
+     "wind": "32 km/klst NV",
+     "fresh_cm": 21,
      "depth_cm": null
     }
    ],
@@ -127,10 +127,10 @@
      "date": "2026-12-25",
      "day": "Fös",
      "icon": "snjokoma",
-     "snow_cm": 36,
+     "snow_cm": 32,
      "t_min": -6,
      "t_max": -2,
-     "wind": 46
+     "wind": 45
     },
     {
      "date": "2026-12-26",
@@ -182,7 +182,7 @@
   {
    "id": "co",
    "name": "Gurgl",
-   "snow_next_cm": 43,
+   "snow_next_cm": 39,
    "snow_days": 3,
    "avalanche": 4,
    "freezing_m": 1950,
@@ -194,8 +194,8 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "10 km/klst N",
-     "fresh_cm": 16,
+     "wind": "12 km/klst N",
+     "fresh_cm": 17,
      "depth_cm": null
     },
     {
@@ -205,8 +205,8 @@
      "icon_am": "snjokoma",
      "icon_pm": "snjokoma",
      "sky": "",
-     "wind": "32 km/klst NV",
-     "fresh_cm": 20,
+     "wind": "36 km/klst NV",
+     "fresh_cm": 21,
      "depth_cm": null
     }
    ],
@@ -215,19 +215,19 @@
      "date": "2026-12-25",
      "day": "Fös",
      "icon": "snjokoma",
-     "snow_cm": 37,
+     "snow_cm": 33,
      "t_min": -1,
      "t_max": 2,
-     "wind": 47
+     "wind": 46
     },
     {
      "date": "2026-12-26",
      "day": "Lau",
-     "icon": "snjokoma",
+     "icon": "thoka",
      "snow_cm": 0,
      "t_min": 1,
      "t_max": 5,
-     "wind": 36
+     "wind": 37
     },
     {
      "date": "2026-12-27",
@@ -269,7 +269,7 @@
   }
  ],
  "status": {
-  "updated": "2026-12-25T01:24:00+01:00",
+  "updated": "2026-12-25T02:29:00+01:00",
   "lifts": {
    "giggijoch": "open",
    "giggi_mini": "open",
