@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T11:24:00+01:00",
- "season": "Sölden: 20 af 31 lyftum opnar og 29 af 58 brekkum. Gurgl: 17 af 26 lyftum opnar.",
+ "updated": "2026-12-26T12:55:00+01:00",
+ "season": "Sölden: 20 af 31 lyftum opnar og 29 af 58 brekkum. Gurgl: 18 af 26 lyftum opnar.",
  "note": "Um 9 cm af nýjum snjó spáð á toppana næstu 3 daga. Snjóflóðahætta 4/5.",
  "resorts": [
   {
@@ -9,7 +9,7 @@
    "snow_next_cm": 9,
    "snow_days": 3,
    "avalanche": 4,
-   "freezing_m": 2950,
+   "freezing_m": 3150,
    "levels": [
     {
      "name": "Sölden 1.377 m",
@@ -30,7 +30,7 @@
      "icon_pm": "sol",
      "sky": "",
      "wind": "11 km/klst V",
-     "fresh_cm": 2,
+     "fresh_cm": 1,
      "depth_cm": null
     }
    ],
@@ -84,7 +84,7 @@
      "date": "2026-12-31",
      "day": "Fim",
      "icon": "snjokoma",
-     "snow_cm": 8,
+     "snow_cm": 7,
      "t_min": -5,
      "t_max": 2,
      "wind": 20
@@ -94,10 +94,10 @@
   {
    "id": "me",
    "name": "Jöklarnir",
-   "snow_next_cm": 10,
+   "snow_next_cm": 9,
    "snow_days": 3,
    "avalanche": 4,
-   "freezing_m": 3050,
+   "freezing_m": 3150,
    "levels": [
     {
      "name": "Rettenbach 2.675 m",
@@ -106,8 +106,8 @@
      "icon_am": "sol",
      "icon_pm": "sol",
      "sky": "",
-     "wind": "21 km/klst V",
-     "fresh_cm": 2,
+     "wind": "17 km/klst V",
+     "fresh_cm": 1,
      "depth_cm": null
     },
     {
@@ -117,8 +117,8 @@
      "icon_am": "sol",
      "icon_pm": "sol",
      "sky": "",
-     "wind": "3 km/klst N",
-     "fresh_cm": 2,
+     "wind": "5 km/klst N",
+     "fresh_cm": 1,
      "depth_cm": null
     }
    ],
@@ -126,7 +126,7 @@
     {
      "date": "2026-12-26",
      "day": "Lau",
-     "icon": "lettskyjad",
+     "icon": "skyjad",
      "snow_cm": 0,
      "t_min": -2,
      "t_max": 3,
@@ -136,7 +136,7 @@
      "date": "2026-12-27",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 4,
+     "snow_cm": 3,
      "t_min": -11,
      "t_max": 2,
      "wind": 14
@@ -172,7 +172,7 @@
      "date": "2026-12-31",
      "day": "Fim",
      "icon": "snjokoma",
-     "snow_cm": 8,
+     "snow_cm": 7,
      "t_min": -13,
      "t_max": -4,
      "wind": 20
@@ -185,7 +185,7 @@
    "snow_next_cm": 6,
    "snow_days": 3,
    "avalanche": 4,
-   "freezing_m": 2950,
+   "freezing_m": 3150,
    "levels": [
     {
      "name": "Obergurgl 1.907 m",
@@ -194,19 +194,19 @@
      "icon_am": "sol",
      "icon_pm": "sol",
      "sky": "",
-     "wind": "6 km/klst SA",
-     "fresh_cm": 1,
+     "wind": "6 km/klst S",
+     "fresh_cm": 0,
      "depth_cm": null
     },
     {
      "name": "Wurmkogl 3.030 m",
      "temp_am": -5,
-     "temp_pm": -3,
+     "temp_pm": -2,
      "icon_am": "sol",
      "icon_pm": "sol",
      "sky": "",
-     "wind": "10 km/klst NV",
-     "fresh_cm": 2,
+     "wind": "10 km/klst V",
+     "fresh_cm": 1,
      "depth_cm": null
     }
    ],
@@ -217,16 +217,16 @@
      "icon": "skyjad",
      "snow_cm": 0,
      "t_min": -1,
-     "t_max": 4,
+     "t_max": 5,
      "wind": 32
     },
     {
      "date": "2026-12-27",
      "day": "Sun",
      "icon": "snjokoma",
-     "snow_cm": 2,
+     "snow_cm": 1,
      "t_min": -8,
-     "t_max": 2,
+     "t_max": 3,
      "wind": 30
     },
     {
@@ -269,7 +269,7 @@
   }
  ],
  "status": {
-  "updated": "2026-12-26T11:24:00+01:00",
+  "updated": "2026-12-26T12:55:00+01:00",
   "lifts": {
    "giggijoch": "open",
    "giggi_mini": "open",
@@ -306,7 +306,7 @@
    "g_kirchenkar": "open",
    "g_steinmann": "open",
    "g_rosskar": "open",
-   "g_schermer": "closed"
+   "g_schermer": "open"
   },
   "runs": {
    "1": "open",
@@ -371,10 +371,10 @@
    "g7": "open",
    "g7a": "open",
    "g8": "open",
-   "g8a": "closed",
+   "g8a": "open",
    "g9": "closed",
    "g29": "open",
-   "g1": "closed",
+   "g1": "open",
    "g10": "open",
    "g10a": "open",
    "g11": "closed",
@@ -384,7 +384,7 @@
    "g14": "closed",
    "g15": "open",
    "g1a": "closed",
-   "g2": "open",
+   "g2": "closed",
    "g21": "closed",
    "g31": "open",
    "g32": "open",
@@ -454,7 +454,7 @@
    "Gurgl Rosskarbahn II": "open",
    "Gurgl Bruggenbodenbahn": "open",
    "Gurgl Plattachbahn": "closed",
-   "Gurgl Top Schermer 3000": "closed",
+   "Gurgl Top Schermer 3000": "open",
    "Gurgl Förderband Hochgurgl": "closed",
    "Gurgl Gipfellift": "open",
    "Gurgl Krumpwasserlift": "open",
@@ -482,9 +482,9 @@
     "runs_total": 58
    },
    "gurgl": {
-    "lifts_open": 17,
+    "lifts_open": 18,
     "lifts_total": 26,
-    "runs_open": 37,
+    "runs_open": 38,
     "runs_total": 50
    }
   },
